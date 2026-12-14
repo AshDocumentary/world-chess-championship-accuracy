@@ -192,5 +192,9 @@ A reproduced each champion's original games, moves, loss sum, rank, ACPL and bot
 """)
 if __name__=='__main__':
  main()
- from package_results import package
- package()
+ try:
+  from package_results import package
+ except ModuleNotFoundError:
+  package=None
+ if package is not None:
+  package()

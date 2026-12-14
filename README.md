@@ -52,6 +52,22 @@ Opening preparation can extend past move 14. Position difficulty, opponents, tim
 
 [Paired differences](stockfish19/results/paired_gaps.csv) · [Confidence intervals](stockfish19/results/confidence_intervals.csv) · [Limitations](stockfish19/results/research_limitations.md)
 
+## Research limitations
+
+These rankings are descriptive results produced under a specified experimental methodology (fixed 100,000-node Stockfish searches on classical World Championship games from 1886 to 2026) and should not be interpreted as definitive measures of historical greatness or overall chess strength.
+
+A post-publication independent audit confirmed internal mathematical consistency across all **88,656** recorded move evaluations and **114** champion summaries across Experiments A–F, while documenting the following material limitations:
+
+- **Verification scope:** The original Stockfish 14 and Stockfish 19 evaluations were not independently rerun during the audit; verification confirmed consistency of the published datasets, formulas, and aggregations from the recorded outputs.
+- **Adjacent-search evaluation variability:** Evaluating positions before and after each move in separate 100,000-node, fresh-hash searches introduces evaluation noise between adjacent plies. Under the rectified loss rule (`max(0, delta)`), approximately **25.1%** of exact Stockfish 19 best-move matches received positive centipawn loss.
+- **Sensitivity to best-move noise:** Assigning zero centipawn loss to exact Stockfish 19 best-move matches leaves ranks 1–4 and 10–19 unchanged in Experiment F, but materially shifts mid-table positions—including **Bobby Fischer moving from 9th to 5th** and **Vladimir Kramnik moving from 8th to 6th**.
+- **Statistical uncertainty:** In Experiment F, **17 of the 18 adjacent ranking comparisons** have 95% bootstrap confidence intervals that span zero, meaning small point-estimate gaps cannot reliably separate nearby players.
+- **Aggregation sensitivity:** Move-weighted and equal-game-weighted ACPL produce different ranking orders (changing 12 of 19 ranks in Experiment F, though Magnus Carlsen and Javokhir Sindarov remain first and second under both).
+- **UCI bound-score filtering:** UCI `upperbound` and `lowerbound` aspiration-window scores were not explicitly filtered during the original engine pass, and raw per-position UCI transcripts were not retained.
+- **Sample size, color balance, and complexity:** Sample sizes vary widely across champions (from 13 games for Sindarov and 20 for Fischer to 193 for Kasparov), color distributions are not uniform (71.5% of Sindarov's eligible moves in Experiment F are with White), and equal-weight ACPL does not adjust for positional complexity, opponent strength, time controls, or opening theory extending past move 14.
+
+**Planned improvements for future experiments** (including the upcoming Candidates Tournament analysis): explicitly filtering UCI `upperbound`/`lowerbound` lines, handling checkmate/`mate 0` terminal positions explicitly, evaluating common-root or zero-loss-on-best-move sensitivity alongside adjacent-position ACPL, and logging per-position UCI metadata. See [CHANGELOG.md](CHANGELOG.md) and [research_limitations.md](world-chess-championship-accuracy/stockfish19/results/research_limitations.md) for details.
+
 ## Experiment design
 
 Each cell links to a complete ranking. Compare across a row to isolate the opening cutoff or down a column to hold the scored moves fixed. The engines use different evaluation scales, so compare ranks across versions and ACPL within a version.
@@ -93,7 +109,7 @@ The 88,656 observations include both colors and all opponents from move 2. The s
 | Game records and selection | [PGN](stockfish19/games/championships.pgn) · [Game ledger](stockfish19/games/games.csv) · [24 exclusions](stockfish19/games/excluded.csv) |
 | Raw engine output | [Stockfish 14 positions](stockfish14/results/unified_stockfish_analysis.csv) · [Paired move evaluations](stockfish19/results/move_evaluations.csv) |
 | Analysis code | [Stockfish 14 scripts](stockfish14/scripts) · [Stockfish 19 and comparison scripts](stockfish19/scripts) |
-| Independent checks | [Audit report](stockfish19/results/verification/audit_report.md) · [Verification results](stockfish19/results/verification/statistics.json) · [SHA-256 checksums](SHA256SUMS.txt) |
+| Independent checks | [Audit report](world-chess-championship-accuracy/stockfish19/results/verification/audit_report.md) · [Execution log](world-chess-championship-accuracy/stockfish19/results/verification/analysis_progress.log) · [Verification results](world-chess-championship-accuracy/stockfish19/results/verification/statistics.json) · [SHA-256 checksums](world-chess-championship-accuracy/SHA256SUMS.txt) · [Changelog](CHANGELOG.md) |
 
 Both engine folders contain the same complete game records. Match the PGN `GameID` to `game` in the evaluation CSV, then use `ply` to identify one player's move. To rebuild the clean PGNs from the ledger, run `python stockfish14/scripts/export_games.py`.
 
@@ -103,8 +119,9 @@ Both engine folders contain the same complete game records. Match the PGN `GameI
 The original engine drivers target Windows. Run python stockfish19/scripts/reproduce.py --stage once to create an ignored work directory containing the historical layout. Supply the pinned archive in work/research/evidence/historical.zip and the matching binaries separately. See [sources](SOURCES.md) and the engine hashes. The work directory is for generated files. The bundled reports refer to the original run.
 
 1. Place the original SF14 build at work/sf14/Stockfish-sf_14/src/stockfish.exe. From work/unified run python unify.py then python publish_unified.py. The optional early pilot cache may be absent.
-2. Place the official SF19 release archive at work/improved/sf19.zip and the extracted executable under work/improved/sf19/stockfish/. From work/improved run python check.py, python run.py --full, python export.py, python metrics.py and python publish.py in sequence. Use fresh caches. The historical scripts check exact executable hashes.
-3. The original private databases, third-party annotated PGNs, software binaries, weights, environments and media are excluded. The statistical reproduction and ledger checks were tested for this distribution. The engine searches were not repeated for packaging.
+2. Place the official SF19 release archive at work/improved/sf19.zip and the extracted executable under work/improved/sf19/stockfish/. From work/improved run python check.py, python run.py --full, python export.py, python metrics.py and python publish.py in sequence. Use fresh caches. The historical scripts check exact executable hashes. `publish.py` skips the private zip-packaging helper when `package_results.py` is absent.
+3. To run the optional UCI replay script (`stockfish19/scripts/verification/replay.py`) against a staged work directory containing both engine binaries and databases, run `python verification/replay.py` from `work/improved`; it reads either `engine_configuration.json` (generated by `run.py`) or the published `stockfish19/config/engine.json`, `stockfish14/config/engine.json`, and `stockfish19/config/latest.json`.
+4. The original private databases, third-party annotated PGNs, software binaries, weights, environments and media are excluded. The statistical reproduction and ledger checks were tested for this distribution. The engine searches were not repeated for packaging.
 
 </details>
 

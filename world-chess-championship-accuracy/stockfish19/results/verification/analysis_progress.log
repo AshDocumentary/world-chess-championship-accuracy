@@ -1,0 +1,82 @@
+2026-12-13 09:46:20 Locked F = official SF19, ply 29. All six use 100000 nodes. Starting input audit.
+2026-12-13 09:47:35 Audit passed {'games': 1055, 'excluded': 24, 'decisions': 88656, 'ranked': 67178, 'forced': 329, 'terminal': [('2007-10', 130, 0)], 'over200': 8, 'prefixes': 79143, 'sf14best': 59261, 'input_sha256': {'..\\research\\evidence\\historical.zip': '415af319541549f8c67cc7c148487f2e7249b4e95a14ae7578af9fe84b366fe0', '..\\research\\evidence\\games.csv': 'e809cf885d59f66923d0fbee30583ff2cbf18274dc403012ac6518e0833c0c8d', '..\\unified\\unified_stockfish_analysis.csv': 'fb8ae5d05b243ae4c8a40ba66fe1e42f1b46624a6377824fbbf5d97fd0d099f7', '..\\unified\\champion_rankings_unified.csv': 'f949beb88ac07ab521343a1c257ba4357522cc31ec8794dc9295627634a94614'}}
+2026-12-13 09:48:05 Pilot SF 19 remaining 615 workers 6 memory MiB [7971, 793]
+2026-12-13 09:49:13 SF 19 finished 615 positions/s 9.025
+2026-12-13 09:49:18 Pilot SF 14 remaining 465 workers 6 memory MiB [7971, 709]
+2026-12-13 09:49:45 SF 14 finished 465 positions/s 16.924
+2026-12-13 09:49:46 Pilot passed {'games': ['1886-01', '1957-21', '1972-06', '2007-10', '2021-06', '2026-05'], 'workers': 6, 'engines': {19: {'positions_per_sec': 9.02450796192241, 'remaining': 78528, 'minutes': 145.0272973908705}, 14: {'positions_per_sec': 16.92415180409068, 'remaining': 58796, 'minutes': 57.90147386272421}}, 'eta_minutes': 202.9287712535947}
+2026-12-13 09:49:53 Full run SF 19 remaining 78528 workers 6 memory MiB [7971, 846]
+2026-12-13 09:51:54 SF 19 1102 of 78528 rate 9.17 ETA seconds 8446.0
+2026-12-13 09:53:54 SF 19 2071 of 78528 rate 8.62 ETA seconds 8871.0
+2026-12-13 09:55:54 SF 19 2953 of 78528 rate 8.2 ETA seconds 9221.4
+2026-12-13 09:57:54 SF 19 3975 of 78528 rate 8.28 ETA seconds 9008.7
+2026-12-13 09:59:54 SF 19 4891 of 78528 rate 8.14 ETA seconds 9044.2
+2026-12-13 10:01:54 SF 19 5958 of 78528 rate 8.26 ETA seconds 8781.7
+2026-12-13 10:03:54 SF 19 7177 of 78528 rate 8.53 ETA seconds 8360.8
+2026-12-13 10:05:55 SF 19 8435 of 78528 rate 8.78 ETA seconds 7986.0
+2026-12-13 10:07:55 SF 19 9741 of 78528 rate 9.01 ETA seconds 7634.6
+2026-12-13 10:09:55 SF 19 11020 of 78528 rate 9.17 ETA seconds 7358.2
+2026-12-13 10:11:55 SF 19 12301 of 78528 rate 9.31 ETA seconds 7112.9
+2026-12-13 10:19:05 SF 19 13328 of 78528 rate 7.6 ETA seconds 8578.8
+2026-12-13 10:21:05 SF 19 14915 of 78528 rate 7.96 ETA seconds 7992.0
+2026-12-13 10:23:05 SF 19 16676 of 78528 rate 8.36 ETA seconds 7395.3
+2026-12-13 10:25:05 SF 19 18964 of 78528 rate 8.97 ETA seconds 6639.5
+2026-12-13 10:27:05 SF 19 21249 of 78528 rate 9.51 ETA seconds 6022.3
+2026-12-13 10:29:05 SF 19 23577 of 78528 rate 10.02 ETA seconds 5486.7
+2026-12-13 10:31:06 SF 19 25703 of 78528 rate 10.39 ETA seconds 5085.6
+2026-12-13 10:33:06 SF 19 26946 of 78528 rate 10.39 ETA seconds 4966.6
+2026-12-13 10:35:06 SF 19 27923 of 78528 rate 10.29 ETA seconds 4919.6
+2026-12-13 10:37:06 SF 19 29260 of 78528 rate 10.32 ETA seconds 4773.0
+2026-12-13 10:39:06 SF 19 30697 of 78528 rate 10.39 ETA seconds 4603.9
+2026-12-13 10:41:06 SF 19 32822 of 78528 rate 10.67 ETA seconds 4281.7
+2026-12-13 10:43:06 SF 19 35037 of 78528 rate 10.97 ETA seconds 3965.7
+2026-12-13 10:45:06 SF 19 37281 of 78528 rate 11.25 ETA seconds 3667.5
+2026-12-13 10:47:06 SF 19 39618 of 78528 rate 11.53 ETA seconds 3373.5
+2026-12-13 10:49:06 SF 19 41905 of 78528 rate 11.79 ETA seconds 3106.9
+2026-12-13 10:51:06 SF 19 43843 of 78528 rate 11.93 ETA seconds 2907.4
+2026-12-13 10:53:06 SF 19 45959 of 78528 rate 12.11 ETA seconds 2689.3
+2026-12-13 10:55:06 SF 19 48278 of 78528 rate 12.33 ETA seconds 2453.1
+2026-12-13 10:57:06 SF 19 50528 of 78528 rate 12.52 ETA seconds 2236.0
+2026-12-13 10:59:06 SF 19 52439 of 78528 rate 12.62 ETA seconds 2067.2
+2026-12-13 11:01:06 SF 19 54312 of 78528 rate 12.7 ETA seconds 1906.1
+2026-12-13 11:03:06 SF 19 56284 of 78528 rate 12.81 ETA seconds 1737.0
+2026-12-13 11:05:07 SF 19 58149 of 78528 rate 12.88 ETA seconds 1582.4
+2026-12-13 11:07:07 SF 19 59593 of 78528 rate 12.86 ETA seconds 1472.8
+2026-12-13 11:09:07 SF 19 61355 of 78528 rate 12.9 ETA seconds 1331.0
+2026-12-13 11:11:07 SF 19 63322 of 78528 rate 12.99 ETA seconds 1170.8
+2026-12-13 11:13:07 SF 19 64849 of 78528 rate 12.98 ETA seconds 1053.7
+2026-12-13 11:15:07 SF 19 66329 of 78528 rate 12.97 ETA seconds 940.8
+2026-12-13 11:17:07 SF 19 67240 of 78528 rate 12.84 ETA seconds 879.0
+2026-12-13 11:19:07 SF 19 68472 of 78528 rate 12.78 ETA seconds 786.6
+2026-12-13 11:21:07 SF 19 69725 of 78528 rate 12.73 ETA seconds 691.4
+2026-12-13 11:23:07 SF 19 71602 of 78528 rate 12.8 ETA seconds 541.3
+2026-12-13 11:25:07 SF 19 73610 of 78528 rate 12.88 ETA seconds 381.9
+2026-12-13 11:27:08 SF 19 75321 of 78528 rate 12.91 ETA seconds 248.5
+2026-12-13 11:29:08 SF 19 77149 of 78528 rate 12.95 ETA seconds 106.5
+2026-12-13 11:30:32 SF 19 finished 78528 positions/s 12.999
+2026-12-13 11:30:35 Full run SF 14 remaining 58796 workers 6 memory MiB [7971, 789]
+2026-12-13 11:32:35 SF 14 2546 of 58796 rate 21.19 ETA seconds 2654.9
+2026-12-13 11:34:35 SF 14 5094 of 58796 rate 21.2 ETA seconds 2533.2
+2026-12-13 11:36:36 SF 14 7880 of 58796 rate 21.86 ETA seconds 2328.8
+2026-12-13 11:38:36 SF 14 11089 of 58796 rate 23.08 ETA seconds 2067.2
+2026-12-13 11:40:36 SF 14 14497 of 58796 rate 24.14 ETA seconds 1835.1
+2026-12-13 11:42:36 SF 14 17799 of 58796 rate 24.7 ETA seconds 1659.8
+2026-12-13 11:44:36 SF 14 21020 of 58796 rate 25.01 ETA seconds 1510.7
+2026-12-13 11:46:36 SF 14 23581 of 58796 rate 24.55 ETA seconds 1434.6
+2026-12-13 11:48:36 SF 14 26216 of 58796 rate 24.26 ETA seconds 1343.0
+2026-12-13 11:50:36 SF 14 28375 of 58796 rate 23.63 ETA seconds 1287.4
+2026-12-13 11:52:36 SF 14 30859 of 58796 rate 23.36 ETA seconds 1195.7
+2026-12-13 11:54:36 SF 14 33805 of 58796 rate 23.46 ETA seconds 1065.2
+2026-12-13 11:56:36 SF 14 37002 of 58796 rate 23.71 ETA seconds 919.3
+2026-12-13 11:58:36 SF 14 40398 of 58796 rate 24.03 ETA seconds 765.5
+2026-12-13 12:00:36 SF 14 44129 of 58796 rate 24.5 ETA seconds 598.6
+2026-12-13 12:02:36 SF 14 47756 of 58796 rate 24.86 ETA seconds 444.1
+2026-12-13 12:04:36 SF 14 51351 of 58796 rate 25.16 ETA seconds 295.9
+2026-12-13 12:06:36 SF 14 55142 of 58796 rate 25.52 ETA seconds 143.2
+2026-12-13 12:08:33 SF 14 finished 58796 positions/s 25.813
+2026-12-13 12:08:33 Searches complete
+2026-12-13 12:16:42 Move export and legality checks passed
+2026-12-13 12:16:47 All statistics complete
+2026-12-13 12:16:49 Corrected live ETA units to seconds. Search results and pilot minutes unchanged.
+2026-12-13 12:16:49 Verified 88656 move records, 114 player summaries, 15 correlations, 1026 pairs and 285 effects. Packaging.
+2026-12-13 12:17:46 Verified 88656 move records, 114 player summaries, 15 correlations, 1026 pairs and 285 effects. Packaging.

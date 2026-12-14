@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Private audit artifacts
+AUDIT_REPORT.md
+audit_verify.py
+audit_discrepancies.csv
+audit_reconstructed_rankings.csv
+audit_verify_output.json
+!world-chess-championship-accuracy/stockfish19/results/verification/analysis_progress.log
+

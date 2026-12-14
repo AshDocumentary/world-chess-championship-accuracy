@@ -13,7 +13,7 @@ Lower values mean less evaluation loss per scored move. Seventeen of the 18 neig
 ## Find the evidence
 
 - [Six-way comparison](stockfish19/results/ranking_comparison.csv) and [research report](stockfish19/results/final_research_report.md)
-- [Methodology](METHODOLOGY.md), [sources and permissions](SOURCES.md) and [audit report](stockfish19/results/verification/audit_report.md)
+- [Methodology](METHODOLOGY.md), [sources and permissions](SOURCES.md), [audit report](stockfish19/results/verification/audit_report.md), and [execution log](stockfish19/results/verification/analysis_progress.log)
 - [Stockfish 14 raw positions](stockfish14/results/unified_stockfish_analysis.csv) and [paired move evaluations](stockfish19/results/move_evaluations.csv). The paired file retains both engines' columns so each row can be matched directly.
 - Both games directories contain the same [complete games](stockfish19/games/championships.pgn), ledger and exclusions. The PGNs extend beyond the scoring cutoff where applicable. GameID joins to the game column. EventYear is the event start year. Unknown site and date fields use PGN placeholders.
 - Each engine directory contains scripts, config and results. A–C are under stockfish14, D–F and shared comparisons under stockfish19. The original unified SF14 scores and pilot are kept separately from the later six-way comparison.
