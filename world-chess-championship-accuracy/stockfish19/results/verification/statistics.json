@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "configuration_scopes": {
+    "A": {
+      "engine": 14,
+      "first_ply": 3,
+      "games": 1055,
+      "all_moves": 88656,
+      "champion_moves": 67178
+    },
+    "B": {
+      "engine": 14,
+      "first_ply": 21,
+      "games": 1053,
+      "all_moves": 69667,
+      "champion_moves": 52671
+    },
+    "C": {
+      "engine": 14,
+      "first_ply": 29,
+      "games": 1045,
+      "all_moves": 61270,
+      "champion_moves": 46265
+    },
+    "D": {
+      "engine": 19,
+      "first_ply": 3,
+      "games": 1055,
+      "all_moves": 88656,
+      "champion_moves": 67178
+    },
+    "E": {
+      "engine": 19,
+      "first_ply": 21,
+      "games": 1053,
+      "all_moves": 69667,
+      "champion_moves": 52671
+    },
+    "F": {
+      "engine": 19,
+      "first_ply": 29,
+      "games": 1045,
+      "all_moves": 61270,
+      "champion_moves": 46265
+    }
+  },
+  "summary_rows": 114,
+  "original_ranks": 19,
+  "score_and_rank_intervals": 228,
+  "paired_gaps": 1026,
+  "paired_rank_changes": 285,
+  "within_engine_change_intervals": 114,
+  "correlations": 15,
+  "adjacent_F_containing_zero": 17,
+  "primary_gap": {
+    "experiment": "F",
+    "first": "Magnus Carlsen",
+    "second": "Javokhir Sindarov",
+    "gap_cp": 2.154874,
+    "ci_low": -2.427746,
+    "ci_high": 7.164982,
+    "overlapping_marginal_intervals": true,
+    "includes_zero": true,
+    "first_lower_pct": 80.26
+  }
+}

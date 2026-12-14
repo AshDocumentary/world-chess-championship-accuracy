@@ -1,0 +1,1027 @@
+experiment,first,second,gap_cp,ci_low,ci_high,overlapping_marginal_intervals,includes_zero,first_lower_pct
+A,Magnus Carlsen,Vladimir Kramnik,3.470213,0.854957,6.175659,True,False,99.48
+A,Magnus Carlsen,Javokhir Sindarov,3.476729,-1.105796,8.269959,True,True,92.99
+A,Magnus Carlsen,Gukesh Dommaraju,4.090196,-0.162632,9.301491,True,True,96.93
+A,Magnus Carlsen,Ding Liren,4.102382,0.40813,8.119309,True,False,98.51
+A,Magnus Carlsen,Viswanathan Anand,4.295191,2.19956,6.53464,False,False,100.0
+A,Magnus Carlsen,Garry Kasparov,4.39109,2.272451,6.421707,False,False,100.0
+A,Magnus Carlsen,Anatoly Karpov,4.934855,2.775574,6.969741,False,False,100.0
+A,Magnus Carlsen,José Raúl Capablanca,5.483666,1.823611,9.625588,False,False,99.86
+A,Magnus Carlsen,Bobby Fischer,5.603402,0.428738,11.345963,True,False,98.49
+A,Magnus Carlsen,Tigran Petrosian,5.851689,3.147881,8.551069,False,False,100.0
+A,Magnus Carlsen,Boris Spassky,7.462492,4.350406,10.634138,False,False,100.0
+A,Magnus Carlsen,Vasily Smyslov,9.379684,6.646436,12.21137,False,False,100.0
+A,Magnus Carlsen,Mikhail Botvinnik,9.590802,7.341933,11.83733,False,False,100.0
+A,Magnus Carlsen,Mikhail Tal,11.649466,7.938468,15.588681,False,False,100.0
+A,Magnus Carlsen,Alexander Alekhine,11.85671,9.460696,14.267771,False,False,100.0
+A,Magnus Carlsen,Emanuel Lasker,12.195798,9.328874,14.963565,False,False,100.0
+A,Magnus Carlsen,Max Euwe,17.7979,14.366976,21.437271,False,False,100.0
+A,Magnus Carlsen,Wilhelm Steinitz,24.17128,20.679559,27.777312,False,False,100.0
+A,Vladimir Kramnik,Javokhir Sindarov,0.006516,-4.77848,5.114066,True,True,49.48
+A,Vladimir Kramnik,Gukesh Dommaraju,0.619984,-3.975537,5.944653,True,True,59.08
+A,Vladimir Kramnik,Ding Liren,0.63217,-3.387712,4.884564,True,True,62.33
+A,Vladimir Kramnik,Viswanathan Anand,0.824979,-1.9971,3.700316,True,True,71.42
+A,Vladimir Kramnik,Garry Kasparov,0.920877,-1.689128,3.373285,True,True,76.48
+A,Vladimir Kramnik,Anatoly Karpov,1.464642,-1.265619,3.977165,True,True,86.26
+A,Vladimir Kramnik,José Raúl Capablanca,2.013454,-2.068628,6.496778,True,True,82.73
+A,Vladimir Kramnik,Bobby Fischer,2.133189,-3.169022,8.151162,True,True,75.92
+A,Vladimir Kramnik,Tigran Petrosian,2.381477,-0.733877,5.420457,True,True,93.11
+A,Vladimir Kramnik,Boris Spassky,3.992279,0.516587,7.455295,True,False,98.89
+A,Vladimir Kramnik,Vasily Smyslov,5.909471,2.734151,9.089525,False,False,99.96
+A,Vladimir Kramnik,Mikhail Botvinnik,6.120589,3.360239,8.837144,False,False,100.0
+A,Vladimir Kramnik,Mikhail Tal,8.179253,4.104444,12.372476,False,False,100.0
+A,Vladimir Kramnik,Alexander Alekhine,8.386497,5.416012,11.236407,False,False,100.0
+A,Vladimir Kramnik,Emanuel Lasker,8.725585,5.484802,11.860707,False,False,100.0
+A,Vladimir Kramnik,Max Euwe,14.327687,10.501357,18.263293,False,False,100.0
+A,Vladimir Kramnik,Wilhelm Steinitz,20.701067,16.889017,24.579434,False,False,100.0
+A,Javokhir Sindarov,Gukesh Dommaraju,0.613467,-4.198145,6.082126,True,True,58.67
+A,Javokhir Sindarov,Ding Liren,0.625653,-5.049613,6.255438,True,True,59.46
+A,Javokhir Sindarov,Viswanathan Anand,0.818462,-4.216571,5.759502,True,True,63.58
+A,Javokhir Sindarov,Garry Kasparov,0.914361,-3.905537,5.474696,True,True,66.07
+A,Javokhir Sindarov,Anatoly Karpov,1.458126,-3.366,6.07614,True,True,73.63
+A,Javokhir Sindarov,José Raúl Capablanca,2.006937,-3.804201,7.767027,True,True,75.74
+A,Javokhir Sindarov,Bobby Fischer,2.126673,-4.8564,9.269651,True,True,72.01
+A,Javokhir Sindarov,Tigran Petrosian,2.37496,-2.766097,7.300418,True,True,82.95
+A,Javokhir Sindarov,Boris Spassky,3.985763,-1.314809,9.225168,True,True,93.09
+A,Javokhir Sindarov,Vasily Smyslov,5.902955,0.759654,10.903646,True,False,98.85
+A,Javokhir Sindarov,Mikhail Botvinnik,6.114073,1.306631,10.793706,True,False,99.18
+A,Javokhir Sindarov,Mikhail Tal,8.172737,2.559346,13.873721,False,False,99.73
+A,Javokhir Sindarov,Alexander Alekhine,8.379981,3.420937,13.087544,False,False,99.9
+A,Javokhir Sindarov,Emanuel Lasker,8.719069,3.540393,13.699903,False,False,99.86
+A,Javokhir Sindarov,Max Euwe,14.321171,8.841611,19.824963,False,False,100.0
+A,Javokhir Sindarov,Wilhelm Steinitz,20.694551,15.034058,26.275303,False,False,100.0
+A,Gukesh Dommaraju,Ding Liren,0.012186,-4.907521,4.726258,True,True,50.94
+A,Gukesh Dommaraju,Viswanathan Anand,0.204995,-5.264355,4.823853,True,True,55.27
+A,Gukesh Dommaraju,Garry Kasparov,0.300894,-4.766849,4.543758,True,True,56.74
+A,Gukesh Dommaraju,Anatoly Karpov,0.844659,-4.3277,5.071956,True,True,65.25
+A,Gukesh Dommaraju,José Raúl Capablanca,1.39347,-4.567665,7.003072,True,True,68.79
+A,Gukesh Dommaraju,Bobby Fischer,1.513206,-5.462895,8.485632,True,True,66.61
+A,Gukesh Dommaraju,Tigran Petrosian,1.761493,-3.439658,6.349765,True,True,76.47
+A,Gukesh Dommaraju,Boris Spassky,3.372296,-2.148922,8.181567,True,True,89.02
+A,Gukesh Dommaraju,Vasily Smyslov,5.289487,-0.109398,9.980021,True,True,97.23
+A,Gukesh Dommaraju,Mikhail Botvinnik,5.500605,0.334012,9.85215,True,False,98.12
+A,Gukesh Dommaraju,Mikhail Tal,7.55927,1.771443,12.93317,True,False,99.32
+A,Gukesh Dommaraju,Alexander Alekhine,7.766514,2.444868,12.199666,False,False,99.7
+A,Gukesh Dommaraju,Emanuel Lasker,8.105601,2.839052,12.743364,False,False,99.66
+A,Gukesh Dommaraju,Max Euwe,13.707704,8.074332,18.916128,False,False,99.99
+A,Gukesh Dommaraju,Wilhelm Steinitz,20.081083,14.361809,25.20057,False,False,100.0
+A,Ding Liren,Viswanathan Anand,0.192809,-4.178042,4.270874,True,True,53.8
+A,Ding Liren,Garry Kasparov,0.288708,-3.73093,3.868052,True,True,56.27
+A,Ding Liren,Anatoly Karpov,0.832473,-3.19227,4.401836,True,True,67.11
+A,Ding Liren,José Raúl Capablanca,1.381284,-3.719656,6.4963,True,True,69.38
+A,Ding Liren,Bobby Fischer,1.50102,-4.687999,7.884409,True,True,66.2
+A,Ding Liren,Tigran Petrosian,1.749307,-2.49633,5.709493,True,True,79.18
+A,Ding Liren,Boris Spassky,3.36011,-1.094937,7.66746,True,True,93.0
+A,Ding Liren,Vasily Smyslov,5.277301,0.927665,9.394714,True,False,99.14
+A,Ding Liren,Mikhail Botvinnik,5.488419,1.436606,9.199432,False,False,99.55
+A,Ding Liren,Mikhail Tal,7.547084,2.581131,12.412955,False,False,99.83
+A,Ding Liren,Alexander Alekhine,7.754328,3.6273,11.552869,False,False,99.98
+A,Ding Liren,Emanuel Lasker,8.093415,3.855522,12.147176,False,False,99.96
+A,Ding Liren,Max Euwe,13.695518,8.847325,18.381446,False,False,100.0
+A,Ding Liren,Wilhelm Steinitz,20.068897,15.170075,24.838436,False,False,100.0
+A,Viswanathan Anand,Garry Kasparov,0.095899,-2.507175,2.637009,True,True,52.99
+A,Viswanathan Anand,Anatoly Karpov,0.639664,-2.070661,3.276006,True,True,68.55
+A,Viswanathan Anand,José Raúl Capablanca,1.188475,-2.859692,5.599345,True,True,70.12
+A,Viswanathan Anand,Bobby Fischer,1.308211,-4.059863,7.341326,True,True,64.98
+A,Viswanathan Anand,Tigran Petrosian,1.556498,-1.568251,4.760184,True,True,83.22
+A,Viswanathan Anand,Boris Spassky,3.167301,-0.375303,6.760066,True,True,96.26
+A,Viswanathan Anand,Vasily Smyslov,5.084492,1.831168,8.278134,False,False,99.88
+A,Viswanathan Anand,Mikhail Botvinnik,5.29561,2.474235,8.080802,False,False,99.97
+A,Viswanathan Anand,Mikhail Tal,7.354275,3.228233,11.62267,False,False,99.98
+A,Viswanathan Anand,Alexander Alekhine,7.561519,4.620915,10.383578,False,False,100.0
+A,Viswanathan Anand,Emanuel Lasker,7.900606,4.701034,11.083499,False,False,100.0
+A,Viswanathan Anand,Max Euwe,13.502708,9.735574,17.523418,False,False,100.0
+A,Viswanathan Anand,Wilhelm Steinitz,19.876088,16.007082,23.89831,False,False,100.0
+A,Garry Kasparov,Anatoly Karpov,0.543765,-0.695787,1.75611,True,True,80.08
+A,Garry Kasparov,José Raúl Capablanca,1.092576,-2.574092,5.25939,True,True,70.4
+A,Garry Kasparov,Bobby Fischer,1.212312,-3.78919,6.962883,True,True,65.13
+A,Garry Kasparov,Tigran Petrosian,1.460599,-1.136634,4.080047,True,True,86.87
+A,Garry Kasparov,Boris Spassky,3.071402,0.120045,6.167357,True,False,97.95
+A,Garry Kasparov,Vasily Smyslov,4.988594,2.39775,7.676143,False,False,99.99
+A,Garry Kasparov,Mikhail Botvinnik,5.199712,3.075217,7.334845,False,False,100.0
+A,Garry Kasparov,Mikhail Tal,7.258376,3.596783,11.118315,False,False,100.0
+A,Garry Kasparov,Alexander Alekhine,7.46562,5.174527,9.757808,False,False,100.0
+A,Garry Kasparov,Emanuel Lasker,7.804708,5.117478,10.542609,False,False,100.0
+A,Garry Kasparov,Max Euwe,13.40681,10.069755,16.954135,False,False,100.0
+A,Garry Kasparov,Wilhelm Steinitz,19.78019,16.455314,23.271759,False,False,100.0
+A,Anatoly Karpov,José Raúl Capablanca,0.548811,-3.149851,4.732409,True,True,60.26
+A,Anatoly Karpov,Bobby Fischer,0.668547,-4.396543,6.423382,True,True,57.18
+A,Anatoly Karpov,Tigran Petrosian,0.916834,-1.655924,3.612243,True,True,75.57
+A,Anatoly Karpov,Boris Spassky,2.527637,-0.431963,5.663938,True,True,95.09
+A,Anatoly Karpov,Vasily Smyslov,4.444829,1.820383,7.157669,False,False,99.92
+A,Anatoly Karpov,Mikhail Botvinnik,4.655947,2.53311,6.862671,False,False,99.99
+A,Anatoly Karpov,Mikhail Tal,6.714611,3.08513,10.55816,False,False,100.0
+A,Anatoly Karpov,Alexander Alekhine,6.921855,4.591337,9.257333,False,False,100.0
+A,Anatoly Karpov,Emanuel Lasker,7.260943,4.540561,10.005241,False,False,100.0
+A,Anatoly Karpov,Max Euwe,12.863045,9.484038,16.474328,False,False,100.0
+A,Anatoly Karpov,Wilhelm Steinitz,19.236424,15.831565,22.767088,False,False,100.0
+A,José Raúl Capablanca,Bobby Fischer,0.119736,-6.091587,6.779364,True,True,50.17
+A,José Raúl Capablanca,Tigran Petrosian,0.368023,-4.046698,4.464049,True,True,57.65
+A,José Raúl Capablanca,Boris Spassky,1.978826,-2.713486,6.485718,True,True,80.92
+A,José Raúl Capablanca,Vasily Smyslov,3.896017,-0.605224,8.092301,True,True,95.88
+A,José Raúl Capablanca,Mikhail Botvinnik,4.107135,-0.104557,7.945013,True,True,97.27
+A,José Raúl Capablanca,Mikhail Tal,6.1658,1.013345,11.161887,True,False,99.04
+A,José Raúl Capablanca,Alexander Alekhine,6.373044,2.776494,9.744246,False,False,99.93
+A,José Raúl Capablanca,Emanuel Lasker,6.712131,2.481494,10.622562,False,False,99.81
+A,José Raúl Capablanca,Max Euwe,12.314234,7.431592,17.112907,False,False,100.0
+A,José Raúl Capablanca,Wilhelm Steinitz,18.687613,13.707328,23.432791,False,False,100.0
+A,Bobby Fischer,Tigran Petrosian,0.248287,-5.743786,5.558456,True,True,55.33
+A,Bobby Fischer,Boris Spassky,1.85909,-2.577494,6.005085,True,True,80.79
+A,Bobby Fischer,Vasily Smyslov,3.776282,-2.242316,9.239491,True,True,89.9
+A,Bobby Fischer,Mikhail Botvinnik,3.9874,-1.822938,9.15065,True,True,91.96
+A,Bobby Fischer,Mikhail Tal,6.046064,-0.331473,12.198704,True,True,96.9
+A,Bobby Fischer,Alexander Alekhine,6.253308,0.335847,11.458004,True,False,98.01
+A,Bobby Fischer,Emanuel Lasker,6.592396,0.504573,12.016859,True,False,98.28
+A,Bobby Fischer,Max Euwe,12.194498,5.841769,18.055318,False,False,99.98
+A,Bobby Fischer,Wilhelm Steinitz,18.567878,12.211292,24.523244,False,False,100.0
+A,Tigran Petrosian,Boris Spassky,1.610803,-1.100946,4.492877,True,True,87.42
+A,Tigran Petrosian,Vasily Smyslov,3.527994,0.375404,6.762229,True,False,98.56
+A,Tigran Petrosian,Mikhail Botvinnik,3.739112,1.174391,6.270496,True,False,99.81
+A,Tigran Petrosian,Mikhail Tal,5.797777,1.757649,10.093325,False,False,99.79
+A,Tigran Petrosian,Alexander Alekhine,6.005021,3.086823,8.860767,False,False,100.0
+A,Tigran Petrosian,Emanuel Lasker,6.344108,3.09763,9.51022,False,False,100.0
+A,Tigran Petrosian,Max Euwe,11.946211,8.126096,15.913123,False,False,100.0
+A,Tigran Petrosian,Wilhelm Steinitz,18.31959,14.534596,22.258476,False,False,100.0
+A,Boris Spassky,Vasily Smyslov,1.917192,-1.639622,5.363315,True,True,85.61
+A,Boris Spassky,Mikhail Botvinnik,2.12831,-1.106887,5.197029,True,True,90.65
+A,Boris Spassky,Mikhail Tal,4.186974,-0.141493,8.724216,True,True,97.18
+A,Boris Spassky,Alexander Alekhine,4.394218,1.05165,7.619594,True,False,99.46
+A,Boris Spassky,Emanuel Lasker,4.733306,1.132859,8.247564,True,False,99.56
+A,Boris Spassky,Max Euwe,10.335408,6.195426,14.646699,False,False,100.0
+A,Boris Spassky,Wilhelm Steinitz,16.708788,12.633634,20.904679,False,False,100.0
+A,Vasily Smyslov,Mikhail Botvinnik,0.211118,-2.084043,2.429254,True,True,57.15
+A,Vasily Smyslov,Mikhail Tal,2.269782,-1.828684,6.47937,True,True,86.46
+A,Vasily Smyslov,Alexander Alekhine,2.477027,-0.520813,5.351184,True,True,94.54
+A,Vasily Smyslov,Emanuel Lasker,2.816114,-0.455871,6.012061,True,True,95.28
+A,Vasily Smyslov,Max Euwe,8.418216,4.660942,12.378626,False,False,100.0
+A,Vasily Smyslov,Wilhelm Steinitz,14.791596,10.803352,18.788561,False,False,100.0
+A,Mikhail Botvinnik,Mikhail Tal,2.058664,-1.015701,5.439909,True,True,90.5
+A,Mikhail Botvinnik,Alexander Alekhine,2.265909,-0.242668,4.728147,True,True,96.25
+A,Mikhail Botvinnik,Emanuel Lasker,2.604996,-0.235614,5.456981,True,True,96.4
+A,Mikhail Botvinnik,Max Euwe,8.207098,4.69676,11.859842,False,False,100.0
+A,Mikhail Botvinnik,Wilhelm Steinitz,14.580478,11.055113,18.208093,False,False,100.0
+A,Mikhail Tal,Alexander Alekhine,0.207244,-3.79247,4.055287,True,True,54.33
+A,Mikhail Tal,Emanuel Lasker,0.546332,-3.747588,4.662286,True,True,60.15
+A,Mikhail Tal,Max Euwe,6.148434,1.321669,10.871084,True,False,99.43
+A,Mikhail Tal,Wilhelm Steinitz,12.521814,7.708886,17.214243,False,False,100.0
+A,Alexander Alekhine,Emanuel Lasker,0.339088,-2.674068,3.339128,True,True,58.82
+A,Alexander Alekhine,Max Euwe,5.94119,3.017531,9.285043,False,False,100.0
+A,Alexander Alekhine,Wilhelm Steinitz,12.314569,8.638479,16.030065,False,False,100.0
+A,Emanuel Lasker,Max Euwe,5.602102,1.724606,9.542939,False,False,99.81
+A,Emanuel Lasker,Wilhelm Steinitz,11.975482,8.450576,15.728611,False,False,100.0
+A,Max Euwe,Wilhelm Steinitz,6.37338,1.847811,10.796138,True,False,99.72
+B,Magnus Carlsen,Javokhir Sindarov,4.616152,-0.890502,10.639975,True,True,94.71
+B,Magnus Carlsen,Gukesh Dommaraju,5.024239,-0.143185,11.436936,True,True,97.07
+B,Magnus Carlsen,Ding Liren,5.355374,0.815668,10.477462,True,False,98.91
+B,Magnus Carlsen,Vladimir Kramnik,5.52056,2.127223,9.072962,False,False,99.94
+B,Magnus Carlsen,Viswanathan Anand,6.194207,3.464251,9.164602,False,False,100.0
+B,Magnus Carlsen,Garry Kasparov,6.484449,3.794064,9.094762,False,False,100.0
+B,Magnus Carlsen,Bobby Fischer,6.926912,0.382642,13.989002,True,False,98.18
+B,Magnus Carlsen,Anatoly Karpov,7.040328,4.3213,9.594094,False,False,100.0
+B,Magnus Carlsen,José Raúl Capablanca,7.213516,2.513522,12.528149,False,False,99.9
+B,Magnus Carlsen,Tigran Petrosian,7.676668,4.287762,11.07449,False,False,100.0
+B,Magnus Carlsen,Boris Spassky,9.3382,5.447729,13.26471,False,False,100.0
+B,Magnus Carlsen,Vasily Smyslov,11.246952,7.71396,14.911732,False,False,100.0
+B,Magnus Carlsen,Mikhail Botvinnik,11.725217,8.892903,14.573114,False,False,100.0
+B,Magnus Carlsen,Mikhail Tal,13.476634,8.974011,18.340378,False,False,100.0
+B,Magnus Carlsen,Emanuel Lasker,13.64916,10.105167,17.066831,False,False,100.0
+B,Magnus Carlsen,Alexander Alekhine,14.116037,11.18605,16.990781,False,False,100.0
+B,Magnus Carlsen,Max Euwe,21.873519,17.556643,26.456908,False,False,100.0
+B,Magnus Carlsen,Wilhelm Steinitz,27.837502,23.510579,32.350349,False,False,100.0
+B,Javokhir Sindarov,Gukesh Dommaraju,0.408087,-5.438804,7.034843,True,True,54.27
+B,Javokhir Sindarov,Ding Liren,0.739222,-6.296492,7.748223,True,True,59.39
+B,Javokhir Sindarov,Vladimir Kramnik,0.904408,-5.579427,6.780758,True,True,62.21
+B,Javokhir Sindarov,Viswanathan Anand,1.578055,-4.779459,7.643797,True,True,69.65
+B,Javokhir Sindarov,Garry Kasparov,1.868297,-4.127917,7.352186,True,True,74.77
+B,Javokhir Sindarov,Bobby Fischer,2.31076,-6.446641,11.12894,True,True,69.83
+B,Javokhir Sindarov,Anatoly Karpov,2.424176,-3.668125,7.962389,True,True,80.22
+B,Javokhir Sindarov,José Raúl Capablanca,2.597364,-4.622117,9.722677,True,True,76.69
+B,Javokhir Sindarov,Tigran Petrosian,3.060516,-3.352692,9.05744,True,True,84.27
+B,Javokhir Sindarov,Boris Spassky,4.722048,-1.898628,11.10385,True,True,92.32
+B,Javokhir Sindarov,Vasily Smyslov,6.6308,0.219739,12.772361,True,False,97.81
+B,Javokhir Sindarov,Mikhail Botvinnik,7.109065,1.116666,12.790371,True,False,98.74
+B,Javokhir Sindarov,Mikhail Tal,8.860482,1.96285,15.789171,True,False,99.37
+B,Javokhir Sindarov,Emanuel Lasker,9.033008,2.525419,15.009787,False,False,99.58
+B,Javokhir Sindarov,Alexander Alekhine,9.499885,3.352653,15.150476,False,False,99.69
+B,Javokhir Sindarov,Max Euwe,17.257367,10.47778,24.037943,False,False,100.0
+B,Javokhir Sindarov,Wilhelm Steinitz,23.22135,16.151067,29.985647,False,False,100.0
+B,Gukesh Dommaraju,Ding Liren,0.331134,-5.792945,6.245711,True,True,55.04
+B,Gukesh Dommaraju,Vladimir Kramnik,0.49632,-6.131101,6.180842,True,True,57.1
+B,Gukesh Dommaraju,Viswanathan Anand,1.169967,-5.554678,6.967469,True,True,66.07
+B,Gukesh Dommaraju,Garry Kasparov,1.46021,-4.819975,6.6591,True,True,70.56
+B,Gukesh Dommaraju,Bobby Fischer,1.902672,-6.914134,10.500917,True,True,66.88
+B,Gukesh Dommaraju,Anatoly Karpov,2.016089,-4.308207,7.22079,True,True,76.37
+B,Gukesh Dommaraju,José Raúl Capablanca,2.189277,-5.260828,9.197335,True,True,73.26
+B,Gukesh Dommaraju,Tigran Petrosian,2.652428,-3.842518,8.301927,True,True,80.63
+B,Gukesh Dommaraju,Boris Spassky,4.313961,-2.541853,10.205889,True,True,89.96
+B,Gukesh Dommaraju,Vasily Smyslov,6.222713,-0.472175,12.043027,True,True,96.69
+B,Gukesh Dommaraju,Mikhail Botvinnik,6.700977,0.346757,11.993512,True,False,97.99
+B,Gukesh Dommaraju,Mikhail Tal,8.452395,1.404376,15.033639,True,False,98.84
+B,Gukesh Dommaraju,Emanuel Lasker,8.624921,2.05443,14.249952,True,False,99.3
+B,Gukesh Dommaraju,Alexander Alekhine,9.091798,2.553631,14.465032,False,False,99.55
+B,Gukesh Dommaraju,Max Euwe,16.84928,9.749047,23.260678,False,False,99.99
+B,Gukesh Dommaraju,Wilhelm Steinitz,22.813263,15.763799,29.025577,False,False,100.0
+B,Ding Liren,Vladimir Kramnik,0.165186,-5.280959,5.208819,True,True,52.0
+B,Ding Liren,Viswanathan Anand,0.838833,-4.790407,6.013954,True,True,62.14
+B,Ding Liren,Garry Kasparov,1.129076,-3.973601,5.556197,True,True,68.09
+B,Ding Liren,Bobby Fischer,1.571538,-6.290334,9.351493,True,True,63.43
+B,Ding Liren,Anatoly Karpov,1.684955,-3.493188,6.074069,True,True,76.0
+B,Ding Liren,José Raúl Capablanca,1.858142,-4.670971,8.281018,True,True,71.02
+B,Ding Liren,Tigran Petrosian,2.321294,-3.121622,7.279036,True,True,80.59
+B,Ding Liren,Boris Spassky,3.982827,-1.61029,9.306832,True,True,91.7
+B,Ding Liren,Vasily Smyslov,5.891579,0.284228,11.071961,True,False,98.03
+B,Ding Liren,Mikhail Botvinnik,6.369843,1.272134,10.922169,True,False,99.26
+B,Ding Liren,Mikhail Tal,8.121261,1.944312,14.170842,True,False,99.45
+B,Ding Liren,Emanuel Lasker,8.293787,2.891566,13.165359,False,False,99.81
+B,Ding Liren,Alexander Alekhine,8.760664,3.550258,13.38641,False,False,99.91
+B,Ding Liren,Max Euwe,16.518146,10.35317,22.351527,False,False,100.0
+B,Ding Liren,Wilhelm Steinitz,22.482128,16.308562,28.265911,False,False,100.0
+B,Vladimir Kramnik,Viswanathan Anand,0.673647,-3.07744,4.550754,True,True,63.74
+B,Vladimir Kramnik,Garry Kasparov,0.96389,-2.478961,4.184697,True,True,71.62
+B,Vladimir Kramnik,Bobby Fischer,1.406352,-5.38082,8.816769,True,True,63.6
+B,Vladimir Kramnik,Anatoly Karpov,1.519768,-2.069551,4.790496,True,True,81.07
+B,Vladimir Kramnik,José Raúl Capablanca,1.692956,-3.56007,7.43577,True,True,72.56
+B,Vladimir Kramnik,Tigran Petrosian,2.156108,-1.906143,6.071498,True,True,85.6
+B,Vladimir Kramnik,Boris Spassky,3.817641,-0.61851,8.218935,True,True,95.46
+B,Vladimir Kramnik,Vasily Smyslov,5.726393,1.581882,9.914636,True,False,99.56
+B,Vladimir Kramnik,Mikhail Botvinnik,6.204657,2.612041,9.709075,False,False,99.89
+B,Vladimir Kramnik,Mikhail Tal,7.956074,2.836078,13.178654,False,False,99.85
+B,Vladimir Kramnik,Emanuel Lasker,8.128601,3.940019,12.091659,False,False,99.99
+B,Vladimir Kramnik,Alexander Alekhine,8.595477,4.811837,12.187552,False,False,99.99
+B,Vladimir Kramnik,Max Euwe,16.352959,11.491705,21.435888,False,False,100.0
+B,Vladimir Kramnik,Wilhelm Steinitz,22.316942,17.443084,27.166317,False,False,100.0
+B,Viswanathan Anand,Garry Kasparov,0.290243,-3.252849,3.661806,True,True,56.42
+B,Viswanathan Anand,Bobby Fischer,0.732705,-6.19023,8.243183,True,True,55.42
+B,Viswanathan Anand,Anatoly Karpov,0.846121,-2.718956,4.299764,True,True,68.42
+B,Viswanathan Anand,José Raúl Capablanca,1.019309,-4.222001,6.692502,True,True,63.1
+B,Viswanathan Anand,Tigran Petrosian,1.482461,-2.573844,5.561349,True,True,75.92
+B,Viswanathan Anand,Boris Spassky,3.143994,-1.378697,7.702917,True,True,91.48
+B,Viswanathan Anand,Vasily Smyslov,5.052746,0.775335,9.264195,True,False,99.11
+B,Viswanathan Anand,Mikhail Botvinnik,5.53101,1.859553,9.14724,False,False,99.78
+B,Viswanathan Anand,Mikhail Tal,7.282427,2.199086,12.650758,False,False,99.67
+B,Viswanathan Anand,Emanuel Lasker,7.454954,3.336463,11.53959,False,False,99.95
+B,Viswanathan Anand,Alexander Alekhine,7.92183,4.089584,11.569289,False,False,100.0
+B,Viswanathan Anand,Max Euwe,15.679312,10.77221,20.773945,False,False,100.0
+B,Viswanathan Anand,Wilhelm Steinitz,21.643295,16.740162,26.677812,False,False,100.0
+B,Garry Kasparov,Bobby Fischer,0.442462,-5.918902,7.494839,True,True,52.85
+B,Garry Kasparov,Anatoly Karpov,0.555879,-1.027768,2.096268,True,True,75.04
+B,Garry Kasparov,José Raúl Capablanca,0.729067,-3.957599,6.040431,True,True,60.59
+B,Garry Kasparov,Tigran Petrosian,1.192218,-2.026823,4.511869,True,True,76.01
+B,Garry Kasparov,Boris Spassky,2.853751,-0.852747,6.645922,True,True,93.28
+B,Garry Kasparov,Vasily Smyslov,4.762503,1.401291,8.285336,False,False,99.67
+B,Garry Kasparov,Mikhail Botvinnik,5.240767,2.584988,7.958812,False,False,99.99
+B,Garry Kasparov,Mikhail Tal,6.992185,2.571685,11.704153,False,False,99.94
+B,Garry Kasparov,Emanuel Lasker,7.164711,3.847876,10.52665,False,False,100.0
+B,Garry Kasparov,Alexander Alekhine,7.631588,4.850196,10.416275,False,False,100.0
+B,Garry Kasparov,Max Euwe,15.38907,11.172347,19.922652,False,False,100.0
+B,Garry Kasparov,Wilhelm Steinitz,21.353053,17.274425,25.727418,False,False,100.0
+B,Bobby Fischer,Anatoly Karpov,0.113416,-6.946476,6.504552,True,True,52.73
+B,Bobby Fischer,José Raúl Capablanca,0.286604,-7.920982,8.093187,True,True,53.77
+B,Bobby Fischer,Tigran Petrosian,0.749756,-6.572919,7.508192,True,True,59.69
+B,Bobby Fischer,Boris Spassky,2.411289,-3.186359,7.79757,True,True,81.11
+B,Bobby Fischer,Vasily Smyslov,4.320041,-3.081239,11.345384,True,True,88.34
+B,Bobby Fischer,Mikhail Botvinnik,4.798305,-2.368926,11.355088,True,True,91.52
+B,Bobby Fischer,Mikhail Tal,6.549722,-1.165163,14.198951,True,True,94.98
+B,Bobby Fischer,Emanuel Lasker,6.722249,-0.813811,13.536742,True,True,96.28
+B,Bobby Fischer,Alexander Alekhine,7.189125,0.077472,13.69898,True,False,97.57
+B,Bobby Fischer,Max Euwe,14.946607,7.147879,22.360643,False,False,99.98
+B,Bobby Fischer,Wilhelm Steinitz,20.91059,13.14593,28.377407,False,False,100.0
+B,Anatoly Karpov,José Raúl Capablanca,0.173188,-4.514384,5.496994,True,True,51.74
+B,Anatoly Karpov,Tigran Petrosian,0.636339,-2.590257,4.088348,True,True,64.68
+B,Anatoly Karpov,Boris Spassky,2.297872,-1.385738,6.192719,True,True,88.67
+B,Anatoly Karpov,Vasily Smyslov,4.206624,0.842355,7.745158,True,False,99.24
+B,Anatoly Karpov,Mikhail Botvinnik,4.684889,2.002782,7.444447,False,False,99.95
+B,Anatoly Karpov,Mikhail Tal,6.436306,2.068005,11.245826,False,False,99.87
+B,Anatoly Karpov,Emanuel Lasker,6.608832,3.241865,9.99767,False,False,99.99
+B,Anatoly Karpov,Alexander Alekhine,7.075709,4.259355,9.910836,False,False,100.0
+B,Anatoly Karpov,Max Euwe,14.833191,10.602541,19.396406,False,False,100.0
+B,Anatoly Karpov,Wilhelm Steinitz,20.797174,16.625072,25.188942,False,False,100.0
+B,José Raúl Capablanca,Tigran Petrosian,0.463152,-5.160758,5.643014,True,True,57.43
+B,José Raúl Capablanca,Boris Spassky,2.124685,-3.786957,7.669581,True,True,77.12
+B,José Raúl Capablanca,Vasily Smyslov,4.033436,-1.76546,9.421793,True,True,92.37
+B,José Raúl Capablanca,Mikhail Botvinnik,4.511701,-0.786919,9.360535,True,True,95.23
+B,José Raúl Capablanca,Mikhail Tal,6.263118,-0.170822,12.511756,True,True,97.14
+B,José Raúl Capablanca,Emanuel Lasker,6.435645,1.059688,11.360389,True,False,98.91
+B,José Raúl Capablanca,Alexander Alekhine,6.902521,2.307969,11.128346,True,False,99.76
+B,José Raúl Capablanca,Max Euwe,14.660003,8.553985,20.76062,False,False,100.0
+B,José Raúl Capablanca,Wilhelm Steinitz,20.623986,14.410536,26.576869,False,False,100.0
+B,Tigran Petrosian,Boris Spassky,1.661533,-1.722167,5.174549,True,True,82.8
+B,Tigran Petrosian,Vasily Smyslov,3.570285,-0.434006,7.669285,True,True,95.86
+B,Tigran Petrosian,Mikhail Botvinnik,4.048549,0.827512,7.186091,True,False,99.31
+B,Tigran Petrosian,Mikhail Tal,5.799967,0.844176,11.102481,True,False,98.89
+B,Tigran Petrosian,Emanuel Lasker,5.972493,1.981522,9.85926,False,False,99.85
+B,Tigran Petrosian,Alexander Alekhine,6.439369,2.878312,9.883781,False,False,99.98
+B,Tigran Petrosian,Max Euwe,14.196851,9.364906,19.175098,False,False,100.0
+B,Tigran Petrosian,Wilhelm Steinitz,20.160834,15.477227,25.068729,False,False,100.0
+B,Boris Spassky,Vasily Smyslov,1.908752,-2.601706,6.305381,True,True,80.33
+B,Boris Spassky,Mikhail Botvinnik,2.387016,-1.575092,6.190133,True,True,88.51
+B,Boris Spassky,Mikhail Tal,4.138434,-1.078221,9.744337,True,True,93.74
+B,Boris Spassky,Emanuel Lasker,4.31096,-0.148184,8.558078,True,True,97.23
+B,Boris Spassky,Alexander Alekhine,4.777837,0.735284,8.723682,True,False,98.97
+B,Boris Spassky,Max Euwe,12.535319,7.428471,17.863712,False,False,100.0
+B,Boris Spassky,Wilhelm Steinitz,18.499302,13.424317,23.68704,False,False,100.0
+B,Vasily Smyslov,Mikhail Botvinnik,0.478264,-2.477666,3.328059,True,True,62.66
+B,Vasily Smyslov,Mikhail Tal,2.229682,-2.83154,7.443585,True,True,81.02
+B,Vasily Smyslov,Emanuel Lasker,2.402208,-1.725212,6.434017,True,True,87.3
+B,Vasily Smyslov,Alexander Alekhine,2.869085,-0.962627,6.504707,True,True,93.09
+B,Vasily Smyslov,Max Euwe,10.626567,5.824308,15.687105,False,False,100.0
+B,Vasily Smyslov,Wilhelm Steinitz,16.59055,11.56668,21.615812,False,False,100.0
+B,Mikhail Botvinnik,Mikhail Tal,1.751417,-1.937091,5.866719,True,True,82.03
+B,Mikhail Botvinnik,Emanuel Lasker,1.923944,-1.563928,5.431743,True,True,86.24
+B,Mikhail Botvinnik,Alexander Alekhine,2.39082,-0.643783,5.335679,True,True,94.28
+B,Mikhail Botvinnik,Max Euwe,10.148302,5.748404,14.837711,False,False,100.0
+B,Mikhail Botvinnik,Wilhelm Steinitz,16.112285,11.775417,20.675754,False,False,100.0
+B,Mikhail Tal,Emanuel Lasker,0.172526,-5.066468,5.104961,True,True,51.92
+B,Mikhail Tal,Alexander Alekhine,0.639403,-4.293255,5.2283,True,True,60.8
+B,Mikhail Tal,Max Euwe,8.396885,2.43547,14.269356,False,False,99.7
+B,Mikhail Tal,Wilhelm Steinitz,14.360868,8.437694,20.069893,False,False,100.0
+B,Emanuel Lasker,Alexander Alekhine,0.466877,-3.19913,4.066062,True,True,60.39
+B,Emanuel Lasker,Max Euwe,8.224359,3.42857,13.179848,False,False,99.98
+B,Emanuel Lasker,Wilhelm Steinitz,14.188342,9.885272,18.840421,False,False,100.0
+B,Alexander Alekhine,Max Euwe,7.757482,4.124144,11.911835,False,False,100.0
+B,Alexander Alekhine,Wilhelm Steinitz,13.721465,9.290337,18.267187,False,False,100.0
+B,Max Euwe,Wilhelm Steinitz,5.963983,0.317515,11.488322,True,False,98.2
+C,Magnus Carlsen,Javokhir Sindarov,5.087954,-0.966051,11.801042,True,True,94.55
+C,Magnus Carlsen,Gukesh Dommaraju,5.536754,-0.146336,12.55729,True,True,97.07
+C,Magnus Carlsen,Ding Liren,6.102282,0.997426,11.900016,True,False,99.04
+C,Magnus Carlsen,Vladimir Kramnik,6.581813,2.687644,10.665652,False,False,99.98
+C,Magnus Carlsen,Viswanathan Anand,7.062359,3.97596,10.524211,False,False,100.0
+C,Magnus Carlsen,Bobby Fischer,7.101185,-0.298672,15.087314,True,True,96.89
+C,Magnus Carlsen,Garry Kasparov,7.53267,4.484106,10.478945,False,False,100.0
+C,Magnus Carlsen,José Raúl Capablanca,7.635525,2.249139,13.751544,False,False,99.77
+C,Magnus Carlsen,Anatoly Karpov,7.902034,4.832183,10.806154,False,False,100.0
+C,Magnus Carlsen,Tigran Petrosian,8.10044,4.372438,11.872853,False,False,100.0
+C,Magnus Carlsen,Boris Spassky,10.074234,5.673011,14.483938,False,False,100.0
+C,Magnus Carlsen,Vasily Smyslov,12.151589,8.184617,16.267053,False,False,100.0
+C,Magnus Carlsen,Mikhail Botvinnik,12.523274,9.353054,15.747312,False,False,100.0
+C,Magnus Carlsen,Mikhail Tal,13.991137,8.935945,19.460801,False,False,100.0
+C,Magnus Carlsen,Emanuel Lasker,14.143839,10.241235,17.946243,False,False,100.0
+C,Magnus Carlsen,Alexander Alekhine,14.484533,11.256547,17.699556,False,False,100.0
+C,Magnus Carlsen,Max Euwe,22.874367,18.076929,27.949474,False,False,100.0
+C,Magnus Carlsen,Wilhelm Steinitz,29.128277,24.355,34.121947,False,False,100.0
+C,Javokhir Sindarov,Gukesh Dommaraju,0.4488,-5.933697,7.65794,True,True,54.35
+C,Javokhir Sindarov,Ding Liren,1.014328,-6.768339,8.81441,True,True,61.09
+C,Javokhir Sindarov,Vladimir Kramnik,1.493859,-5.735583,8.05596,True,True,67.22
+C,Javokhir Sindarov,Viswanathan Anand,1.974405,-5.111678,8.759597,True,True,71.82
+C,Javokhir Sindarov,Bobby Fischer,2.013231,-7.801787,11.834419,True,True,65.38
+C,Javokhir Sindarov,Garry Kasparov,2.444716,-4.190788,8.505491,True,True,78.2
+C,Javokhir Sindarov,José Raúl Capablanca,2.547571,-5.481931,10.612996,True,True,73.77
+C,Javokhir Sindarov,Anatoly Karpov,2.81408,-3.920123,9.025682,True,True,81.19
+C,Javokhir Sindarov,Tigran Petrosian,3.012486,-4.0106,9.591895,True,True,81.5
+C,Javokhir Sindarov,Boris Spassky,4.98628,-2.299504,12.070271,True,True,91.24
+C,Javokhir Sindarov,Vasily Smyslov,7.063634,-0.011533,13.822319,True,True,97.49
+C,Javokhir Sindarov,Mikhail Botvinnik,7.43532,0.805129,13.678059,True,False,98.33
+C,Javokhir Sindarov,Mikhail Tal,8.903182,1.247213,16.560844,True,False,98.89
+C,Javokhir Sindarov,Emanuel Lasker,9.055885,1.918582,15.749602,True,False,99.36
+C,Javokhir Sindarov,Alexander Alekhine,9.396578,2.634529,15.667114,False,False,99.51
+C,Javokhir Sindarov,Max Euwe,17.786412,10.315805,25.381228,False,False,99.99
+C,Javokhir Sindarov,Wilhelm Steinitz,24.040323,16.242654,31.467141,False,False,100.0
+C,Gukesh Dommaraju,Ding Liren,0.565528,-6.250296,7.256003,True,True,57.49
+C,Gukesh Dommaraju,Vladimir Kramnik,1.045059,-6.270754,7.331221,True,True,62.6
+C,Gukesh Dommaraju,Viswanathan Anand,1.525605,-5.942934,7.956729,True,True,68.49
+C,Gukesh Dommaraju,Bobby Fischer,1.564432,-8.278094,11.071258,True,True,62.32
+C,Gukesh Dommaraju,Garry Kasparov,1.995916,-4.838359,7.664297,True,True,74.26
+C,Gukesh Dommaraju,José Raúl Capablanca,2.098771,-6.155278,9.96858,True,True,70.17
+C,Gukesh Dommaraju,Anatoly Karpov,2.365281,-4.626373,8.009687,True,True,77.74
+C,Gukesh Dommaraju,Tigran Petrosian,2.563686,-4.573254,8.728074,True,True,77.82
+C,Gukesh Dommaraju,Boris Spassky,4.53748,-3.014727,11.038585,True,True,89.01
+C,Gukesh Dommaraju,Vasily Smyslov,6.614835,-0.69528,13.03272,True,True,96.38
+C,Gukesh Dommaraju,Mikhail Botvinnik,6.98652,0.092056,12.82167,True,False,97.6
+C,Gukesh Dommaraju,Mikhail Tal,8.454383,0.723635,15.694174,True,False,98.2
+C,Gukesh Dommaraju,Emanuel Lasker,8.607086,1.417029,14.788685,True,False,98.8
+C,Gukesh Dommaraju,Alexander Alekhine,8.947779,1.81098,14.740788,False,False,99.1
+C,Gukesh Dommaraju,Max Euwe,17.337613,9.608222,24.322385,False,False,99.97
+C,Gukesh Dommaraju,Wilhelm Steinitz,23.591523,15.830311,30.436729,False,False,100.0
+C,Ding Liren,Vladimir Kramnik,0.479531,-5.736156,6.148179,True,True,56.1
+C,Ding Liren,Viswanathan Anand,0.960077,-5.459187,6.926721,True,True,62.17
+C,Ding Liren,Bobby Fischer,0.998903,-7.821582,9.800845,True,True,56.59
+C,Ding Liren,Garry Kasparov,1.430388,-4.362623,6.367701,True,True,70.02
+C,Ding Liren,José Raúl Capablanca,1.533243,-5.926314,8.863187,True,True,65.06
+C,Ding Liren,Anatoly Karpov,1.799752,-4.104608,6.74646,True,True,74.84
+C,Ding Liren,Tigran Petrosian,1.998158,-4.092626,7.446514,True,True,74.69
+C,Ding Liren,Boris Spassky,3.971951,-2.379324,9.924976,True,True,89.1
+C,Ding Liren,Vasily Smyslov,6.049306,-0.293682,11.845395,True,True,96.9
+C,Ding Liren,Mikhail Botvinnik,6.420992,0.661727,11.535948,True,False,98.57
+C,Ding Liren,Mikhail Tal,7.888854,1.042235,14.61112,True,False,98.66
+C,Ding Liren,Emanuel Lasker,8.041557,1.926797,13.497567,True,False,99.36
+C,Ding Liren,Alexander Alekhine,8.38225,2.476818,13.543367,False,False,99.62
+C,Ding Liren,Max Euwe,16.772084,9.944392,23.263658,False,False,100.0
+C,Ding Liren,Wilhelm Steinitz,23.025995,16.156604,29.548607,False,False,100.0
+C,Vladimir Kramnik,Viswanathan Anand,0.480546,-3.852852,4.956739,True,True,58.48
+C,Vladimir Kramnik,Bobby Fischer,0.519372,-7.285344,8.878075,True,True,52.88
+C,Vladimir Kramnik,Garry Kasparov,0.950857,-3.066988,4.599044,True,True,68.87
+C,Vladimir Kramnik,José Raúl Capablanca,1.053712,-4.981181,7.542098,True,True,62.09
+C,Vladimir Kramnik,Anatoly Karpov,1.320221,-2.814356,5.04489,True,True,75.1
+C,Vladimir Kramnik,Tigran Petrosian,1.518627,-3.086834,5.869897,True,True,74.31
+C,Vladimir Kramnik,Boris Spassky,3.492421,-1.569226,8.46027,True,True,91.28
+C,Vladimir Kramnik,Vasily Smyslov,5.569775,0.791719,10.300318,True,False,98.89
+C,Vladimir Kramnik,Mikhail Botvinnik,5.941461,1.828086,9.887483,False,False,99.64
+C,Vladimir Kramnik,Mikhail Tal,7.409323,1.703723,13.295811,True,False,99.51
+C,Vladimir Kramnik,Emanuel Lasker,7.562026,2.870497,11.959107,False,False,99.93
+C,Vladimir Kramnik,Alexander Alekhine,7.902719,3.667268,11.882128,False,False,99.95
+C,Vladimir Kramnik,Max Euwe,16.292553,10.794901,22.011355,False,False,100.0
+C,Vladimir Kramnik,Wilhelm Steinitz,22.546464,17.082789,28.022517,False,False,100.0
+C,Viswanathan Anand,Bobby Fischer,0.038826,-7.826305,8.537854,True,True,47.95
+C,Viswanathan Anand,Garry Kasparov,0.470311,-3.666467,4.36061,True,True,58.78
+C,Viswanathan Anand,José Raúl Capablanca,0.573166,-5.445435,7.127348,True,True,55.74
+C,Viswanathan Anand,Anatoly Karpov,0.839675,-3.343363,4.796993,True,True,66.04
+C,Viswanathan Anand,Tigran Petrosian,1.038081,-3.57507,5.617796,True,True,67.13
+C,Viswanathan Anand,Boris Spassky,3.011875,-2.221848,8.221882,True,True,87.26
+C,Viswanathan Anand,Vasily Smyslov,5.08923,0.147075,9.968481,True,False,97.85
+C,Viswanathan Anand,Mikhail Botvinnik,5.460915,1.155039,9.638069,True,False,99.16
+C,Viswanathan Anand,Mikhail Tal,6.928777,1.087219,12.977974,True,False,98.92
+C,Viswanathan Anand,Emanuel Lasker,7.08148,2.3659,11.651969,False,False,99.82
+C,Viswanathan Anand,Alexander Alekhine,7.422173,3.028745,11.533821,False,False,99.91
+C,Viswanathan Anand,Max Euwe,15.812008,10.218468,21.537733,False,False,100.0
+C,Viswanathan Anand,Wilhelm Steinitz,22.065918,16.544725,27.708057,False,False,100.0
+C,Bobby Fischer,Garry Kasparov,0.431485,-7.503791,7.664524,True,True,56.49
+C,Bobby Fischer,José Raúl Capablanca,0.534339,-8.800977,9.411837,True,True,55.71
+C,Bobby Fischer,Anatoly Karpov,0.800849,-7.1681,8.065403,True,True,59.57
+C,Bobby Fischer,Tigran Petrosian,0.999255,-7.14396,8.61922,True,True,61.19
+C,Bobby Fischer,Boris Spassky,2.973048,-3.293599,9.04064,True,True,83.54
+C,Bobby Fischer,Vasily Smyslov,5.050403,-3.263777,12.97743,True,True,89.06
+C,Bobby Fischer,Mikhail Botvinnik,5.422089,-2.623111,12.819456,True,True,91.55
+C,Bobby Fischer,Mikhail Tal,6.889951,-1.888722,15.5293,True,True,93.89
+C,Bobby Fischer,Emanuel Lasker,7.042654,-1.281562,14.733469,True,True,95.23
+C,Bobby Fischer,Alexander Alekhine,7.383347,-0.674677,14.798047,True,True,96.62
+C,Bobby Fischer,Max Euwe,15.773181,7.031299,24.137485,False,False,99.97
+C,Bobby Fischer,Wilhelm Steinitz,22.027092,13.313504,30.434488,False,False,100.0
+C,Garry Kasparov,José Raúl Capablanca,0.102855,-5.308319,6.171887,True,True,50.27
+C,Garry Kasparov,Anatoly Karpov,0.369364,-1.429475,2.126767,True,True,65.0
+C,Garry Kasparov,Tigran Petrosian,0.56777,-3.000766,4.246014,True,True,61.54
+C,Garry Kasparov,Boris Spassky,2.541564,-1.682861,6.88615,True,True,87.97
+C,Garry Kasparov,Vasily Smyslov,4.618918,0.806963,8.674532,True,False,99.03
+C,Garry Kasparov,Mikhail Botvinnik,4.990604,1.988276,8.087644,False,False,99.93
+C,Garry Kasparov,Mikhail Tal,6.458466,1.504067,11.761618,True,False,99.57
+C,Garry Kasparov,Emanuel Lasker,6.611169,2.926569,10.365954,False,False,99.97
+C,Garry Kasparov,Alexander Alekhine,6.951862,3.847397,10.056491,False,False,100.0
+C,Garry Kasparov,Max Euwe,15.341696,10.573747,20.45809,False,False,100.0
+C,Garry Kasparov,Wilhelm Steinitz,21.595607,17.065165,26.475947,False,False,100.0
+C,José Raúl Capablanca,Anatoly Karpov,0.26651,-5.820981,5.687322,True,True,54.61
+C,José Raúl Capablanca,Tigran Petrosian,0.464915,-5.926006,6.351075,True,True,56.87
+C,José Raúl Capablanca,Boris Spassky,2.438709,-4.284224,8.808515,True,True,77.4
+C,José Raúl Capablanca,Vasily Smyslov,4.516064,-2.003202,10.673905,True,True,92.05
+C,José Raúl Capablanca,Mikhail Botvinnik,4.887749,-1.16926,10.41057,True,True,94.61
+C,José Raúl Capablanca,Mikhail Tal,6.355612,-0.891757,13.43085,True,True,95.98
+C,José Raúl Capablanca,Emanuel Lasker,6.508315,0.42742,12.072943,True,False,98.2
+C,José Raúl Capablanca,Alexander Alekhine,6.849008,1.652417,11.648257,True,False,99.43
+C,José Raúl Capablanca,Max Euwe,15.238842,8.303717,22.166322,False,False,100.0
+C,José Raúl Capablanca,Wilhelm Steinitz,21.492752,14.415947,28.177677,False,False,100.0
+C,Anatoly Karpov,Tigran Petrosian,0.198406,-3.364328,3.980217,True,True,53.71
+C,Anatoly Karpov,Boris Spassky,2.172199,-1.98448,6.550258,True,True,84.16
+C,Anatoly Karpov,Vasily Smyslov,4.249554,0.446877,8.328397,True,False,98.59
+C,Anatoly Karpov,Mikhail Botvinnik,4.62124,1.557419,7.756583,False,False,99.86
+C,Anatoly Karpov,Mikhail Tal,6.089102,1.169472,11.489634,True,False,99.29
+C,Anatoly Karpov,Emanuel Lasker,6.241805,2.502252,10.022913,False,False,99.94
+C,Anatoly Karpov,Alexander Alekhine,6.582498,3.461185,9.719853,False,False,99.99
+C,Anatoly Karpov,Max Euwe,14.972332,10.267844,20.09732,False,False,100.0
+C,Anatoly Karpov,Wilhelm Steinitz,21.226243,16.594306,26.107044,False,False,100.0
+C,Tigran Petrosian,Boris Spassky,1.973794,-1.755464,5.893016,True,True,84.14
+C,Tigran Petrosian,Vasily Smyslov,4.051149,-0.437701,8.591061,True,True,96.22
+C,Tigran Petrosian,Mikhail Botvinnik,4.422834,0.88777,7.90417,True,False,99.24
+C,Tigran Petrosian,Mikhail Tal,5.890696,0.426192,11.775482,True,False,98.33
+C,Tigran Petrosian,Emanuel Lasker,6.043399,1.691362,10.3181,True,False,99.69
+C,Tigran Petrosian,Alexander Alekhine,6.384092,2.492268,10.094405,False,False,99.94
+C,Tigran Petrosian,Max Euwe,14.773927,9.516023,20.40108,False,False,100.0
+C,Tigran Petrosian,Wilhelm Steinitz,21.027837,15.848788,26.33784,False,False,100.0
+C,Boris Spassky,Vasily Smyslov,2.077355,-2.998289,7.06341,True,True,79.59
+C,Boris Spassky,Mikhail Botvinnik,2.449041,-2.034146,6.772497,True,True,86.09
+C,Boris Spassky,Mikhail Tal,3.916903,-1.85191,10.250603,True,True,90.5
+C,Boris Spassky,Emanuel Lasker,4.069606,-0.86076,8.800101,True,True,94.71
+C,Boris Spassky,Alexander Alekhine,4.410299,-0.151074,8.790034,True,True,97.02
+C,Boris Spassky,Max Euwe,12.800133,7.127675,18.813335,False,False,100.0
+C,Boris Spassky,Wilhelm Steinitz,19.054043,13.392324,24.811659,False,False,100.0
+C,Vasily Smyslov,Mikhail Botvinnik,0.371686,-2.922007,3.538424,True,True,58.79
+C,Vasily Smyslov,Mikhail Tal,1.839548,-3.865518,7.707581,True,True,74.06
+C,Vasily Smyslov,Emanuel Lasker,1.992251,-2.619811,6.497895,True,True,80.63
+C,Vasily Smyslov,Alexander Alekhine,2.332944,-1.946608,6.333566,True,True,86.71
+C,Vasily Smyslov,Max Euwe,10.722778,5.303846,16.394206,False,False,100.0
+C,Vasily Smyslov,Wilhelm Steinitz,16.976689,11.45161,22.572677,False,False,100.0
+C,Mikhail Botvinnik,Mikhail Tal,1.467862,-2.637608,6.044612,True,True,75.71
+C,Mikhail Botvinnik,Emanuel Lasker,1.620565,-2.267153,5.535843,True,True,79.77
+C,Mikhail Botvinnik,Alexander Alekhine,1.961258,-1.395546,5.256226,True,True,87.77
+C,Mikhail Botvinnik,Max Euwe,10.351092,5.463264,15.555423,False,False,100.0
+C,Mikhail Botvinnik,Wilhelm Steinitz,16.605003,11.793153,21.636378,False,False,100.0
+C,Mikhail Tal,Emanuel Lasker,0.152703,-5.71737,5.646995,True,True,51.36
+C,Mikhail Tal,Alexander Alekhine,0.493396,-4.929218,5.53172,True,True,57.06
+C,Mikhail Tal,Max Euwe,8.88323,2.252953,15.458695,True,False,99.56
+C,Mikhail Tal,Wilhelm Steinitz,15.137141,8.538773,21.466754,False,False,100.0
+C,Emanuel Lasker,Alexander Alekhine,0.340693,-3.61406,4.292791,True,True,57.13
+C,Emanuel Lasker,Max Euwe,8.730527,3.400138,14.211505,False,False,99.95
+C,Emanuel Lasker,Wilhelm Steinitz,14.984438,10.32608,20.09736,False,False,100.0
+C,Alexander Alekhine,Max Euwe,8.389834,4.379385,13.011814,False,False,100.0
+C,Alexander Alekhine,Wilhelm Steinitz,14.643745,9.863652,19.700475,False,False,100.0
+C,Max Euwe,Wilhelm Steinitz,6.253911,-0.01156,12.396595,True,True,97.45
+D,Magnus Carlsen,Javokhir Sindarov,2.244326,-1.433683,6.36101,True,True,86.92
+D,Magnus Carlsen,Viswanathan Anand,3.059041,1.412864,4.808158,False,False,99.97
+D,Magnus Carlsen,Garry Kasparov,3.716009,2.174232,5.314034,False,False,100.0
+D,Magnus Carlsen,Gukesh Dommaraju,3.849886,0.468036,8.084559,True,False,98.89
+D,Magnus Carlsen,Vladimir Kramnik,3.853419,1.421468,6.332882,False,False,99.94
+D,Magnus Carlsen,Anatoly Karpov,4.084852,2.517868,5.626298,False,False,100.0
+D,Magnus Carlsen,Ding Liren,4.195653,1.499384,7.283748,False,False,99.9
+D,Magnus Carlsen,Bobby Fischer,5.148047,1.581391,9.02368,False,False,99.84
+D,Magnus Carlsen,José Raúl Capablanca,5.787401,2.535435,9.356209,False,False,99.98
+D,Magnus Carlsen,Tigran Petrosian,5.806202,3.699229,7.920407,False,False,100.0
+D,Magnus Carlsen,Boris Spassky,6.619954,4.416149,8.860582,False,False,100.0
+D,Magnus Carlsen,Vasily Smyslov,8.395186,6.223272,10.771044,False,False,100.0
+D,Magnus Carlsen,Mikhail Botvinnik,9.084734,7.368041,10.906985,False,False,100.0
+D,Magnus Carlsen,Alexander Alekhine,10.28427,8.473657,12.110547,False,False,100.0
+D,Magnus Carlsen,Mikhail Tal,11.082906,8.177097,14.301404,False,False,100.0
+D,Magnus Carlsen,Emanuel Lasker,11.150034,8.924929,13.513355,False,False,100.0
+D,Magnus Carlsen,Max Euwe,15.25507,12.31006,18.402642,False,False,100.0
+D,Magnus Carlsen,Wilhelm Steinitz,21.113165,18.182769,24.222759,False,False,100.0
+D,Javokhir Sindarov,Viswanathan Anand,0.814714,-3.441356,4.687988,True,True,66.97
+D,Javokhir Sindarov,Garry Kasparov,1.471682,-2.597141,5.182326,True,True,77.94
+D,Javokhir Sindarov,Gukesh Dommaraju,1.60556,-2.655529,6.400533,True,True,76.48
+D,Javokhir Sindarov,Vladimir Kramnik,1.609093,-2.921838,5.784295,True,True,76.84
+D,Javokhir Sindarov,Anatoly Karpov,1.840526,-2.225906,5.559917,True,True,82.61
+D,Javokhir Sindarov,Ding Liren,1.951327,-2.659191,6.512982,True,True,80.63
+D,Javokhir Sindarov,Bobby Fischer,2.903721,-2.366618,8.110387,True,True,86.12
+D,Javokhir Sindarov,José Raúl Capablanca,3.543075,-1.523067,8.463682,True,True,92.12
+D,Javokhir Sindarov,Tigran Petrosian,3.561875,-0.803962,7.65646,True,True,94.86
+D,Javokhir Sindarov,Boris Spassky,4.375628,-0.017876,8.500323,True,True,97.47
+D,Javokhir Sindarov,Vasily Smyslov,6.15086,1.750774,10.260663,False,False,99.6
+D,Javokhir Sindarov,Mikhail Botvinnik,6.840408,2.687267,10.642367,False,False,99.86
+D,Javokhir Sindarov,Alexander Alekhine,8.039944,3.823078,11.851746,False,False,99.96
+D,Javokhir Sindarov,Mikhail Tal,8.83858,4.019493,13.590337,False,False,99.96
+D,Javokhir Sindarov,Emanuel Lasker,8.905708,4.476751,12.985458,False,False,99.98
+D,Javokhir Sindarov,Max Euwe,13.010744,8.193864,17.687223,False,False,100.0
+D,Javokhir Sindarov,Wilhelm Steinitz,18.868838,14.008412,23.45057,False,False,100.0
+D,Viswanathan Anand,Garry Kasparov,0.656968,-1.315445,2.614172,True,True,74.63
+D,Viswanathan Anand,Gukesh Dommaraju,0.790846,-2.869064,5.181516,True,True,63.64
+D,Viswanathan Anand,Vladimir Kramnik,0.794378,-1.738018,3.327859,True,True,72.34
+D,Viswanathan Anand,Anatoly Karpov,1.025811,-1.004389,2.909534,True,True,84.42
+D,Viswanathan Anand,Ding Liren,1.136613,-1.890843,4.416645,True,True,76.64
+D,Viswanathan Anand,Bobby Fischer,2.089007,-1.753086,6.162072,True,True,85.32
+D,Viswanathan Anand,José Raúl Capablanca,2.72836,-0.757786,6.474346,True,True,93.18
+D,Viswanathan Anand,Tigran Petrosian,2.747161,0.30392,5.218565,True,False,98.46
+D,Viswanathan Anand,Boris Spassky,3.560913,1.010477,6.111224,False,False,99.73
+D,Viswanathan Anand,Vasily Smyslov,5.336146,2.798534,7.908859,False,False,100.0
+D,Viswanathan Anand,Mikhail Botvinnik,6.025693,3.844609,8.125393,False,False,100.0
+D,Viswanathan Anand,Alexander Alekhine,7.225229,4.97858,9.371657,False,False,100.0
+D,Viswanathan Anand,Mikhail Tal,8.023865,4.826827,11.389739,False,False,100.0
+D,Viswanathan Anand,Emanuel Lasker,8.090993,5.556776,10.670842,False,False,100.0
+D,Viswanathan Anand,Max Euwe,12.196029,9.007771,15.561837,False,False,100.0
+D,Viswanathan Anand,Wilhelm Steinitz,18.054124,14.836202,21.389237,False,False,100.0
+D,Garry Kasparov,Gukesh Dommaraju,0.133878,-3.375231,4.399013,True,True,50.4
+D,Garry Kasparov,Vladimir Kramnik,0.13741,-2.219816,2.58787,True,True,52.83
+D,Garry Kasparov,Anatoly Karpov,0.368843,-0.895338,1.560636,True,True,71.35
+D,Garry Kasparov,Ding Liren,0.479645,-2.270735,3.5353,True,True,62.22
+D,Garry Kasparov,Bobby Fischer,1.432039,-2.242995,5.29604,True,True,76.41
+D,Garry Kasparov,José Raúl Capablanca,2.071392,-1.195509,5.62911,True,True,88.08
+D,Garry Kasparov,Tigran Petrosian,2.090193,-0.078866,4.315547,True,True,96.93
+D,Garry Kasparov,Boris Spassky,2.903945,0.648084,5.187591,True,False,99.47
+D,Garry Kasparov,Vasily Smyslov,4.679178,2.434707,7.063663,False,False,99.99
+D,Garry Kasparov,Mikhail Botvinnik,5.368725,3.591848,7.144901,False,False,100.0
+D,Garry Kasparov,Alexander Alekhine,6.568261,4.666142,8.446942,False,False,100.0
+D,Garry Kasparov,Mikhail Tal,7.366897,4.392187,10.555256,False,False,100.0
+D,Garry Kasparov,Emanuel Lasker,7.434025,5.100787,9.782653,False,False,100.0
+D,Garry Kasparov,Max Euwe,11.539061,8.544399,14.681749,False,False,100.0
+D,Garry Kasparov,Wilhelm Steinitz,17.397156,14.465201,20.455269,False,False,100.0
+D,Gukesh Dommaraju,Vladimir Kramnik,0.003533,-4.610612,4.072953,True,True,51.27
+D,Gukesh Dommaraju,Anatoly Karpov,0.234966,-4.029286,3.706811,True,True,57.02
+D,Gukesh Dommaraju,Ding Liren,0.345767,-3.565474,4.1852,True,True,58.71
+D,Gukesh Dommaraju,Bobby Fischer,1.298161,-4.062945,6.224802,True,True,69.62
+D,Gukesh Dommaraju,José Raúl Capablanca,1.937515,-3.223295,6.747843,True,True,78.78
+D,Gukesh Dommaraju,Tigran Petrosian,1.956315,-2.464161,5.705624,True,True,82.57
+D,Gukesh Dommaraju,Boris Spassky,2.770068,-1.695069,6.54881,True,True,89.92
+D,Gukesh Dommaraju,Vasily Smyslov,4.5453,0.007667,8.469552,True,False,97.52
+D,Gukesh Dommaraju,Mikhail Botvinnik,5.234848,0.922875,8.815593,True,False,98.92
+D,Gukesh Dommaraju,Alexander Alekhine,6.434384,2.002003,9.986365,False,False,99.69
+D,Gukesh Dommaraju,Mikhail Tal,7.23302,2.406869,11.68517,False,False,99.72
+D,Gukesh Dommaraju,Emanuel Lasker,7.300148,2.83234,11.15836,False,False,99.82
+D,Gukesh Dommaraju,Max Euwe,11.405184,6.573643,15.825738,False,False,100.0
+D,Gukesh Dommaraju,Wilhelm Steinitz,17.263279,12.382499,21.670592,False,False,100.0
+D,Vladimir Kramnik,Anatoly Karpov,0.231433,-2.357476,2.683372,True,True,58.16
+D,Vladimir Kramnik,Ding Liren,0.342234,-3.084146,3.972214,True,True,58.42
+D,Vladimir Kramnik,Bobby Fischer,1.294628,-2.808764,5.600909,True,True,71.95
+D,Vladimir Kramnik,José Raúl Capablanca,1.933982,-1.862555,6.00512,True,True,83.19
+D,Vladimir Kramnik,Tigran Petrosian,1.952782,-0.941495,4.785148,True,True,90.78
+D,Vladimir Kramnik,Boris Spassky,2.766535,-0.176172,5.678292,True,True,96.6
+D,Vladimir Kramnik,Vasily Smyslov,4.541767,1.557452,7.522094,False,False,99.81
+D,Vladimir Kramnik,Mikhail Botvinnik,5.231315,2.551873,7.832984,False,False,99.98
+D,Vladimir Kramnik,Alexander Alekhine,6.430851,3.696136,9.104502,False,False,100.0
+D,Vladimir Kramnik,Mikhail Tal,7.229487,3.629154,10.908378,False,False,100.0
+D,Vladimir Kramnik,Emanuel Lasker,7.296615,4.298732,10.281607,False,False,100.0
+D,Vladimir Kramnik,Max Euwe,11.401651,7.814556,15.102766,False,False,100.0
+D,Vladimir Kramnik,Wilhelm Steinitz,17.259746,13.736806,20.84266,False,False,100.0
+D,Anatoly Karpov,Ding Liren,0.110801,-2.594307,3.212192,True,True,53.23
+D,Anatoly Karpov,Bobby Fischer,1.063195,-2.596452,4.997887,True,True,69.89
+D,Anatoly Karpov,José Raúl Capablanca,1.702549,-1.615972,5.326262,True,True,83.41
+D,Anatoly Karpov,Tigran Petrosian,1.72135,-0.421598,3.93754,True,True,94.26
+D,Anatoly Karpov,Boris Spassky,2.535102,0.312822,4.824071,True,False,98.84
+D,Anatoly Karpov,Vasily Smyslov,4.310334,2.096691,6.679427,False,False,99.97
+D,Anatoly Karpov,Mikhail Botvinnik,4.999882,3.270913,6.835716,False,False,100.0
+D,Anatoly Karpov,Alexander Alekhine,6.199418,4.316183,8.064737,False,False,100.0
+D,Anatoly Karpov,Mikhail Tal,6.998054,4.058751,10.219747,False,False,100.0
+D,Anatoly Karpov,Emanuel Lasker,7.065182,4.749806,9.433115,False,False,100.0
+D,Anatoly Karpov,Max Euwe,11.170218,8.239728,14.301652,False,False,100.0
+D,Anatoly Karpov,Wilhelm Steinitz,17.028313,14.062261,20.137114,False,False,100.0
+D,Ding Liren,Bobby Fischer,0.952394,-3.513372,5.357172,True,True,64.78
+D,Ding Liren,José Raúl Capablanca,1.591748,-2.649347,5.836618,True,True,76.52
+D,Ding Liren,Tigran Petrosian,1.610548,-1.788587,4.702812,True,True,83.22
+D,Ding Liren,Boris Spassky,2.424301,-0.965794,5.619159,True,True,92.23
+D,Ding Liren,Vasily Smyslov,4.199533,0.710692,7.432244,True,False,99.14
+D,Ding Liren,Mikhail Botvinnik,4.889081,1.759959,7.710846,False,False,99.84
+D,Ding Liren,Alexander Alekhine,6.088617,2.875305,8.981233,False,False,99.96
+D,Ding Liren,Mikhail Tal,6.887253,2.934321,10.820573,False,False,99.99
+D,Ding Liren,Emanuel Lasker,6.954381,3.51274,10.143602,False,False,99.99
+D,Ding Liren,Max Euwe,11.059417,7.070702,14.898179,False,False,100.0
+D,Ding Liren,Wilhelm Steinitz,16.917511,12.846581,20.778944,False,False,100.0
+D,Bobby Fischer,José Raúl Capablanca,0.639354,-4.241726,5.458694,True,True,60.58
+D,Bobby Fischer,Tigran Petrosian,0.658154,-3.489644,4.524001,True,True,63.65
+D,Bobby Fischer,Boris Spassky,1.471907,-1.929555,4.649787,True,True,81.71
+D,Bobby Fischer,Vasily Smyslov,3.247139,-0.915335,7.268421,True,True,93.85
+D,Bobby Fischer,Mikhail Botvinnik,3.936687,-0.015333,7.673174,True,True,97.43
+D,Bobby Fischer,Alexander Alekhine,5.136222,1.070237,8.804323,True,False,99.33
+D,Bobby Fischer,Mikhail Tal,5.934858,1.374478,10.584427,True,False,99.42
+D,Bobby Fischer,Emanuel Lasker,6.001987,1.806514,10.018639,False,False,99.68
+D,Bobby Fischer,Max Euwe,10.107023,5.495848,14.643921,False,False,100.0
+D,Bobby Fischer,Wilhelm Steinitz,15.965117,11.373687,20.493034,False,False,100.0
+D,José Raúl Capablanca,Tigran Petrosian,0.018801,-3.885206,3.605026,True,True,51.15
+D,José Raúl Capablanca,Boris Spassky,0.832553,-3.109664,4.538027,True,True,67.07
+D,José Raúl Capablanca,Vasily Smyslov,2.607786,-1.307899,6.318326,True,True,91.13
+D,José Raúl Capablanca,Mikhail Botvinnik,3.297333,-0.424146,6.689479,True,True,96.21
+D,José Raúl Capablanca,Alexander Alekhine,4.496869,1.166502,7.668347,True,False,99.5
+D,José Raúl Capablanca,Mikhail Tal,5.295505,0.941272,9.60012,True,False,99.0
+D,José Raúl Capablanca,Emanuel Lasker,5.362633,1.7363,8.78386,True,False,99.71
+D,José Raúl Capablanca,Max Euwe,9.467669,5.190466,13.718267,False,False,100.0
+D,José Raúl Capablanca,Wilhelm Steinitz,15.325764,10.860985,19.612334,False,False,100.0
+D,Tigran Petrosian,Boris Spassky,0.813752,-1.39367,3.0895,True,True,76.37
+D,Tigran Petrosian,Vasily Smyslov,2.588985,-0.093168,5.318904,True,True,97.02
+D,Tigran Petrosian,Mikhail Botvinnik,3.278532,1.122273,5.443309,False,False,99.77
+D,Tigran Petrosian,Alexander Alekhine,4.478068,2.060479,6.807626,False,False,99.96
+D,Tigran Petrosian,Mikhail Tal,5.276704,1.882444,8.81536,False,False,99.9
+D,Tigran Petrosian,Emanuel Lasker,5.343833,2.610356,8.077138,False,False,99.99
+D,Tigran Petrosian,Max Euwe,9.448868,6.090967,12.93293,False,False,100.0
+D,Tigran Petrosian,Wilhelm Steinitz,15.306963,12.010754,18.745347,False,False,100.0
+D,Boris Spassky,Vasily Smyslov,1.775232,-0.931943,4.569542,True,True,89.77
+D,Boris Spassky,Mikhail Botvinnik,2.46478,0.0837,4.855079,True,False,97.94
+D,Boris Spassky,Alexander Alekhine,3.664316,1.181284,6.07858,False,False,99.84
+D,Boris Spassky,Mikhail Tal,4.462952,1.105375,8.063401,True,False,99.49
+D,Boris Spassky,Emanuel Lasker,4.53008,1.74364,7.328401,False,False,99.93
+D,Boris Spassky,Max Euwe,8.635116,5.306149,12.117195,False,False,100.0
+D,Boris Spassky,Wilhelm Steinitz,14.493211,11.139272,18.028048,False,False,100.0
+D,Vasily Smyslov,Mikhail Botvinnik,0.689548,-1.279513,2.606412,True,True,75.82
+D,Vasily Smyslov,Alexander Alekhine,1.889083,-0.680023,4.324562,True,True,92.97
+D,Vasily Smyslov,Mikhail Tal,2.687719,-0.728709,6.229054,True,True,93.71
+D,Vasily Smyslov,Emanuel Lasker,2.754848,-0.03495,5.51717,True,True,97.34
+D,Vasily Smyslov,Max Euwe,6.859884,3.440461,10.368187,False,False,100.0
+D,Vasily Smyslov,Wilhelm Steinitz,12.717978,9.275546,16.239994,False,False,100.0
+D,Mikhail Botvinnik,Alexander Alekhine,1.199536,-0.82357,3.195993,True,True,87.55
+D,Mikhail Botvinnik,Mikhail Tal,1.998172,-0.618425,4.843572,True,True,93.02
+D,Mikhail Botvinnik,Emanuel Lasker,2.0653,-0.368068,4.534893,True,True,95.44
+D,Mikhail Botvinnik,Max Euwe,6.170336,3.065744,9.405317,False,False,100.0
+D,Mikhail Botvinnik,Wilhelm Steinitz,12.028431,8.942812,15.262372,False,False,100.0
+D,Alexander Alekhine,Mikhail Tal,0.798636,-2.311418,4.173254,True,True,68.81
+D,Alexander Alekhine,Emanuel Lasker,0.865764,-1.67297,3.418254,True,True,75.52
+D,Alexander Alekhine,Max Euwe,4.9708,2.310616,7.946028,False,False,100.0
+D,Alexander Alekhine,Wilhelm Steinitz,10.828895,7.700058,14.069176,False,False,100.0
+D,Mikhail Tal,Emanuel Lasker,0.067128,-3.520093,3.429288,True,True,51.88
+D,Mikhail Tal,Max Euwe,4.172164,0.054387,8.291566,True,False,97.63
+D,Mikhail Tal,Wilhelm Steinitz,10.030259,5.904398,13.992982,False,False,100.0
+D,Emanuel Lasker,Max Euwe,4.105036,0.749936,7.656211,True,False,99.02
+D,Emanuel Lasker,Wilhelm Steinitz,9.963131,6.827277,13.261709,False,False,100.0
+D,Max Euwe,Wilhelm Steinitz,5.858095,1.820116,9.838224,False,False,99.82
+E,Magnus Carlsen,Javokhir Sindarov,2.501938,-1.880352,7.321996,True,True,85.32
+E,Magnus Carlsen,Viswanathan Anand,4.212982,2.090874,6.498193,False,False,99.99
+E,Magnus Carlsen,Gukesh Dommaraju,4.55763,0.42356,9.955331,True,False,98.7
+E,Magnus Carlsen,Garry Kasparov,5.021228,3.074885,7.058827,False,False,100.0
+E,Magnus Carlsen,Ding Liren,5.315216,1.917445,9.308334,False,False,99.9
+E,Magnus Carlsen,Vladimir Kramnik,5.353226,2.283854,8.528081,False,False,99.99
+E,Magnus Carlsen,Anatoly Karpov,5.414568,3.471416,7.330167,False,False,100.0
+E,Magnus Carlsen,Bobby Fischer,6.23984,1.814505,10.973403,False,False,99.77
+E,Magnus Carlsen,Tigran Petrosian,6.968581,4.379608,9.600202,False,False,100.0
+E,Magnus Carlsen,José Raúl Capablanca,7.083741,3.011299,11.597967,False,False,99.96
+E,Magnus Carlsen,Boris Spassky,7.868589,5.186696,10.594463,False,False,100.0
+E,Magnus Carlsen,Vasily Smyslov,9.753449,7.031038,12.719901,False,False,100.0
+E,Magnus Carlsen,Mikhail Botvinnik,10.459664,8.330491,12.68877,False,False,100.0
+E,Magnus Carlsen,Alexander Alekhine,11.94319,9.7885,14.113301,False,False,100.0
+E,Magnus Carlsen,Mikhail Tal,12.112882,8.59665,16.000091,False,False,100.0
+E,Magnus Carlsen,Emanuel Lasker,12.440007,9.72399,15.281988,False,False,100.0
+E,Magnus Carlsen,Max Euwe,18.533904,14.905138,22.489764,False,False,100.0
+E,Magnus Carlsen,Wilhelm Steinitz,24.347915,20.715071,28.24814,False,False,100.0
+E,Javokhir Sindarov,Viswanathan Anand,1.711044,-3.405321,6.437445,True,True,76.45
+E,Javokhir Sindarov,Gukesh Dommaraju,2.055692,-3.078317,8.110183,True,True,77.44
+E,Javokhir Sindarov,Garry Kasparov,2.51929,-2.298002,7.006835,True,True,85.79
+E,Javokhir Sindarov,Ding Liren,2.813278,-2.762499,8.38403,True,True,84.48
+E,Javokhir Sindarov,Vladimir Kramnik,2.851288,-2.537381,7.905503,True,True,86.06
+E,Javokhir Sindarov,Anatoly Karpov,2.91263,-1.88224,7.345399,True,True,88.85
+E,Javokhir Sindarov,Bobby Fischer,3.737902,-2.59345,9.997868,True,True,87.97
+E,Javokhir Sindarov,Tigran Petrosian,4.466643,-0.651529,9.373851,True,True,95.7
+E,Javokhir Sindarov,José Raúl Capablanca,4.581803,-1.503455,10.572044,True,True,93.25
+E,Javokhir Sindarov,Boris Spassky,5.366651,0.179335,10.299516,True,False,97.85
+E,Javokhir Sindarov,Vasily Smyslov,7.251511,1.96707,12.282524,False,False,99.59
+E,Javokhir Sindarov,Mikhail Botvinnik,7.957726,3.068721,12.516629,False,False,99.83
+E,Javokhir Sindarov,Alexander Alekhine,9.441252,4.483989,13.966434,False,False,99.98
+E,Javokhir Sindarov,Mikhail Tal,9.610944,3.932238,15.240191,False,False,99.88
+E,Javokhir Sindarov,Emanuel Lasker,9.938069,4.72743,14.819658,False,False,99.97
+E,Javokhir Sindarov,Max Euwe,16.031966,10.292641,21.758832,False,False,100.0
+E,Javokhir Sindarov,Wilhelm Steinitz,21.845977,16.023542,27.373034,False,False,100.0
+E,Viswanathan Anand,Gukesh Dommaraju,0.344648,-4.220269,5.996225,True,True,53.32
+E,Viswanathan Anand,Garry Kasparov,0.808246,-1.806529,3.39734,True,True,72.97
+E,Viswanathan Anand,Ding Liren,1.102233,-2.75128,5.410699,True,True,70.95
+E,Viswanathan Anand,Vladimir Kramnik,1.140244,-2.136167,4.391359,True,True,74.7
+E,Viswanathan Anand,Anatoly Karpov,1.201586,-1.453965,3.645429,True,True,81.93
+E,Viswanathan Anand,Bobby Fischer,2.026857,-2.836307,7.017593,True,True,78.33
+E,Viswanathan Anand,Tigran Petrosian,2.755599,-0.372724,5.906164,True,True,95.81
+E,Viswanathan Anand,José Raúl Capablanca,2.870758,-1.583406,7.57672,True,True,89.01
+E,Viswanathan Anand,Boris Spassky,3.655606,0.368102,6.877972,True,False,98.63
+E,Viswanathan Anand,Vasily Smyslov,5.540467,2.280103,8.827495,False,False,99.91
+E,Viswanathan Anand,Mikhail Botvinnik,6.246681,3.438511,8.963183,False,False,100.0
+E,Viswanathan Anand,Alexander Alekhine,7.730208,4.904832,10.430879,False,False,100.0
+E,Viswanathan Anand,Mikhail Tal,7.8999,3.897513,12.038556,False,False,100.0
+E,Viswanathan Anand,Emanuel Lasker,8.227025,5.040853,11.45017,False,False,100.0
+E,Viswanathan Anand,Max Euwe,14.320921,10.296678,18.599943,False,False,100.0
+E,Viswanathan Anand,Wilhelm Steinitz,20.134933,15.998204,24.386637,False,False,100.0
+E,Gukesh Dommaraju,Garry Kasparov,0.463598,-4.956784,4.781243,True,True,60.23
+E,Gukesh Dommaraju,Ding Liren,0.757586,-4.203392,5.610298,True,True,64.0
+E,Gukesh Dommaraju,Vladimir Kramnik,0.795596,-5.065989,5.883609,True,True,62.85
+E,Gukesh Dommaraju,Anatoly Karpov,0.856939,-4.564871,5.135486,True,True,65.56
+E,Gukesh Dommaraju,Bobby Fischer,1.68221,-5.122435,7.740011,True,True,70.24
+E,Gukesh Dommaraju,Tigran Petrosian,2.410952,-3.211409,7.051754,True,True,82.12
+E,Gukesh Dommaraju,José Raúl Capablanca,2.526111,-3.947775,8.552646,True,True,79.67
+E,Gukesh Dommaraju,Boris Spassky,3.310959,-2.32787,7.944057,True,True,88.91
+E,Gukesh Dommaraju,Vasily Smyslov,5.195819,-0.552454,10.053525,True,True,96.45
+E,Gukesh Dommaraju,Mikhail Botvinnik,5.902034,0.454954,10.321274,True,False,98.14
+E,Gukesh Dommaraju,Alexander Alekhine,7.38556,1.912022,11.713144,False,False,99.38
+E,Gukesh Dommaraju,Mikhail Tal,7.555252,1.494162,13.032624,True,False,99.1
+E,Gukesh Dommaraju,Emanuel Lasker,7.882378,2.219024,12.604015,False,False,99.56
+E,Gukesh Dommaraju,Max Euwe,13.976274,7.843124,19.474187,False,False,99.99
+E,Gukesh Dommaraju,Wilhelm Steinitz,19.790285,13.603586,25.204101,False,False,100.0
+E,Garry Kasparov,Ding Liren,0.293987,-3.172071,4.320469,True,True,56.09
+E,Garry Kasparov,Vladimir Kramnik,0.331998,-2.726063,3.526024,True,True,56.95
+E,Garry Kasparov,Anatoly Karpov,0.39334,-1.203771,1.901988,True,True,68.18
+E,Garry Kasparov,Bobby Fischer,1.218611,-3.379762,5.921034,True,True,68.5
+E,Garry Kasparov,Tigran Petrosian,1.947353,-0.786664,4.741913,True,True,91.9
+E,Garry Kasparov,José Raúl Capablanca,2.062513,-2.093397,6.592731,True,True,82.16
+E,Garry Kasparov,Boris Spassky,2.84736,0.048047,5.724923,True,False,97.69
+E,Garry Kasparov,Vasily Smyslov,4.732221,1.834125,7.724747,False,False,99.95
+E,Garry Kasparov,Mikhail Botvinnik,5.438435,3.142221,7.711227,False,False,100.0
+E,Garry Kasparov,Alexander Alekhine,6.921962,4.629642,9.23359,False,False,100.0
+E,Garry Kasparov,Mikhail Tal,7.091654,3.475926,11.040679,False,False,100.0
+E,Garry Kasparov,Emanuel Lasker,7.418779,4.579881,10.350541,False,False,100.0
+E,Garry Kasparov,Max Euwe,13.512675,9.768487,17.501904,False,False,100.0
+E,Garry Kasparov,Wilhelm Steinitz,19.326687,15.688959,23.176485,False,False,100.0
+E,Ding Liren,Vladimir Kramnik,0.03801,-4.685545,4.349995,True,True,49.57
+E,Ding Liren,Anatoly Karpov,0.099353,-3.953779,3.519562,True,True,51.84
+E,Ding Liren,Bobby Fischer,0.924624,-4.672292,6.368774,True,True,61.11
+E,Ding Liren,Tigran Petrosian,1.653366,-2.705382,5.513757,True,True,78.34
+E,Ding Liren,José Raúl Capablanca,1.768525,-3.666764,7.094638,True,True,73.49
+E,Ding Liren,Boris Spassky,2.553373,-1.8066,6.530117,True,True,87.97
+E,Ding Liren,Vasily Smyslov,4.438233,-0.066187,8.533997,True,True,97.35
+E,Ding Liren,Mikhail Botvinnik,5.144448,1.097952,8.705183,True,False,99.21
+E,Ding Liren,Alexander Alekhine,6.627975,2.499916,10.206989,False,False,99.88
+E,Ding Liren,Mikhail Tal,6.797667,1.834485,11.601829,True,False,99.55
+E,Ding Liren,Emanuel Lasker,7.124792,2.784896,11.072829,False,False,99.86
+E,Ding Liren,Max Euwe,13.218688,8.166804,18.059684,False,False,100.0
+E,Ding Liren,Wilhelm Steinitz,19.032699,13.880582,23.864626,False,False,100.0
+E,Vladimir Kramnik,Anatoly Karpov,0.061343,-3.30884,3.202582,True,True,52.69
+E,Vladimir Kramnik,Bobby Fischer,0.886614,-4.273336,6.21035,True,True,62.35
+E,Vladimir Kramnik,Tigran Petrosian,1.615355,-2.101663,5.222696,True,True,81.04
+E,Vladimir Kramnik,José Raúl Capablanca,1.730515,-3.081672,6.849377,True,True,74.91
+E,Vladimir Kramnik,Boris Spassky,2.515363,-1.222324,6.166186,True,True,90.92
+E,Vladimir Kramnik,Vasily Smyslov,4.400223,0.578566,8.149294,True,False,98.64
+E,Vladimir Kramnik,Mikhail Botvinnik,5.106438,1.679689,8.398851,False,False,99.79
+E,Vladimir Kramnik,Alexander Alekhine,6.589964,3.135224,9.922611,False,False,99.98
+E,Vladimir Kramnik,Mikhail Tal,6.759656,2.301009,11.369445,False,False,99.85
+E,Vladimir Kramnik,Emanuel Lasker,7.086782,3.310774,10.772744,False,False,99.99
+E,Vladimir Kramnik,Max Euwe,13.180678,8.61551,17.835677,False,False,100.0
+E,Vladimir Kramnik,Wilhelm Steinitz,18.994689,14.536517,23.55343,False,False,100.0
+E,Anatoly Karpov,Bobby Fischer,0.825271,-3.721631,5.612484,True,True,62.47
+E,Anatoly Karpov,Tigran Petrosian,1.554013,-1.121016,4.356236,True,True,87.42
+E,Anatoly Karpov,José Raúl Capablanca,1.669172,-2.480832,6.242474,True,True,77.49
+E,Anatoly Karpov,Boris Spassky,2.45402,-0.278011,5.303919,True,True,95.95
+E,Anatoly Karpov,Vasily Smyslov,4.33888,1.528351,7.360911,False,False,99.81
+E,Anatoly Karpov,Mikhail Botvinnik,5.045095,2.869094,7.325186,False,False,100.0
+E,Anatoly Karpov,Alexander Alekhine,6.528622,4.274202,8.796407,False,False,100.0
+E,Anatoly Karpov,Mikhail Tal,6.698314,3.141769,10.655736,False,False,100.0
+E,Anatoly Karpov,Emanuel Lasker,7.025439,4.240018,9.927838,False,False,100.0
+E,Anatoly Karpov,Max Euwe,13.119335,9.437392,17.123353,False,False,100.0
+E,Anatoly Karpov,Wilhelm Steinitz,18.933346,15.265653,22.841358,False,False,100.0
+E,Bobby Fischer,Tigran Petrosian,0.728742,-4.301858,5.511059,True,True,62.36
+E,Bobby Fischer,José Raúl Capablanca,0.843901,-5.171963,6.860686,True,True,61.14
+E,Bobby Fischer,Boris Spassky,1.628749,-2.579595,5.587644,True,True,79.26
+E,Bobby Fischer,Vasily Smyslov,3.513609,-1.625398,8.529097,True,True,91.55
+E,Bobby Fischer,Mikhail Botvinnik,4.219824,-0.643084,8.865271,True,True,95.78
+E,Bobby Fischer,Alexander Alekhine,5.703351,0.835376,10.23027,True,False,98.84
+E,Bobby Fischer,Mikhail Tal,5.873043,0.341675,11.623151,True,False,98.13
+E,Bobby Fischer,Emanuel Lasker,6.200168,1.08894,11.188496,True,False,99.13
+E,Bobby Fischer,Max Euwe,12.294064,6.67625,18.009948,False,False,100.0
+E,Bobby Fischer,Wilhelm Steinitz,18.108075,12.478256,23.794454,False,False,100.0
+E,Tigran Petrosian,José Raúl Capablanca,0.115159,-4.386188,5.016611,True,True,51.01
+E,Tigran Petrosian,Boris Spassky,0.900007,-1.875362,3.759378,True,True,73.47
+E,Tigran Petrosian,Vasily Smyslov,2.784868,-0.597864,6.215157,True,True,94.52
+E,Tigran Petrosian,Mikhail Botvinnik,3.491082,0.76301,6.15627,True,False,99.28
+E,Tigran Petrosian,Alexander Alekhine,4.974609,2.036901,7.797443,False,False,99.92
+E,Tigran Petrosian,Mikhail Tal,5.144301,1.034511,9.486039,True,False,99.39
+E,Tigran Petrosian,Emanuel Lasker,5.471426,2.122798,8.815464,False,False,99.88
+E,Tigran Petrosian,Max Euwe,11.565322,7.440567,15.961721,False,False,100.0
+E,Tigran Petrosian,Wilhelm Steinitz,17.379333,13.276226,21.691018,False,False,100.0
+E,José Raúl Capablanca,Boris Spassky,0.784848,-4.142952,5.442548,True,True,63.36
+E,José Raúl Capablanca,Vasily Smyslov,2.669708,-2.261213,7.371688,True,True,86.46
+E,José Raúl Capablanca,Mikhail Botvinnik,3.375923,-1.336253,7.639418,True,True,92.77
+E,José Raúl Capablanca,Alexander Alekhine,4.859449,0.711781,8.833212,True,False,98.67
+E,José Raúl Capablanca,Mikhail Tal,5.029141,-0.376707,10.363093,True,True,96.64
+E,José Raúl Capablanca,Emanuel Lasker,5.356267,0.884483,9.592216,True,False,98.98
+E,José Raúl Capablanca,Max Euwe,11.450163,6.103345,16.804964,False,False,100.0
+E,José Raúl Capablanca,Wilhelm Steinitz,17.264174,11.698812,22.644231,False,False,100.0
+E,Boris Spassky,Vasily Smyslov,1.88486,-1.476655,5.364091,True,True,85.73
+E,Boris Spassky,Mikhail Botvinnik,2.591075,-0.372372,5.511842,True,True,95.61
+E,Boris Spassky,Alexander Alekhine,4.074602,1.075462,6.979352,True,False,99.62
+E,Boris Spassky,Mikhail Tal,4.244294,0.150035,8.566932,True,False,97.85
+E,Boris Spassky,Emanuel Lasker,4.571419,1.142416,7.952504,True,False,99.6
+E,Boris Spassky,Max Euwe,10.665315,6.522067,15.081,False,False,100.0
+E,Boris Spassky,Wilhelm Steinitz,16.479326,12.353262,20.824902,False,False,100.0
+E,Vasily Smyslov,Mikhail Botvinnik,0.706215,-1.800189,3.105715,True,True,71.43
+E,Vasily Smyslov,Alexander Alekhine,2.189741,-0.99003,5.190897,True,True,91.75
+E,Vasily Smyslov,Mikhail Tal,2.359433,-1.833519,6.718918,True,True,86.53
+E,Vasily Smyslov,Emanuel Lasker,2.686559,-0.796339,6.115323,True,True,93.56
+E,Vasily Smyslov,Max Euwe,8.780455,4.505404,13.220099,False,False,100.0
+E,Vasily Smyslov,Wilhelm Steinitz,14.594466,10.275011,19.00451,False,False,100.0
+E,Mikhail Botvinnik,Alexander Alekhine,1.483527,-0.998332,3.849569,True,True,88.26
+E,Mikhail Botvinnik,Mikhail Tal,1.653219,-1.48892,5.106875,True,True,84.57
+E,Mikhail Botvinnik,Emanuel Lasker,1.980344,-1.023075,4.992314,True,True,90.71
+E,Mikhail Botvinnik,Max Euwe,8.07424,4.216258,12.180835,False,False,100.0
+E,Mikhail Botvinnik,Wilhelm Steinitz,13.888251,10.03516,17.942279,False,False,100.0
+E,Alexander Alekhine,Mikhail Tal,0.169692,-3.544123,4.224072,True,True,53.02
+E,Alexander Alekhine,Emanuel Lasker,0.496817,-2.544997,3.522507,True,True,63.09
+E,Alexander Alekhine,Max Euwe,6.590713,3.30181,10.352495,False,False,100.0
+E,Alexander Alekhine,Wilhelm Steinitz,12.404725,8.567426,16.393045,False,False,100.0
+E,Mikhail Tal,Emanuel Lasker,0.327125,-4.091796,4.415826,True,True,56.46
+E,Mikhail Tal,Max Euwe,6.421021,1.34015,11.472423,True,False,99.17
+E,Mikhail Tal,Wilhelm Steinitz,12.235033,7.183752,17.13829,False,False,100.0
+E,Emanuel Lasker,Max Euwe,6.093896,1.946118,10.527896,False,False,99.74
+E,Emanuel Lasker,Wilhelm Steinitz,11.907907,8.061228,16.089675,False,False,100.0
+E,Max Euwe,Wilhelm Steinitz,5.814011,0.750795,10.789108,True,False,98.88
+F,Magnus Carlsen,Javokhir Sindarov,2.154874,-2.427746,7.164982,True,True,80.26
+F,Magnus Carlsen,Viswanathan Anand,4.659524,2.247691,7.306321,False,False,99.97
+F,Magnus Carlsen,Gukesh Dommaraju,4.709509,0.061541,10.899158,True,False,97.74
+F,Magnus Carlsen,Ding Liren,5.684496,1.994683,10.164729,False,False,99.89
+F,Magnus Carlsen,Garry Kasparov,5.794986,3.599824,8.119735,False,False,100.0
+F,Magnus Carlsen,Anatoly Karpov,5.990014,3.795211,8.175271,False,False,100.0
+F,Magnus Carlsen,Vladimir Kramnik,6.062449,2.603381,9.707026,False,False,99.99
+F,Magnus Carlsen,Bobby Fischer,6.53254,1.432883,12.024753,False,False,99.38
+F,Magnus Carlsen,Tigran Petrosian,7.211326,4.395127,10.109648,False,False,100.0
+F,Magnus Carlsen,José Raúl Capablanca,7.534284,2.892944,12.627551,False,False,99.93
+F,Magnus Carlsen,Boris Spassky,8.303324,5.307902,11.362796,False,False,100.0
+F,Magnus Carlsen,Vasily Smyslov,10.106043,7.083877,13.48402,False,False,100.0
+F,Magnus Carlsen,Mikhail Botvinnik,10.852159,8.4787,13.369556,False,False,100.0
+F,Magnus Carlsen,Mikhail Tal,12.158221,8.354587,16.450931,False,False,100.0
+F,Magnus Carlsen,Alexander Alekhine,12.24055,9.946393,14.571202,False,False,100.0
+F,Magnus Carlsen,Emanuel Lasker,12.590699,9.708485,15.650165,False,False,100.0
+F,Magnus Carlsen,Max Euwe,19.790547,15.705761,24.193072,False,False,100.0
+F,Magnus Carlsen,Wilhelm Steinitz,24.898679,20.946282,29.151058,False,False,100.0
+F,Javokhir Sindarov,Viswanathan Anand,2.50465,-2.958644,7.604003,True,True,83.41
+F,Javokhir Sindarov,Gukesh Dommaraju,2.554635,-3.017054,9.316562,True,True,80.41
+F,Javokhir Sindarov,Ding Liren,3.529622,-2.387352,9.551933,True,True,88.3
+F,Javokhir Sindarov,Garry Kasparov,3.640112,-1.416538,8.395616,True,True,92.49
+F,Javokhir Sindarov,Anatoly Karpov,3.83514,-1.180739,8.486115,True,True,93.16
+F,Javokhir Sindarov,Vladimir Kramnik,3.907575,-1.880956,9.416991,True,True,91.37
+F,Javokhir Sindarov,Bobby Fischer,4.377666,-2.574951,11.297386,True,True,89.08
+F,Javokhir Sindarov,Tigran Petrosian,5.056452,-0.336635,10.224458,True,True,96.64
+F,Javokhir Sindarov,José Raúl Capablanca,5.37941,-1.2199,11.969368,True,True,94.68
+F,Javokhir Sindarov,Boris Spassky,6.14845,0.735137,11.383325,True,False,98.45
+F,Javokhir Sindarov,Vasily Smyslov,7.951169,2.387891,13.284971,False,False,99.65
+F,Javokhir Sindarov,Mikhail Botvinnik,8.697285,3.543754,13.517556,False,False,99.89
+F,Javokhir Sindarov,Mikhail Tal,10.003347,4.03554,16.027643,False,False,99.88
+F,Javokhir Sindarov,Alexander Alekhine,10.085676,4.946875,14.848915,False,False,99.98
+F,Javokhir Sindarov,Emanuel Lasker,10.435825,4.989082,15.554627,False,False,99.98
+F,Javokhir Sindarov,Max Euwe,17.635673,11.567978,23.813246,False,False,100.0
+F,Javokhir Sindarov,Wilhelm Steinitz,22.743805,16.55862,28.58871,False,False,100.0
+F,Viswanathan Anand,Gukesh Dommaraju,0.049985,-5.113779,6.452333,True,True,48.54
+F,Viswanathan Anand,Ding Liren,1.024972,-3.270043,5.885872,True,True,67.5
+F,Viswanathan Anand,Garry Kasparov,1.135462,-1.904704,4.078923,True,True,77.07
+F,Viswanathan Anand,Anatoly Karpov,1.330489,-1.738828,4.137418,True,True,80.98
+F,Viswanathan Anand,Vladimir Kramnik,1.402924,-2.35173,5.127412,True,True,76.36
+F,Viswanathan Anand,Bobby Fischer,1.873016,-3.725693,7.669916,True,True,72.95
+F,Viswanathan Anand,Tigran Petrosian,2.551802,-0.984109,6.045063,True,True,92.34
+F,Viswanathan Anand,José Raúl Capablanca,2.87476,-2.230089,8.252135,True,True,85.71
+F,Viswanathan Anand,Boris Spassky,3.643799,-0.069466,7.314567,True,True,97.29
+F,Viswanathan Anand,Vasily Smyslov,5.446519,1.737582,9.177145,False,False,99.79
+F,Viswanathan Anand,Mikhail Botvinnik,6.192635,2.9458,9.296073,False,False,99.98
+F,Viswanathan Anand,Mikhail Tal,7.498696,3.052494,12.139964,False,False,99.97
+F,Viswanathan Anand,Alexander Alekhine,7.581025,4.432061,10.589469,False,False,100.0
+F,Viswanathan Anand,Emanuel Lasker,7.931175,4.401569,11.490608,False,False,100.0
+F,Viswanathan Anand,Max Euwe,15.131023,10.634414,19.937984,False,False,100.0
+F,Viswanathan Anand,Wilhelm Steinitz,20.239155,15.677005,24.930514,False,False,100.0
+F,Gukesh Dommaraju,Ding Liren,0.974986,-4.696949,6.464708,True,True,65.54
+F,Gukesh Dommaraju,Garry Kasparov,1.085477,-5.063012,5.921154,True,True,66.84
+F,Gukesh Dommaraju,Anatoly Karpov,1.280504,-4.928526,6.088079,True,True,69.09
+F,Gukesh Dommaraju,Vladimir Kramnik,1.352939,-5.368842,7.072114,True,True,67.92
+F,Gukesh Dommaraju,Bobby Fischer,1.82303,-6.017967,8.751389,True,True,69.06
+F,Gukesh Dommaraju,Tigran Petrosian,2.501817,-3.885967,7.644099,True,True,80.32
+F,Gukesh Dommaraju,José Raúl Capablanca,2.824775,-4.534523,9.658779,True,True,79.01
+F,Gukesh Dommaraju,Boris Spassky,3.593814,-2.810467,8.77925,True,True,88.22
+F,Gukesh Dommaraju,Vasily Smyslov,5.396534,-1.160983,10.820176,True,True,95.34
+F,Gukesh Dommaraju,Mikhail Botvinnik,6.14265,-0.089591,11.105845,True,True,97.38
+F,Gukesh Dommaraju,Mikhail Tal,7.448711,0.58047,13.548332,True,False,98.26
+F,Gukesh Dommaraju,Alexander Alekhine,7.53104,1.245433,12.305025,True,False,98.71
+F,Gukesh Dommaraju,Emanuel Lasker,7.88119,1.527882,13.087496,True,False,98.99
+F,Gukesh Dommaraju,Max Euwe,15.081038,8.110527,21.263058,False,False,99.98
+F,Gukesh Dommaraju,Wilhelm Steinitz,20.189169,13.1515,26.1863,False,False,100.0
+F,Ding Liren,Garry Kasparov,0.110491,-4.439384,3.940901,True,True,52.32
+F,Ding Liren,Anatoly Karpov,0.305518,-4.305375,4.099725,True,True,55.73
+F,Ding Liren,Vladimir Kramnik,0.377953,-4.927017,5.228469,True,True,54.67
+F,Ding Liren,Bobby Fischer,0.848044,-5.603957,7.08362,True,True,58.48
+F,Ding Liren,Tigran Petrosian,1.52683,-3.346213,5.725594,True,True,73.64
+F,Ding Liren,José Raúl Capablanca,1.849788,-4.331768,7.858703,True,True,71.63
+F,Ding Liren,Boris Spassky,2.618828,-2.325852,7.019161,True,True,85.57
+F,Ding Liren,Vasily Smyslov,4.421547,-0.644572,8.987075,True,True,95.69
+F,Ding Liren,Mikhail Botvinnik,5.167663,0.57295,9.089631,True,False,98.51
+F,Ding Liren,Mikhail Tal,6.473725,1.047631,11.725564,True,False,98.83
+F,Ding Liren,Alexander Alekhine,6.556054,1.918238,10.437333,False,False,99.58
+F,Ding Liren,Emanuel Lasker,6.906204,2.042124,11.203329,False,False,99.57
+F,Ding Liren,Max Euwe,14.106051,8.416052,19.504979,False,False,100.0
+F,Ding Liren,Wilhelm Steinitz,19.214183,13.504196,24.541258,False,False,100.0
+F,Garry Kasparov,Anatoly Karpov,0.195027,-1.609428,1.907514,True,True,57.63
+F,Garry Kasparov,Vladimir Kramnik,0.267462,-3.292078,3.963155,True,True,54.6
+F,Garry Kasparov,Bobby Fischer,0.737553,-4.644248,6.202499,True,True,58.91
+F,Garry Kasparov,Tigran Petrosian,1.41634,-1.604225,4.532313,True,True,81.79
+F,Garry Kasparov,José Raúl Capablanca,1.739298,-2.994373,6.921075,True,True,74.57
+F,Garry Kasparov,Boris Spassky,2.508337,-0.611807,5.763543,True,True,94.02
+F,Garry Kasparov,Vasily Smyslov,4.311057,1.039648,7.74983,True,False,99.46
+F,Garry Kasparov,Mikhail Botvinnik,5.057173,2.458174,7.629917,False,False,100.0
+F,Garry Kasparov,Mikhail Tal,6.363234,2.351976,10.719753,False,False,99.93
+F,Garry Kasparov,Alexander Alekhine,6.445563,3.89558,8.993553,False,False,100.0
+F,Garry Kasparov,Emanuel Lasker,6.795713,3.669269,10.023829,False,False,100.0
+F,Garry Kasparov,Max Euwe,13.995561,9.8254,18.512081,False,False,100.0
+F,Garry Kasparov,Wilhelm Steinitz,19.103692,15.121612,23.394568,False,False,100.0
+F,Anatoly Karpov,Vladimir Kramnik,0.072435,-3.525151,3.951496,True,True,50.56
+F,Anatoly Karpov,Bobby Fischer,0.542526,-4.721756,6.017183,True,True,56.73
+F,Anatoly Karpov,Tigran Petrosian,1.221312,-1.682071,4.288996,True,True,79.1
+F,Anatoly Karpov,José Raúl Capablanca,1.54427,-3.201046,6.752549,True,True,72.49
+F,Anatoly Karpov,Boris Spassky,2.31331,-0.720263,5.529821,True,True,92.89
+F,Anatoly Karpov,Vasily Smyslov,4.116029,0.958124,7.505607,True,False,99.43
+F,Anatoly Karpov,Mikhail Botvinnik,4.862146,2.367006,7.462766,False,False,99.99
+F,Anatoly Karpov,Mikhail Tal,6.168207,2.262032,10.518793,False,False,99.95
+F,Anatoly Karpov,Alexander Alekhine,6.250536,3.776917,8.761072,False,False,100.0
+F,Anatoly Karpov,Emanuel Lasker,6.600686,3.524522,9.77906,False,False,100.0
+F,Anatoly Karpov,Max Euwe,13.800534,9.672698,18.329051,False,False,100.0
+F,Anatoly Karpov,Wilhelm Steinitz,18.908665,14.87375,23.166241,False,False,100.0
+F,Vladimir Kramnik,Bobby Fischer,0.470091,-5.561339,6.747625,True,True,55.5
+F,Vladimir Kramnik,Tigran Petrosian,1.148877,-3.024647,5.199081,True,True,71.18
+F,Vladimir Kramnik,José Raúl Capablanca,1.471835,-4.007834,7.317347,True,True,68.95
+F,Vladimir Kramnik,Boris Spassky,2.240875,-2.013314,6.413162,True,True,85.14
+F,Vladimir Kramnik,Vasily Smyslov,4.043594,-0.342452,8.325846,True,True,96.6
+F,Vladimir Kramnik,Mikhail Botvinnik,4.78971,0.866356,8.580237,True,False,99.17
+F,Vladimir Kramnik,Mikhail Tal,6.095772,1.180915,11.146189,True,False,99.22
+F,Vladimir Kramnik,Alexander Alekhine,6.178101,2.259138,9.929069,False,False,99.88
+F,Vladimir Kramnik,Emanuel Lasker,6.528251,2.282186,10.650033,False,False,99.83
+F,Vladimir Kramnik,Max Euwe,13.728099,8.620149,19.007673,False,False,100.0
+F,Vladimir Kramnik,Wilhelm Steinitz,18.83623,13.782902,23.863722,False,False,100.0
+F,Bobby Fischer,Tigran Petrosian,0.678786,-5.083231,6.205128,True,True,60.08
+F,Bobby Fischer,José Raúl Capablanca,1.001744,-5.94048,7.91518,True,True,61.42
+F,Bobby Fischer,Boris Spassky,1.770784,-3.086654,6.440699,True,True,78.19
+F,Bobby Fischer,Vasily Smyslov,3.573503,-2.341646,9.404121,True,True,88.88
+F,Bobby Fischer,Mikhail Botvinnik,4.319619,-1.298199,9.745775,True,True,93.82
+F,Bobby Fischer,Mikhail Tal,5.625681,-0.627857,12.187381,True,True,96.08
+F,Bobby Fischer,Alexander Alekhine,5.70801,0.138,10.965986,True,False,97.74
+F,Bobby Fischer,Emanuel Lasker,6.05816,0.213004,11.761404,True,False,97.95
+F,Bobby Fischer,Max Euwe,13.258007,6.847903,19.789932,False,False,100.0
+F,Bobby Fischer,Wilhelm Steinitz,18.366139,12.001283,24.80148,False,False,100.0
+F,Tigran Petrosian,José Raúl Capablanca,0.322958,-4.745029,5.894382,True,True,53.86
+F,Tigran Petrosian,Boris Spassky,1.091998,-1.965835,4.240587,True,True,75.6
+F,Tigran Petrosian,Vasily Smyslov,2.894717,-0.835237,6.674549,True,True,93.63
+F,Tigran Petrosian,Mikhail Botvinnik,3.640833,0.676347,6.586837,True,False,99.04
+F,Tigran Petrosian,Mikhail Tal,4.946895,0.506811,9.652303,True,False,98.78
+F,Tigran Petrosian,Alexander Alekhine,5.029224,1.868612,8.049085,False,False,99.87
+F,Tigran Petrosian,Emanuel Lasker,5.379373,1.807185,8.977157,False,False,99.84
+F,Tigran Petrosian,Max Euwe,12.579221,8.03845,17.457034,False,False,100.0
+F,Tigran Petrosian,Wilhelm Steinitz,17.687353,13.157768,22.364702,False,False,100.0
+F,José Raúl Capablanca,Boris Spassky,0.76904,-4.809569,6.018078,True,True,61.77
+F,José Raúl Capablanca,Vasily Smyslov,2.571759,-3.061044,7.914281,True,True,82.92
+F,José Raúl Capablanca,Mikhail Botvinnik,3.317875,-2.005235,8.171302,True,True,90.14
+F,José Raúl Capablanca,Mikhail Tal,4.623937,-1.461126,10.592796,True,True,93.66
+F,José Raúl Capablanca,Alexander Alekhine,4.706266,-0.040734,9.155966,True,True,97.4
+F,José Raúl Capablanca,Emanuel Lasker,5.056415,0.03999,9.816047,True,False,97.56
+F,José Raúl Capablanca,Max Euwe,12.256263,6.223635,18.297244,False,False,100.0
+F,José Raúl Capablanca,Wilhelm Steinitz,17.364395,11.160614,23.360606,False,False,100.0
+F,Boris Spassky,Vasily Smyslov,1.802719,-1.938528,5.707822,True,True,81.96
+F,Boris Spassky,Mikhail Botvinnik,2.548836,-0.734258,5.841305,True,True,93.27
+F,Boris Spassky,Mikhail Tal,3.854897,-0.623458,8.593702,True,True,95.38
+F,Boris Spassky,Alexander Alekhine,3.937226,0.662741,7.068098,True,False,99.03
+F,Boris Spassky,Emanuel Lasker,4.287376,0.537877,7.987376,True,False,98.81
+F,Boris Spassky,Max Euwe,11.487224,6.892633,16.4254,False,False,100.0
+F,Boris Spassky,Wilhelm Steinitz,16.595355,12.015758,21.397626,False,False,100.0
+F,Vasily Smyslov,Mikhail Botvinnik,0.746116,-2.037326,3.444449,True,True,70.44
+F,Vasily Smyslov,Mikhail Tal,2.052178,-2.60112,6.901274,True,True,81.12
+F,Vasily Smyslov,Alexander Alekhine,2.134507,-1.416212,5.443972,True,True,89.12
+F,Vasily Smyslov,Emanuel Lasker,2.484656,-1.33362,6.247354,True,True,89.65
+F,Vasily Smyslov,Max Euwe,9.684504,4.848946,14.663734,False,False,100.0
+F,Vasily Smyslov,Wilhelm Steinitz,14.792636,9.99528,19.64436,False,False,100.0
+F,Mikhail Botvinnik,Mikhail Tal,1.306061,-2.119611,5.092873,True,True,76.93
+F,Mikhail Botvinnik,Alexander Alekhine,1.388391,-1.335126,3.997355,True,True,84.79
+F,Mikhail Botvinnik,Emanuel Lasker,1.73854,-1.542285,5.03156,True,True,85.44
+F,Mikhail Botvinnik,Max Euwe,8.938388,4.606253,13.54377,False,False,100.0
+F,Mikhail Botvinnik,Wilhelm Steinitz,14.04652,9.84479,18.486587,False,False,100.0
+F,Mikhail Tal,Alexander Alekhine,0.082329,-4.311044,4.098963,True,True,51.69
+F,Mikhail Tal,Emanuel Lasker,0.432479,-4.361812,4.880052,True,True,57.6
+F,Mikhail Tal,Max Euwe,7.632327,2.016278,13.222846,True,False,99.59
+F,Mikhail Tal,Wilhelm Steinitz,12.740458,7.209901,18.014862,False,False,100.0
+F,Alexander Alekhine,Emanuel Lasker,0.35015,-2.87513,3.610522,True,True,58.85
+F,Alexander Alekhine,Max Euwe,7.549998,3.901884,11.720508,False,False,100.0
+F,Alexander Alekhine,Wilhelm Steinitz,12.658129,8.490103,16.983622,False,False,100.0
+F,Emanuel Lasker,Max Euwe,7.199848,2.628335,12.109258,False,False,99.93
+F,Emanuel Lasker,Wilhelm Steinitz,12.307979,8.162654,16.782016,False,False,100.0
+F,Max Euwe,Wilhelm Steinitz,5.108132,-0.497229,10.551193,True,True,96.3

@@ -1,0 +1,59 @@
+{
+  "threads_per_worker": 1,
+  "hash_MiB": 8,
+  "nodes": 100000,
+  "reset": "ucinewgame, isready before each prefix",
+  "position": "startpos moves",
+  "multipv": 1,
+  "ponder": false,
+  "tablebases": false,
+  "engine": {
+    "sha256": "de7a4940482f655b18e038297304df585122a21032698ef458390039dc47268f",
+    "name": [
+      "Stockfish 14 by the Stockfish developers (see AUTHORS file)",
+      "id name Stockfish 14"
+    ],
+    "compiler": [
+      "",
+      "Compiled by g++ (GNUC) 13.2.0 on MinGW64",
+      "Compilation settings include:  64bit AVX2 SSE41 SSSE3 SSE2 POPCNT",
+      "__VERSION__ macro expands to: 13.2.0",
+      "",
+      "readyok"
+    ],
+    "network": [
+      "option name Use NNUE type check default true",
+      "option name EvalFile type string default nn-3475407dc199.nnue",
+      "info string NNUE evaluation using nn-3475407dc199.nnue enabled"
+    ],
+    "uci": [
+      "Stockfish 14 by the Stockfish developers (see AUTHORS file)",
+      "id name Stockfish 14",
+      "id author the Stockfish developers (see AUTHORS file)",
+      "",
+      "option name Debug Log File type string default",
+      "option name Threads type spin default 1 min 1 max 512",
+      "option name Hash type spin default 16 min 1 max 33554432",
+      "option name Clear Hash type button",
+      "option name Ponder type check default false",
+      "option name MultiPV type spin default 1 min 1 max 500",
+      "option name Skill Level type spin default 20 min 0 max 20",
+      "option name Move Overhead type spin default 10 min 0 max 5000",
+      "option name Slow Mover type spin default 100 min 10 max 1000",
+      "option name nodestime type spin default 0 min 0 max 10000",
+      "option name UCI_Chess960 type check default false",
+      "option name UCI_AnalyseMode type check default false",
+      "option name UCI_LimitStrength type check default false",
+      "option name UCI_Elo type spin default 1350 min 1350 max 2850",
+      "option name UCI_ShowWDL type check default false",
+      "option name SyzygyPath type string default <empty>",
+      "option name SyzygyProbeDepth type spin default 1 min 1 max 100",
+      "option name Syzygy50MoveRule type check default true",
+      "option name SyzygyProbeLimit type spin default 7 min 0 max 7",
+      "option name Use NNUE type check default true",
+      "option name EvalFile type string default nn-3475407dc199.nnue",
+      "uciok"
+    ]
+  },
+  "release": "https://github.com/official-stockfish/Stockfish/releases/tag/sf_14"
+}

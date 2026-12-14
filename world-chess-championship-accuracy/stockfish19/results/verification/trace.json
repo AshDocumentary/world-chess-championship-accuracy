@@ -1,0 +1,44 @@
+{
+  "games": 1055,
+  "distinct_game_sequences": 1055,
+  "exclusions": 24,
+  "moves": 88656,
+  "unique_prefixes": 79143,
+  "distinct_sf14_pre_moves": 59261,
+  "forced": 329,
+  "terminal": [
+    [
+      "2007-10",
+      130
+    ]
+  ],
+  "hashes_checked": 37,
+  "pilot": {
+    "14": 465,
+    "19": 615
+  },
+  "searches": {
+    "original14": {
+      "count": 79142,
+      "min_nodes": 245,
+      "max_nodes": 100626,
+      "below_100k": 34
+    },
+    "recovered14": {
+      "count": 59261,
+      "min_nodes": 245,
+      "max_nodes": 100449,
+      "below_100k": 10
+    },
+    "new19": {
+      "count": 79142,
+      "min_nodes": 245,
+      "max_nodes": 100244,
+      "below_100k": 40
+    }
+  },
+  "database_sha256": {
+    "state.db": "ab425d5b493c92da549686a100c3c09b38484b30e7bfa2d128dc0f31d37dcf99",
+    "../unified/checkpoint.db": "2e757dd37254df1a794cff223c8d9db6b62893421cb2bc0f65ed91ffc706404a"
+  }
+}

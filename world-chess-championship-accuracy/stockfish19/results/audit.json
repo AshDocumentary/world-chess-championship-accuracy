@@ -1,0 +1,23 @@
+{
+  "games": 1055,
+  "excluded": 24,
+  "decisions": 88656,
+  "ranked": 67178,
+  "forced": 329,
+  "terminal": [
+    [
+      "2007-10",
+      130,
+      0
+    ]
+  ],
+  "over200": 8,
+  "prefixes": 79143,
+  "sf14best": 59261,
+  "input_sha256": {
+    "..\\research\\evidence\\historical.zip": "415af319541549f8c67cc7c148487f2e7249b4e95a14ae7578af9fe84b366fe0",
+    "..\\research\\evidence\\games.csv": "e809cf885d59f66923d0fbee30583ff2cbf18274dc403012ac6518e0833c0c8d",
+    "..\\unified\\unified_stockfish_analysis.csv": "fb8ae5d05b243ae4c8a40ba66fe1e42f1b46624a6377824fbbf5d97fd0d099f7",
+    "..\\unified\\champion_rankings_unified.csv": "f949beb88ac07ab521343a1c257ba4357522cc31ec8794dc9295627634a94614"
+  }
+}

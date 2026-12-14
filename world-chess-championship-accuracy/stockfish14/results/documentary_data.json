@@ -1,0 +1,683 @@
+{
+  "metric": "ACPL, lower is better",
+  "scope": "Classical title play 1886–2026 only",
+  "primary_nodes": 100000,
+  "higher_nodes": 350000,
+  "ranking": [
+    {
+      "rank": 1,
+      "champion": "Magnus Carlsen",
+      "games": 56,
+      "moves": 2631,
+      "total_loss_cp": 33049,
+      "acpl": 12.5614,
+      "bootstrap_low": 11.0927,
+      "bootstrap_high": 14.2032,
+      "nodes": 100000
+    },
+    {
+      "rank": 2,
+      "champion": "Vladimir Kramnik",
+      "games": 65,
+      "moves": 2437,
+      "total_loss_cp": 39069,
+      "acpl": 16.0316,
+      "bootstrap_low": 13.9577,
+      "bootstrap_high": 18.3085,
+      "nodes": 100000
+    },
+    {
+      "rank": 3,
+      "champion": "Javokhir Sindarov",
+      "games": 13,
+      "moves": 551,
+      "total_loss_cp": 8837,
+      "acpl": 16.0381,
+      "bootstrap_low": 11.7115,
+      "bootstrap_high": 20.5985,
+      "nodes": 100000
+    },
+    {
+      "rank": 4,
+      "champion": "Gukesh Dommaraju",
+      "games": 27,
+      "moves": 1171,
+      "total_loss_cp": 19499,
+      "acpl": 16.6516,
+      "bootstrap_low": 12.6603,
+      "bootstrap_high": 21.5682,
+      "nodes": 100000
+    },
+    {
+      "rank": 5,
+      "champion": "Ding Liren",
+      "games": 28,
+      "moves": 1264,
+      "total_loss_cp": 21063,
+      "acpl": 16.6638,
+      "bootstrap_low": 13.3551,
+      "bootstrap_high": 20.4078,
+      "nodes": 100000
+    },
+    {
+      "rank": 6,
+      "champion": "Viswanathan Anand",
+      "games": 88,
+      "moves": 3270,
+      "total_loss_cp": 55121,
+      "acpl": 16.8566,
+      "bootstrap_low": 14.7002,
+      "bootstrap_high": 19.1577,
+      "nodes": 100000
+    },
+    {
+      "rank": 7,
+      "champion": "Garry Kasparov",
+      "games": 197,
+      "moves": 7196,
+      "total_loss_cp": 121990,
+      "acpl": 16.9525,
+      "bootstrap_low": 15.6173,
+      "bootstrap_high": 18.2886,
+      "nodes": 100000
+    },
+    {
+      "rank": 8,
+      "champion": "Anatoly Karpov",
+      "games": 194,
+      "moves": 7577,
+      "total_loss_cp": 132569,
+      "acpl": 17.4962,
+      "bootstrap_low": 16.0879,
+      "bootstrap_high": 18.9196,
+      "nodes": 100000
+    },
+    {
+      "rank": 9,
+      "champion": "José Raúl Capablanca",
+      "games": 48,
+      "moves": 1909,
+      "total_loss_cp": 34448,
+      "acpl": 18.045,
+      "bootstrap_low": 14.6412,
+      "bootstrap_high": 21.9506,
+      "nodes": 100000
+    },
+    {
+      "rank": 10,
+      "champion": "Bobby Fischer",
+      "games": 20,
+      "moves": 886,
+      "total_loss_cp": 16094,
+      "acpl": 18.1648,
+      "bootstrap_low": 13.3096,
+      "bootstrap_high": 23.6825,
+      "nodes": 100000
+    },
+    {
+      "rank": 11,
+      "champion": "Tigran Petrosian",
+      "games": 69,
+      "moves": 2968,
+      "total_loss_cp": 54650,
+      "acpl": 18.4131,
+      "bootstrap_low": 16.2645,
+      "bootstrap_high": 20.6574,
+      "nodes": 100000
+    },
+    {
+      "rank": 12,
+      "champion": "Boris Spassky",
+      "games": 67,
+      "moves": 2890,
+      "total_loss_cp": 57869,
+      "acpl": 20.0239,
+      "bootstrap_low": 17.3852,
+      "bootstrap_high": 22.7833,
+      "nodes": 100000
+    },
+    {
+      "rank": 13,
+      "champion": "Vasily Smyslov",
+      "games": 89,
+      "moves": 3767,
+      "total_loss_cp": 82652,
+      "acpl": 21.9411,
+      "bootstrap_low": 19.7391,
+      "bootstrap_high": 24.3074,
+      "nodes": 100000
+    },
+    {
+      "rank": 14,
+      "champion": "Mikhail Botvinnik",
+      "games": 177,
+      "moves": 7734,
+      "total_loss_cp": 171325,
+      "acpl": 22.1522,
+      "bootstrap_low": 20.5632,
+      "bootstrap_high": 23.8366,
+      "nodes": 100000
+    },
+    {
+      "rank": 15,
+      "champion": "Mikhail Tal",
+      "games": 42,
+      "moves": 1954,
+      "total_loss_cp": 47308,
+      "acpl": 24.2108,
+      "bootstrap_low": 20.8462,
+      "bootstrap_high": 27.7932,
+      "nodes": 100000
+    },
+    {
+      "rank": 16,
+      "champion": "Alexander Alekhine",
+      "games": 140,
+      "moves": 6190,
+      "total_loss_cp": 151148,
+      "acpl": 24.4181,
+      "bootstrap_low": 22.5831,
+      "bootstrap_high": 26.2982,
+      "nodes": 100000
+    },
+    {
+      "rank": 17,
+      "champion": "Emanuel Lasker",
+      "games": 102,
+      "moves": 4839,
+      "total_loss_cp": 119800,
+      "acpl": 24.7572,
+      "bootstrap_low": 22.4493,
+      "bootstrap_high": 27.1091,
+      "nodes": 100000
+    },
+    {
+      "rank": 18,
+      "champion": "Max Euwe",
+      "games": 75,
+      "moves": 3070,
+      "total_loss_cp": 93203,
+      "acpl": 30.3593,
+      "bootstrap_low": 27.3232,
+      "bootstrap_high": 33.6226,
+      "nodes": 100000
+    },
+    {
+      "rank": 19,
+      "champion": "Wilhelm Steinitz",
+      "games": 115,
+      "moves": 4874,
+      "total_loss_cp": 179035,
+      "acpl": 36.7327,
+      "bootstrap_low": 33.6115,
+      "bootstrap_high": 39.9959,
+      "nodes": 100000
+    }
+  ],
+  "close_pairs": [
+    {
+      "first": "Vladimir Kramnik",
+      "second": "Javokhir Sindarov",
+      "acpl_gap": 0.0065,
+      "bootstrap_low": -4.7785,
+      "bootstrap_high": 5.1141,
+      "sample_primary_gap": -9.0678,
+      "sample_higher_gap": -6.3636,
+      "sample_reversal": false
+    },
+    {
+      "first": "Vladimir Kramnik",
+      "second": "Gukesh Dommaraju",
+      "acpl_gap": 0.62,
+      "bootstrap_low": -3.9755,
+      "bootstrap_high": 5.9447,
+      "sample_primary_gap": -9.8088,
+      "sample_higher_gap": -6.502,
+      "sample_reversal": false
+    },
+    {
+      "first": "Vladimir Kramnik",
+      "second": "Ding Liren",
+      "acpl_gap": 0.6322,
+      "bootstrap_low": -3.3877,
+      "bootstrap_high": 4.8846,
+      "sample_primary_gap": -11.4177,
+      "sample_higher_gap": -8.8093,
+      "sample_reversal": false
+    },
+    {
+      "first": "Vladimir Kramnik",
+      "second": "Viswanathan Anand",
+      "acpl_gap": 0.825,
+      "bootstrap_low": -1.9971,
+      "bootstrap_high": 3.7003,
+      "sample_primary_gap": -9.5714,
+      "sample_higher_gap": -7.2766,
+      "sample_reversal": false
+    },
+    {
+      "first": "Vladimir Kramnik",
+      "second": "Garry Kasparov",
+      "acpl_gap": 0.9209,
+      "bootstrap_low": -1.6891,
+      "bootstrap_high": 3.3733,
+      "sample_primary_gap": -4.0443,
+      "sample_higher_gap": -1.8468,
+      "sample_reversal": false
+    },
+    {
+      "first": "Javokhir Sindarov",
+      "second": "Gukesh Dommaraju",
+      "acpl_gap": 0.6135,
+      "bootstrap_low": -4.1981,
+      "bootstrap_high": 6.0821,
+      "sample_primary_gap": -0.7411,
+      "sample_higher_gap": -0.1384,
+      "sample_reversal": false
+    },
+    {
+      "first": "Javokhir Sindarov",
+      "second": "Ding Liren",
+      "acpl_gap": 0.6257,
+      "bootstrap_low": -5.0496,
+      "bootstrap_high": 6.2554,
+      "sample_primary_gap": -2.3499,
+      "sample_higher_gap": -2.4457,
+      "sample_reversal": false
+    },
+    {
+      "first": "Javokhir Sindarov",
+      "second": "Viswanathan Anand",
+      "acpl_gap": 0.8185,
+      "bootstrap_low": -4.2166,
+      "bootstrap_high": 5.7595,
+      "sample_primary_gap": -0.5037,
+      "sample_higher_gap": -0.913,
+      "sample_reversal": false
+    },
+    {
+      "first": "Javokhir Sindarov",
+      "second": "Garry Kasparov",
+      "acpl_gap": 0.9144,
+      "bootstrap_low": -3.9055,
+      "bootstrap_high": 5.4747,
+      "sample_primary_gap": 5.0234,
+      "sample_higher_gap": 4.5168,
+      "sample_reversal": false
+    },
+    {
+      "first": "Gukesh Dommaraju",
+      "second": "Ding Liren",
+      "acpl_gap": 0.0122,
+      "bootstrap_low": -4.9075,
+      "bootstrap_high": 4.7263,
+      "sample_primary_gap": -1.6088,
+      "sample_higher_gap": -2.3074,
+      "sample_reversal": false
+    },
+    {
+      "first": "Gukesh Dommaraju",
+      "second": "Viswanathan Anand",
+      "acpl_gap": 0.205,
+      "bootstrap_low": -5.2644,
+      "bootstrap_high": 4.8239,
+      "sample_primary_gap": 0.2374,
+      "sample_higher_gap": -0.7746,
+      "sample_reversal": true
+    },
+    {
+      "first": "Gukesh Dommaraju",
+      "second": "Garry Kasparov",
+      "acpl_gap": 0.3009,
+      "bootstrap_low": -4.7668,
+      "bootstrap_high": 4.5438,
+      "sample_primary_gap": 5.7645,
+      "sample_higher_gap": 4.6552,
+      "sample_reversal": false
+    },
+    {
+      "first": "Gukesh Dommaraju",
+      "second": "Anatoly Karpov",
+      "acpl_gap": 0.8447,
+      "bootstrap_low": -4.3277,
+      "bootstrap_high": 5.072,
+      "sample_primary_gap": 9.0511,
+      "sample_higher_gap": 7.727,
+      "sample_reversal": false
+    },
+    {
+      "first": "Ding Liren",
+      "second": "Viswanathan Anand",
+      "acpl_gap": 0.1928,
+      "bootstrap_low": -4.178,
+      "bootstrap_high": 4.2709,
+      "sample_primary_gap": 1.8462,
+      "sample_higher_gap": 1.5328,
+      "sample_reversal": false
+    },
+    {
+      "first": "Ding Liren",
+      "second": "Garry Kasparov",
+      "acpl_gap": 0.2887,
+      "bootstrap_low": -3.7309,
+      "bootstrap_high": 3.8681,
+      "sample_primary_gap": 7.3734,
+      "sample_higher_gap": 6.9626,
+      "sample_reversal": false
+    },
+    {
+      "first": "Ding Liren",
+      "second": "Anatoly Karpov",
+      "acpl_gap": 0.8325,
+      "bootstrap_low": -3.1923,
+      "bootstrap_high": 4.4018,
+      "sample_primary_gap": 10.6599,
+      "sample_higher_gap": 10.0344,
+      "sample_reversal": false
+    },
+    {
+      "first": "Viswanathan Anand",
+      "second": "Garry Kasparov",
+      "acpl_gap": 0.0959,
+      "bootstrap_low": -2.5072,
+      "bootstrap_high": 2.637,
+      "sample_primary_gap": 5.5271,
+      "sample_higher_gap": 5.4298,
+      "sample_reversal": false
+    },
+    {
+      "first": "Viswanathan Anand",
+      "second": "Anatoly Karpov",
+      "acpl_gap": 0.6397,
+      "bootstrap_low": -2.0707,
+      "bootstrap_high": 3.276,
+      "sample_primary_gap": 8.8137,
+      "sample_higher_gap": 8.5016,
+      "sample_reversal": false
+    },
+    {
+      "first": "Garry Kasparov",
+      "second": "Anatoly Karpov",
+      "acpl_gap": 0.5438,
+      "bootstrap_low": -0.6958,
+      "bootstrap_high": 1.7561,
+      "sample_primary_gap": 3.2865,
+      "sample_higher_gap": 3.0718,
+      "sample_reversal": false
+    },
+    {
+      "first": "Anatoly Karpov",
+      "second": "José Raúl Capablanca",
+      "acpl_gap": 0.5488,
+      "bootstrap_low": -3.1499,
+      "bootstrap_high": 4.7324,
+      "sample_primary_gap": -13.134,
+      "sample_higher_gap": -11.6926,
+      "sample_reversal": false
+    },
+    {
+      "first": "Anatoly Karpov",
+      "second": "Bobby Fischer",
+      "acpl_gap": 0.6685,
+      "bootstrap_low": -4.3965,
+      "bootstrap_high": 6.4234,
+      "sample_primary_gap": -2.6972,
+      "sample_higher_gap": -2.6796,
+      "sample_reversal": false
+    },
+    {
+      "first": "Anatoly Karpov",
+      "second": "Tigran Petrosian",
+      "acpl_gap": 0.9168,
+      "bootstrap_low": -1.6559,
+      "bootstrap_high": 3.6122,
+      "sample_primary_gap": -12.6584,
+      "sample_higher_gap": -11.8515,
+      "sample_reversal": false
+    },
+    {
+      "first": "José Raúl Capablanca",
+      "second": "Bobby Fischer",
+      "acpl_gap": 0.1197,
+      "bootstrap_low": -6.0916,
+      "bootstrap_high": 6.7794,
+      "sample_primary_gap": 10.4368,
+      "sample_higher_gap": 9.0129,
+      "sample_reversal": false
+    },
+    {
+      "first": "José Raúl Capablanca",
+      "second": "Tigran Petrosian",
+      "acpl_gap": 0.368,
+      "bootstrap_low": -4.0467,
+      "bootstrap_high": 4.464,
+      "sample_primary_gap": 0.4756,
+      "sample_higher_gap": -0.1589,
+      "sample_reversal": true
+    },
+    {
+      "first": "Bobby Fischer",
+      "second": "Tigran Petrosian",
+      "acpl_gap": 0.2483,
+      "bootstrap_low": -5.7438,
+      "bootstrap_high": 5.5585,
+      "sample_primary_gap": -9.9612,
+      "sample_higher_gap": -9.1719,
+      "sample_reversal": false
+    },
+    {
+      "first": "Vasily Smyslov",
+      "second": "Mikhail Botvinnik",
+      "acpl_gap": 0.2111,
+      "bootstrap_low": -2.084,
+      "bootstrap_high": 2.4293,
+      "sample_primary_gap": -2.7178,
+      "sample_higher_gap": -4.8115,
+      "sample_reversal": false
+    },
+    {
+      "first": "Mikhail Tal",
+      "second": "Alexander Alekhine",
+      "acpl_gap": 0.2072,
+      "bootstrap_low": -3.7925,
+      "bootstrap_high": 4.0553,
+      "sample_primary_gap": -4.8173,
+      "sample_higher_gap": -4.5989,
+      "sample_reversal": false
+    },
+    {
+      "first": "Mikhail Tal",
+      "second": "Emanuel Lasker",
+      "acpl_gap": 0.5463,
+      "bootstrap_low": -3.7476,
+      "bootstrap_high": 4.6623,
+      "sample_primary_gap": -2.4352,
+      "sample_higher_gap": 1.6042,
+      "sample_reversal": true
+    },
+    {
+      "first": "Alexander Alekhine",
+      "second": "Emanuel Lasker",
+      "acpl_gap": 0.3391,
+      "bootstrap_low": -2.6741,
+      "bootstrap_high": 3.3391,
+      "sample_primary_gap": 2.3822,
+      "sample_higher_gap": 6.2031,
+      "sample_reversal": false
+    }
+  ],
+  "sensitivity": [
+    {
+      "champion": "Magnus Carlsen",
+      "sample_games": 5,
+      "sample_moves": 208,
+      "acpl_100000": 10.1827,
+      "acpl_200000": 7.5817,
+      "acpl_350000": 6.8173,
+      "change": -3.3654
+    },
+    {
+      "champion": "Vladimir Kramnik",
+      "sample_games": 5,
+      "sample_moves": 156,
+      "acpl_100000": 26.1859,
+      "acpl_200000": 25.4359,
+      "acpl_350000": 21.5577,
+      "change": -4.6282
+    },
+    {
+      "champion": "Javokhir Sindarov",
+      "sample_games": 6,
+      "sample_moves": 237,
+      "acpl_100000": 17.1181,
+      "acpl_200000": 17.5696,
+      "acpl_350000": 15.1941,
+      "change": -1.9241
+    },
+    {
+      "champion": "Gukesh Dommaraju",
+      "sample_games": 8,
+      "sample_moves": 305,
+      "acpl_100000": 16.377,
+      "acpl_200000": 16.9377,
+      "acpl_350000": 15.0557,
+      "change": -1.3213
+    },
+    {
+      "champion": "Ding Liren",
+      "sample_games": 4,
+      "sample_moves": 151,
+      "acpl_100000": 14.7682,
+      "acpl_200000": 15.7947,
+      "acpl_350000": 12.7483,
+      "change": -2.0199
+    },
+    {
+      "champion": "Viswanathan Anand",
+      "sample_games": 7,
+      "sample_moves": 249,
+      "acpl_100000": 16.6145,
+      "acpl_200000": 17.2811,
+      "acpl_350000": 14.2811,
+      "change": -2.3333
+    },
+    {
+      "champion": "Garry Kasparov",
+      "sample_games": 9,
+      "sample_moves": 339,
+      "acpl_100000": 22.1416,
+      "acpl_200000": 18.8879,
+      "acpl_350000": 19.7109,
+      "change": -2.4307
+    },
+    {
+      "champion": "Anatoly Karpov",
+      "sample_games": 7,
+      "sample_moves": 313,
+      "acpl_100000": 25.4281,
+      "acpl_200000": 23.2652,
+      "acpl_350000": 22.7827,
+      "change": -2.6454
+    },
+    {
+      "champion": "José Raúl Capablanca",
+      "sample_games": 6,
+      "sample_moves": 255,
+      "acpl_100000": 12.2941,
+      "acpl_200000": 12.4902,
+      "acpl_350000": 11.0902,
+      "change": -1.2039
+    },
+    {
+      "champion": "Bobby Fischer",
+      "sample_games": 5,
+      "sample_moves": 223,
+      "acpl_100000": 22.7309,
+      "acpl_200000": 16.8834,
+      "acpl_350000": 20.1031,
+      "change": -2.6278
+    },
+    {
+      "champion": "Tigran Petrosian",
+      "sample_games": 7,
+      "sample_moves": 291,
+      "acpl_100000": 12.7698,
+      "acpl_200000": 12.0344,
+      "acpl_350000": 10.9313,
+      "change": -1.8385
+    },
+    {
+      "champion": "Boris Spassky",
+      "sample_games": 11,
+      "sample_moves": 457,
+      "acpl_100000": 19.3742,
+      "acpl_200000": 17.0044,
+      "acpl_350000": 16.9278,
+      "change": -2.4464
+    },
+    {
+      "champion": "Vasily Smyslov",
+      "sample_games": 6,
+      "sample_moves": 202,
+      "acpl_100000": 26.7079,
+      "acpl_200000": 25.297,
+      "acpl_350000": 25.9653,
+      "change": -0.7426
+    },
+    {
+      "champion": "Mikhail Botvinnik",
+      "sample_games": 12,
+      "sample_moves": 507,
+      "acpl_100000": 23.9901,
+      "acpl_200000": 21.2702,
+      "acpl_350000": 21.1538,
+      "change": -2.8363
+    },
+    {
+      "champion": "Mikhail Tal",
+      "sample_games": 5,
+      "sample_moves": 228,
+      "acpl_100000": 28.557,
+      "acpl_200000": 24.1447,
+      "acpl_350000": 25.2193,
+      "change": -3.3377
+    },
+    {
+      "champion": "Alexander Alekhine",
+      "sample_games": 10,
+      "sample_moves": 461,
+      "acpl_100000": 23.7397,
+      "acpl_200000": 25.2061,
+      "acpl_350000": 20.6204,
+      "change": -3.1193
+    },
+    {
+      "champion": "Emanuel Lasker",
+      "sample_games": 6,
+      "sample_moves": 238,
+      "acpl_100000": 26.1218,
+      "acpl_200000": 26.7311,
+      "acpl_350000": 26.8235,
+      "change": 0.7017
+    },
+    {
+      "champion": "Max Euwe",
+      "sample_games": 6,
+      "sample_moves": 233,
+      "acpl_100000": 32.6996,
+      "acpl_200000": 29.0858,
+      "acpl_350000": 26.2532,
+      "change": -6.4464
+    },
+    {
+      "champion": "Wilhelm Steinitz",
+      "sample_games": 5,
+      "sample_moves": 203,
+      "acpl_100000": 28.6305,
+      "acpl_200000": 27.8522,
+      "acpl_350000": 27.6256,
+      "change": -1.0049
+    }
+  ],
+  "caution": "Game resampling measures dependence on the games selected. Close ranks can change with search effort."
+}
