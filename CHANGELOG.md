@@ -2,6 +2,30 @@
 
 All notable post-publication maintenance updates to this repository are documented here.
 
+## [2026-12-16] — 23 World Chess Championship Contenders & Corrected 42-Player Untruncated Study
+
+### Summary
+Added the complete reproducible **Stockfish 19** research package for all **23 unsuccessful classical World Chess Championship contenders** (`17` head-to-head match challengers + `6` official `1948`/`2007` title tournament contenders), together with the **corrected untruncated 19-champion** and **combined 42-player** rankings under [`stockfish19-contenders/`](stockfish19-contenders/). All previously published original Experiment F files under [`world-chess-championship-accuracy/`](world-chess-championship-accuracy/) remain untouched.
+
+### Added
+- **`stockfish19-contenders/`:** Full reproducible research package (`38` files + `SHA256SUMS.txt`), including:
+  - Primary untruncated rankings: `untruncated_challenger_rankings.csv` (23 contenders), `untruncated_h2h_rankings.csv` (17 head-to-head challengers), `untruncated_champion_rankings.csv` (corrected 19 champions), and `untruncated_combined_42_rankings.csv` (combined 42-player leaderboard).
+  - Complete move-level dataset (`move_evaluations.csv`, `88,933` full moves across `1,055` classical games and `79,420` unique positions), `sensitivity_analysis.csv` (16 scenarios), `evaluation_corrections.csv` (2×2 correction decomposition), and `match_performance.csv`.
+  - Analysis, validation, and audit scripts (`common.py`, `prepare_dataset.py`, `run_engine.py`, `export_and_metrics.py`, `independent_validate.py`, `final_audit.py`, `test_pipeline.py`, `generate_docs.py`, `build_audit_package.py`) and `requirements.txt`.
+  - Documentation and audit artifacts (`METHODOLOGY.md`, `LIMITATIONS.md`, `DATA_SOURCES.md`, `VALIDATION_REPORT.md`, `FINAL_AUDIT_REPORT.md`, `FINAL_RESEARCH_REPORT.md`, `analysis_progress.log`, `MASTER_ASSET_CREDITS.md`, `YOUTUBE_FULL_CREDITS.txt`).
+- **Resolved Methodological Improvements (planned in the 2026-12-14 changelog):**
+  - Explicit UCI `lowerbound`/`upperbound` filtering (retaining last completed exact iteration while recording raw final line and bound flag).
+  - Verified engine-best-move zero-loss rule eliminating artificial positive CPL from adjacent-search disagreement.
+  - Distinct terminal checkmate (`±1000 cp`) vs. stalemate (`0 cp`) handling and removal of the 200-ply game-length cap (`+277` marathon/terminal plies evaluated).
+  - Dynamic host metadata capture and unrounded difference calculations.
+
+### Changed
+- **`README.md`:** Updated root documentation to present the 23-contender rankings, Karjakin vs. Caruana sensitivity analysis, corrected 19-champion table (with previous-vs-corrected shifts), combined 42-player Top 10, audit summary, and reproduction instructions for both studies.
+- **`.gitignore`:** Allowed tracking `stockfish19-contenders/analysis_progress.log`.
+
+### Unchanged (Preserved Original Experiment F Baseline)
+- Zero modifications to any file inside `world-chess-championship-accuracy/`.
+
 ## [2026-12-14] — Post-Publication Packaging, Reproducibility, and Transparency Update
 
 ### Summary
