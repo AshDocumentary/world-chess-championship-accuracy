@@ -1,0 +1,40 @@
+player_name,ledger_key,exclusion_category,relevant_years,classical_wcc_games_in_archive,exclusion_reason
+Wilhelm Steinitz,Steinitz,Recognized Classical World Champion,1886-1894,115,Classical World Champion #1 (1886-1894). Became 1st classical World Champion (1886); lost title 1894 and rematch 1896.
+Emanuel Lasker,Lasker,Recognized Classical World Champion,1894-1921,102,Classical World Champion #2 (1894-1921). Became 2nd classical World Champion (1894); lost title 1921.
+José Raúl Capablanca,Capablanca,Recognized Classical World Champion,1921-1927,48,Classical World Champion #3 (1921-1927). Became 3rd classical World Champion (1921); lost title 1927.
+Alexander Alekhine,Alekhine,Recognized Classical World Champion,"1927-1935, 1937-1946",140,"Classical World Champion #4 (1927-1935, 1937-1946). Became 4th classical World Champion (1927, 1937); lost 1935."
+Max Euwe,Euwe,Recognized Classical World Champion,1935-1937,75,Classical World Champion #5 (1935-1937). Became 5th classical World Champion (1935); also lost 1937 rematch and competed in 1948 tournament.
+Mikhail Botvinnik,Botvinnik,Recognized Classical World Champion,"1948-1957, 1958-1960, 1961-1963",177,"Classical World Champion #6 (1948-1957, 1958-1960, 1961-1963). Became 6th classical World Champion (1948, 1958, 1961); lost 1957, 1960, 1963."
+Vasily Smyslov,Smyslov,Recognized Classical World Champion,1957-1958,89,"Classical World Champion #7 (1957-1958). Eventually became 7th classical World Champion (1957), despite unsuccessful 1948, 1954 (tied), and 1958 bids."
+Mikhail Tal,Tal,Recognized Classical World Champion,1960-1961,42,Classical World Champion #8 (1960-1961). Became 8th classical World Champion (1960); lost 1961 return match.
+Tigran Petrosian,Petrosian,Recognized Classical World Champion,1963-1969,69,Classical World Champion #9 (1963-1969). Became 9th classical World Champion (1963); lost 1969.
+Boris Spassky,Spassky,Recognized Classical World Champion,1969-1972,67,"Classical World Champion #10 (1969-1972). Eventually became 10th classical World Champion (1969), despite losing 1966 challenge to Petrosian and 1972 defense to Fischer."
+Bobby Fischer,Fischer,Recognized Classical World Champion,1972-1975,20,Classical World Champion #11 (1972-1975). Became 11th classical World Champion (1972); forfeited title in 1975 with 0 games played.
+Anatoly Karpov,Karpov,Recognized Classical World Champion,1975-1985,194,"Classical World Champion #12 (1975-1985). Became 12th classical World Champion (1975); later unsuccessful as challenger vs. Kasparov in 1986, 1987 (tied), and 1990."
+Garry Kasparov,Kasparov,Recognized Classical World Champion,1985-2000,197,Classical World Champion #13 (1985-2000). Became 13th classical World Champion (1985); trailed in unfinished 1984-85 match and lost title in 2000.
+Vladimir Kramnik,Kramnik,Recognized Classical World Champion,2000-2007,65,"Classical World Champion #14 (2000-2007). Became 14th classical/reunified World Champion (2000, 2006); unsuccessful in 2007 tournament and 2008 rematch."
+Viswanathan Anand,Anand,Recognized Classical World Champion,2007-2013,88,"Classical World Champion #15 (2007-2013). Eventually became 15th unified classical World Champion (2007), despite losing 1995 PCA challenge to Kasparov and 2013/2014 matches to Carlsen."
+Magnus Carlsen,Carlsen,Recognized Classical World Champion,2013-2023,56,Classical World Champion #16 (2013-2023). Became 16th classical World Champion (2013); undefeated in 5 title matches before declining 2023 defense.
+Ding Liren,Ding,Recognized Classical World Champion,2023-2024,28,Classical World Champion #17 (2023-2024). Became 17th classical World Champion (2023); lost 2024 defense.
+Gukesh Dommaraju,Gukesh,Recognized Classical World Champion,2024-2026,27,Classical World Champion #18 (2024-2026). Became 18th classical World Champion (2024); lost 2026 defense.
+Javokhir Sindarov,Sindarov,Recognized Classical World Champion,2026-present,13,Classical World Champion #19 (2026-present). Became 19th classical World Champion (2026).
+Mark Taimanov,,Candidates participant only,"1953, 1971",0,Competed in 1953 Zurich Candidates Tournament and lost 1971 Candidates Quarterfinal 0-6 to Bobby Fischer; never competed in a World Championship match or title tournament.
+Reuben Fine,,Withdrew before championship event,1948,0,Invited as 6th participant to the 1948 World Championship Tournament but declined/withdrew prior to Round 1 (0 WCC games played).
+Jan Timman,,FIDE split-era match only,1993,0,Lost 1993 FIDE split-era title match vs. Anatoly Karpov after losing 1993 Candidates Final to Nigel Short; excluded under classical lineage policy.
+Gata Kamsky,,FIDE split-era match only,1996,0,Lost 1996 Elista FIDE split-era match vs. Anatoly Karpov; lost 1995 PCA Candidates Final to Viswanathan Anand; never played a classical/unified WCC event.
+Alexei Shirov,,Unplayed classical match / FIDE split finalist,"1998, 2000",0,"Defeated Vladimir Kramnik in 1998 WCC qualifier in Cazorla, but proposed classical match vs. Kasparov collapsed unplayed; lost 2000 FIDE split knockout final to Anand."
+Alexander Khalifman,,FIDE split-era knockout only,1999,0,Won 1999 Las Vegas FIDE split-era knockout championship; excluded under classical lineage policy.
+Vladimir Akopian,,FIDE split-era knockout finalist only,1999,0,Runner-up in 1999 FIDE split-era knockout championship; excluded under classical lineage policy.
+Ruslan Ponomariov,,FIDE split-era knockout only,2002,0,Won 2002 Moscow FIDE split-era knockout championship; planned unification match vs. Kasparov never occurred.
+Vassily Ivanchuk,,FIDE split-era knockout finalist only,2002,0,Runner-up in 2002 FIDE split-era knockout championship; never played a classical/unified WCC event.
+Rustam Kasimdzhanov,,FIDE split-era knockout & San Luis only,"2004, 2005",0,Won 2004 Tripoli FIDE split-era knockout and competed in 2005 FIDE San Luis; planned match vs. Kasparov collapsed unplayed.
+Michael Adams,,FIDE split-era finalist & San Luis only,"2004, 2005",0,Runner-up in 2004 FIDE split-era knockout and participant in 2005 FIDE San Luis; excluded under classical lineage policy.
+Judit Polgár,,FIDE split-era San Luis only,2005,0,Competed in 2005 FIDE San Luis split-era tournament; did not compete in the unified 2007 WCC Tournament or a classical title match.
+Akiba Rubinstein,,Unplayed pre-WWI challenge / non-participant,1914,0,Negotiations for a 1914 World Championship match vs. Emanuel Lasker were halted by WWI; never played a title match.
+Paul Morphy,,Pre-1886 unofficial era,1858,0,Dominant mid-19th-century player prior to the inaugural 1886 official World Chess Championship.
+Adolf Anderssen,,Pre-1886 unofficial era,1851-1866,0,Lost unofficial 1858 match to Morphy and 1866 match to Steinitz prior to the 1886 official World Championship lineage.
+Salo Flohr,,Designated pre-WWII challenger (unplayed),1938,0,Designated AVRO/FIDE challenger to Alekhine before WWII cancelled match arrangements; never played a WCC match.
+Efim Geller,,Candidates participant only,1953-1971,0,Six-time Candidates participant who never reached a classical World Championship title match.
+Bent Larsen,,Candidates participant only,1965-1977,0,Four-time Candidates semifinalist/quarterfinalist who never competed in a World Championship title match.
+Lajos Portisch,,Candidates participant only,1965-1989,0,Multiple-time Candidates match contender who never reached a World Championship title match.
+Hikaru Nakamura,,Candidates participant only,"2016, 2022, 2024",0,Competed in multiple modern FIDE Candidates Tournaments without advancing to a World Championship match.

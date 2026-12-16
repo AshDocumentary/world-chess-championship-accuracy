@@ -229,4 +229,5 @@ audit_discrepancies.csv
 audit_reconstructed_rankings.csv
 audit_verify_output.json
 !world-chess-championship-accuracy/stockfish19/results/verification/analysis_progress.log
+!stockfish19-contenders/analysis_progress.log
 

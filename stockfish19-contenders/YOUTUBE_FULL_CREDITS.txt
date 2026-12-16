@@ -1,0 +1,109 @@
+STOCKFISH RANKED 23 WORLD CHESS CHAMPIONSHIP CONTENDERS — FULL IMAGE & TOOL CREDITS (CHAPTERS 1–7)
+==================================================================================================
+Engine: Stockfish 19 (GPL-3.0, https://stockfishchess.org)
+Typography: Jost (SIL Open Font License 1.1) & System Georgia
+Score & Foley: Original synthesized documentary chamber score (Ash Documentary Studio)
+
+CHAPTER 1 VISUAL & AUDIO CREDITS — Stockfish Ranked 23 World Chess Championship Contenders
+All photographs via Wikimedia Commons (cropped, color-graded, and animated for documentary presentation; individual CC BY-SA adaptations remain available under the same license):
+
+- Wilhelm Steinitz: Unknown photographer · Public domain (https://creativecommons.org/publicdomain/mark/1.0/) · https://commons.wikimedia.org/wiki/File:Wilhelm_Steinitz2.jpg
+- Bobby Fischer: Bert Verhoeff / Anefo, Nationaal Archief · CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/) · https://commons.wikimedia.org/wiki/File:Bobby_Fischer_1972.jpg
+- Garry Kasparov: Leo Medvedev · CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) · https://commons.wikimedia.org/wiki/File:KasparovG.jpg
+- Magnus Carlsen: Andreas Kontokanis · CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/) · https://commons.wikimedia.org/wiki/File:Carlsen_Magnus_(30238051906).jpg
+- Stockfish Official Logo: Klein Maetschke (Stockfish project) · GPLv3 (https://www.gnu.org/licenses/gpl-3.0.html) · https://commons.wikimedia.org/wiki/File:NewLogoSF.png
+- Jost Typeface: Jost Project Authors · SIL OFL 1.1 (https://openfontlicense.org/) · https://github.com/google/fonts/tree/main/ofl/jost
+- Viktor Korchnoi: Anefo / Croes, R.C. · CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) · https://commons.wikimedia.org/wiki/File:Viktor_Korchnoi_1972.jpg
+- David Bronstein: Eric Koch for Anefo · CC BY-SA 3.0 nl (https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en) · https://commons.wikimedia.org/wiki/File:David_Bronstein_1968.jpg
+- Fabiano Caruana: This photo was taken by Przemysław JahrAutorem zdjęcia jest Przemysław JahrWykorzystując zdjęcie proszę podać jako autora:Przemysław Jahr / Wikimedia Commons · CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) · https://commons.wikimedia.org/wiki/File:Fabiano_Caruana_2013.jpg
+- Ian Nepomniachtchi: TheBoburshokh · CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) · https://commons.wikimedia.org/wiki/File:Ian_Nepomniachtchi_chess_player.jpg
+- Peter Leko: Stefan64 · CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) · https://commons.wikimedia.org/wiki/File:PeterLeko19.jpg
+- Carl Schlechter: Schumann, Fritz · Public domain (https://creativecommons.org/publicdomain/mark/1.0/) · https://commons.wikimedia.org/wiki/File:Schlechter,_Carl_1896_-_DPLA_-_832da5245429c37f5e2ffcdf1fa3b902.jpg
+- José Raúl Capablanca: Unknown authorUnknown author · Public domain (https://creativecommons.org/publicdomain/mark/1.0/) · https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Ra%C3%BAl_Capablanca_young_cr.jpg
+- Anatoly Karpov vs Viktor Korchnoi (Tilburg): Roland Gerrits / Anefo · CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) · https://commons.wikimedia.org/wiki/File:Tiende_Interpolis_Schaaktoernooi_in_Tilburg_A._Karpov_(l)_tegen_V._Korchnoi_(r),_Bestanddeelnr_933-7929.jpg
+- Magnus Carlsen vs Fabiano Caruana (WCC 2018, Round 9): Pablo Martínez Rodríguez · CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) · https://commons.wikimedia.org/wiki/File:Carlsen-Caruana,_ronda9.jpg
+
+Original 3D chess scenes, data visualizations, score, and sound design produced by Ash Documentary.
+Chess accuracy analysis conducted with Stockfish 19 (GPLv3). Stockfish is an independent open-source project.
+
+CHAPTER 2 VISUAL & AUDIO CREDITS — Stockfish Ranked 23 World Chess Championship Contenders
+All photographs via Wikimedia Commons (cropped, graded, and animated for documentary presentation):
+
+- Wilhelm Steinitz: Unknown photographer · Public domain (https://creativecommons.org/publicdomain/mark/1.0/) · https://commons.wikimedia.org/wiki/File:Wilhelm_Steinitz2.jpg
+- Bobby Fischer: Bert Verhoeff / Anefo, Nationaal Archief · CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/) · https://commons.wikimedia.org/wiki/File:Bobby_Fischer_1972.jpg
+- Garry Kasparov: Leo Medvedev · CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) · https://commons.wikimedia.org/wiki/File:KasparovG.jpg
+- Magnus Carlsen: Andreas Kontokanis · CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/) · https://commons.wikimedia.org/wiki/File:Carlsen_Magnus_(30238051906).jpg
+- Stockfish Official Logo: Klein Maetschke (Stockfish project) · GPLv3 (https://www.gnu.org/licenses/gpl-3.0.html) · https://commons.wikimedia.org/wiki/File:NewLogoSF.png
+- Jost Font: Jost Project Authors · SIL OFL 1.1 (https://openfontlicense.org/) · https://github.com/google/fonts/tree/main/ofl/jost
+- korchnoi: Anefo / Croes, R.C. · CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) · https://commons.wikimedia.org/wiki/File:Viktor_Korchnoi_1972.jpg
+- bronstein: Eric Koch for Anefo · CC BY-SA 3.0 nl (https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en) · https://commons.wikimedia.org/wiki/File:David_Bronstein_1968.jpg
+- caruana: This photo was taken by Przemysław JahrAutorem zdjęcia jest Przemysław JahrWykorzystując zdjęcie proszę podać jako autora:Przemysław Jahr / Wikimedia Commons · CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) · https://commons.wikimedia.org/wiki/File:Fabiano_Caruana_2013.jpg
+- nepomniachtchi: TheBoburshokh · CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) · https://commons.wikimedia.org/wiki/File:Ian_Nepomniachtchi_chess_player.jpg
+- leko: Stefan64 · CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) · https://commons.wikimedia.org/wiki/File:PeterLeko19.jpg
+- schlechter: Schumann, Fritz · Public domain (https://creativecommons.org/publicdomain/mark/1.0/) · https://commons.wikimedia.org/wiki/File:Schlechter,_Carl_1896_-_DPLA_-_832da5245429c37f5e2ffcdf1fa3b902.jpg
+- capablanca: Unknown authorUnknown author · Public domain (https://creativecommons.org/publicdomain/mark/1.0/) · https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Ra%C3%BAl_Capablanca_young_cr.jpg
+- match_historical: Roland Gerrits / Anefo · CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) · https://commons.wikimedia.org/wiki/File:Tiende_Interpolis_Schaaktoernooi_in_Tilburg_A._Karpov_(l)_tegen_V._Korchnoi_(r),_Bestanddeelnr_933-7929.jpg
+- match_modern: Pablo Martínez Rodríguez · CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) · https://commons.wikimedia.org/wiki/File:Carlsen-Caruana,_ronda9.jpg
+
+CHAPTER 3 VISUAL & AUDIO CREDITS — The Pioneers of Championship Chess (Ranks 23–16)
+
+- Johannes Zukertort: Unknown photographer · Public domain (https://creativecommons.org/publicdomain/mark/1.0/) · https://commons.wikimedia.org/wiki/File:Johannes_Zukertort.jpg
+- Siegbert Tarrasch: Unknown photographer · Public domain (https://creativecommons.org/publicdomain/mark/1.0/) · https://commons.wikimedia.org/wiki/File:Tarrasch,_Siegbert-2_-_DPLA_-_224f35dc323734bf355cc7c94d0ded68_(cropped).jpg
+- David Janowski: unknown · Public domain (https://creativecommons.org/publicdomain/mark/1.0/) · https://commons.wikimedia.org/wiki/File:Dawid_Janowski.jpg
+- Emanuel Lasker: Trans-Ocean News Service · CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) · https://commons.wikimedia.org/wiki/File:Emanuel_Lasker.jpg
+- Paul Keres: Eric Koch for Anefo · CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) · https://commons.wikimedia.org/wiki/File:Hoogoven_Schaaktoernooi_Keres,_Bestanddeelnr_922-0145.jpg
+- Samuel Reshevsky: Ron Kroon for Anefo · CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) · https://commons.wikimedia.org/wiki/File:Samuel_Reshevsky_1968.jpg
+- Isidor Gunsberg: Unknown authorUnknown author · Public domain (https://creativecommons.org/publicdomain/mark/1.0/) · https://commons.wikimedia.org/wiki/File:Gunsberg_(cropped).jpg
+- Mikhail Chigorin: Unknown authorUnknown author · Public domain (https://creativecommons.org/publicdomain/mark/1.0/) · https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%A7%D0%B8%D0%B3%D0%BE%D1%80%D0%B8%D0%BD.jpg
+- Frank Marshall: The St. Louis Republic · Public domain (https://creativecommons.org/publicdomain/mark/1.0/) · https://commons.wikimedia.org/wiki/File:STL_Republic_19041023.jpg
+- Wilhelm Steinitz: Unknown photographer · Public domain (https://creativecommons.org/publicdomain/mark/1.0/) · https://commons.wikimedia.org/wiki/File:Wilhelm_Steinitz2.jpg
+- Stockfish Official Logo: Klein Maetschke (Stockfish project) · GPLv3 (https://www.gnu.org/licenses/gpl-3.0.html) · https://commons.wikimedia.org/wiki/File:NewLogoSF.png
+
+CHAPTER 4 VISUAL & AUDIO CREDITS — The Rise of the Modern Contenders (Ranks 15–8)
+
+- Alexander Alekhine: Unknown photographer · Public domain (https://creativecommons.org/publicdomain/mark/1.0/) · https://commons.wikimedia.org/wiki/File:Alexander_Alekhine.jpg
+- Efim Bogoljubow: Unknown photographer · Public domain (https://creativecommons.org/publicdomain/mark/1.0/) · https://commons.wikimedia.org/wiki/File:Bogoljubow_1925.jpg
+- Alexander Grischuk: Vladimir Barskij · CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) · https://commons.wikimedia.org/wiki/File:Alexander_Grischuk_4,_Candidates_Tournament_2018.jpg
+- Alexander Morozevich: Stefan64 · CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) · https://commons.wikimedia.org/wiki/File:Alexander_Morozevic.jpg
+- Nigel Short: GibChess · CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) · https://commons.wikimedia.org/wiki/File:Nigel_Short_(2018).jpg
+- Levon Aronian: Stefan64 · CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) · https://commons.wikimedia.org/wiki/File:LevonAronian23.jpg
+- Peter Svidler: Stefan64 · CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) · https://commons.wikimedia.org/wiki/File:Svidler_in_2019_(2).jpg
+- Anatoly Karpov: Veni Markovski | Вени Марковски · CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) · https://commons.wikimedia.org/wiki/File:Anatoly_Karpov_2017_april.jpg
+- Mikhail Botvinnik: Harry Pot for Anefo ]] · CC BY-SA 3.0 nl (https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en) · https://commons.wikimedia.org/wiki/File:Mikhail_Botvinnik_1962.jpg
+- Garry Kasparov: Leo Medvedev · CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) · https://commons.wikimedia.org/wiki/File:KasparovG.jpg
+- Stockfish Official Logo: Klein Maetschke (Stockfish project) · GPLv3 (https://www.gnu.org/licenses/gpl-3.0.html) · https://commons.wikimedia.org/wiki/File:NewLogoSF.png
+- korchnoi: Anefo / Croes, R.C. · CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) · https://commons.wikimedia.org/wiki/File:Viktor_Korchnoi_1972.jpg
+- bronstein: Eric Koch for Anefo · CC BY-SA 3.0 nl (https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en) · https://commons.wikimedia.org/wiki/File:David_Bronstein_1968.jpg
+- match_historical: Roland Gerrits / Anefo · CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) · https://commons.wikimedia.org/wiki/File:Tiende_Interpolis_Schaaktoernooi_in_Tilburg_A._Karpov_(l)_tegen_V._Korchnoi_(r),_Bestanddeelnr_933-7929.jpg
+- match_modern: Pablo Martínez Rodríguez · CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) · https://commons.wikimedia.org/wiki/File:Carlsen-Caruana,_ronda9.jpg
+
+Chapter 5 — The Elite Contenders (Image Credits):
+- Veselin Topalov: This photo was taken by Przemysław JahrAutorem zdjęcia jest Przemysław JahrWykorzystując zdjęcie proszę podać jako autora:Przemysław Jahr / Wikimedia Commons — CC BY-SA 3.0 (File:Veselin Topalov 2013.jpg) (https://commons.wikimedia.org/wiki/File:Veselin_Topalov_2013.jpg)
+- Boris Gelfand: TheBoburshokh — CC0 (File:Boris Gelfand in 2026.jpg) (https://commons.wikimedia.org/wiki/File:Boris_Gelfand_in_2026.jpg)
+- Sergey Karjakin: Stefan64 — CC BY-SA 4.0 (File:SergeyKarjakin19.jpg) (https://commons.wikimedia.org/wiki/File:SergeyKarjakin19.jpg)
+- Viswanathan Anand: Wolfgang Jekel — CC BY 2.0 (File:Viswanathan Anand (2016) (cropped).jpeg) (https://commons.wikimedia.org/wiki/File:Viswanathan_Anand_(2016)_(cropped).jpeg)
+- Vladimir Kramnik: Stefan64 (selbst fotografiert 1993, GNU-FDL) — CC BY-SA 3.0 (File:Vladimir Kramnik.jpg) (https://commons.wikimedia.org/wiki/File:Vladimir_Kramnik.jpg)
+- Ian Nepomniachtchi: Public Domain (CC0), via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ian_Nepomniachtchi_in_2023.jpg)
+- Carl Schlechter: Public Domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Carl_Schlechter.jpg)
+- Emanuel Lasker: Via Wikimedia Commons (CC BY 3.0) (https://commons.wikimedia.org/wiki/File:Lasker_1907.jpg)
+- Peter Leko: Via Wikimedia Commons (CC BY-SA 4.0) (https://commons.wikimedia.org/wiki/File:Peter_Leko_2019.jpg)
+- Fabiano Caruana: Via Wikimedia Commons (CC BY-SA 3.0) (https://commons.wikimedia.org/wiki/File:Fabiano_Caruana_2013.jpg)
+- Magnus Carlsen: Via Wikimedia Commons (CC BY-SA 2.0) (https://commons.wikimedia.org/wiki/File:Magnus_Carlsen_2016.jpg)
+- Ding Liren: Via Wikimedia Commons (CC BY-SA 2.0) (https://commons.wikimedia.org/wiki/File:Ding_Liren_2023.jpg)
+
+Chapter 6 — Caruana vs. Karjakin: The Final Showdown (Image Credits):
+- 2016 World Chess Championship Match Table (Carlsen vs. Karjakin, New York): Upjav — CC0 (File:Table from World Chess Championship 2016.jpg) (https://commons.wikimedia.org/wiki/File:Table_from_World_Chess_Championship_2016.jpg)
+- Fabiano Caruana: Via Wikimedia Commons (CC BY-SA 3.0) (https://commons.wikimedia.org/wiki/File:Fabiano_Caruana_2013.jpg)
+- Sergey Karjakin: Via Wikimedia Commons (CC BY-SA 4.0) (https://commons.wikimedia.org/wiki/File:SergeyKarjakin19.jpg)
+- Magnus Carlsen: Via Wikimedia Commons (CC BY-SA 2.0) (https://commons.wikimedia.org/wiki/File:Magnus_Carlsen_2016.jpg)
+- 2018 World Chess Championship Round 9 (Carlsen vs. Caruana, London): Via Wikimedia Commons (CC BY-SA 4.0) (https://commons.wikimedia.org/wiki/File:Carlsen-Caruana_R9_(45218075644).jpg)
+- Stockfish Official Logo: Stockfish Chess Engine Official Logo (GPL-3.0) (https://github.com/official-stockfish/Stockfish)
+
+Chapter 7 — Beyond the Crown (Image Credits):
+- Bobby Fischer: Bert Verhoeff / Anefo, Nationaal Archief — CC0 1.0 (https://commons.wikimedia.org/wiki/File:Bobby_Fischer_1972.jpg)
+- Javokhir Sindarov: MiroJP — CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Javokhir_Sindarov.jpg)
+- Gukesh Dommaraju: Frans Peeters — CC BY-SA 2.0 (https://commons.wikimedia.org/wiki/File:Gukesh_in_2024_(cropped).jpg)
+- Ding Liren: Frans Peeters — CC BY-SA 2.0 (reused from Chapter 5) (https://commons.wikimedia.org/wiki/File:Ding_Liren_in_2024.jpg)
+- Magnus Carlsen: Andreas Kontokanis — CC BY-SA 2.0 (reused from Chapter 1) (https://commons.wikimedia.org/wiki/File:Carlsen_Magnus_(30238051906).jpg)
+- Viswanathan Anand: Via Wikimedia Commons — CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Viswanathan_Anand_(2016)_(cropped).jpeg)
+- Sergey Karjakin, Fabiano Caruana, Peter Leko, Boris Gelfand, Veselin Topalov, Viktor Korchnoi, Paul Keres, Carl Schlechter, David Bronstein: Full per-asset attribution maintained in MASTER_ASSET_CREDITS.md & YOUTUBE_FULL_CREDITS.txt (See MASTER_ASSET_CREDITS.md for per-image Wikimedia Commons links)

@@ -1,0 +1,20 @@
+rank,game_weighted_rank,player_name,ledger_key,role,qualifying_games,analyzed_moves_untruncated,total_loss_cp,move_weighted_acpl,game_weighted_acpl,median_cpl,mse_cpl,rmse_cpl,blunders_count,blunders_per_100,best_move_match_pct
+1,1,Magnus Carlsen,Carlsen,classical_world_champion,56,1975,13522,6.846582,6.66961,0.0,614.676456,24.792669,7,0.35443,61.670886
+2,2,Javokhir Sindarov,Sindarov,classical_world_champion,13,382,3212,8.408377,7.83786,0.0,565.586387,23.78206,1,0.26178,64.136126
+3,6,Viswanathan Anand,Anand,classical_world_champion,87,2150,23326,10.849302,11.380839,0.0,1791.266047,42.323351,15,0.697674,62.976744
+4,9,Gukesh Dommaraju,Gukesh,classical_world_champion,27,822,9216,11.211679,13.772995,0.0,1071.416058,32.732492,6,0.729927,56.934307
+5,4,Bobby Fischer,Fischer,classical_world_champion,20,626,7175,11.461661,11.295144,0.0,1065.400958,32.64048,2,0.319489,61.661342
+6,3,Vladimir Kramnik,Kramnik,classical_world_champion,62,1599,18902,11.821138,10.78875,0.0,1940.300188,44.048839,11,0.68793,62.539087
+7,5,Garry Kasparov,Kasparov,classical_world_champion,193,4643,56997,12.275899,11.375935,0.0,1703.001723,41.267441,36,0.775361,60.758131
+8,7,Anatoly Karpov,Karpov,classical_world_champion,191,5080,62438,12.290945,11.710412,0.0,1721.647638,41.492742,33,0.649606,59.88189
+9,12,Ding Liren,Ding,classical_world_champion,28,900,11750,13.055556,15.37273,0.0,1751.602222,41.852147,10,1.111111,58.444444
+10,8,José Raúl Capablanca,Capablanca,classical_world_champion,48,1285,17488,13.609339,11.804385,0.0,2696.163424,51.924594,11,0.856031,56.575875
+11,10,Boris Spassky,Spassky,classical_world_champion,67,2019,28190,13.962358,14.254049,0.0,1460.740961,38.219641,11,0.544824,55.423477
+12,11,Tigran Petrosian,Petrosian,classical_world_champion,67,2079,29695,14.283309,14.593094,0.0,1818.129389,42.639528,18,0.865801,54.256854
+13,13,Vasily Smyslov,Smyslov,classical_world_champion,87,2614,43212,16.530987,16.597469,0.0,2351.741393,48.494756,24,0.918133,56.885998
+14,16,Mikhail Botvinnik,Botvinnik,classical_world_champion,172,5468,93512,17.101683,18.149866,0.0,2853.444404,53.417641,68,1.243599,58.430871
+15,15,Mikhail Tal,Tal,classical_world_champion,42,1429,24461,17.117565,17.763437,0.0,1933.317705,43.969509,13,0.909727,57.522743
+16,14,Alexander Alekhine,Alekhine,classical_world_champion,140,4371,78004,17.845802,17.38576,0.0,2310.228781,48.064839,50,1.143903,58.339053
+17,17,Emanuel Lasker,Lasker,classical_world_champion,102,3533,65715,18.60034,18.435684,0.0,3145.64308,56.086033,53,1.500142,54.995754
+18,18,Max Euwe,Euwe,classical_world_champion,74,2095,52571,25.093556,26.176471,0.0,4649.953699,68.190569,53,2.529833,55.656325
+19,19,Wilhelm Steinitz,Steinitz,classical_world_champion,115,3379,103142,30.524416,32.106672,0.0,6033.583309,77.676144,134,3.96567,53.891684

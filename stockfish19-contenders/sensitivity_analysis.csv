@@ -1,0 +1,363 @@
+scenario_id,scenario_description,cohort_size,spearman_vs_primary_on_cohort,player_name,ledger_key,primary_rank_on_cohort,scenario_rank,rank_shift_vs_primary,primary_acpl,scenario_acpl,acpl_delta_vs_primary,qualifying_games,analyzed_moves
+01_primary_baseline,"Primary: All 23 WCC contenders, ply>=29, cap<=200, +-1000 cp clip, exact unbounded SF19 + best-move 0 loss",23,1.0,Sergey Karjakin,Karjakin,1,1,0,7.53159,7.53159,0.0,12,459
+01_primary_baseline,"Primary: All 23 WCC contenders, ply>=29, cap<=200, +-1000 cp clip, exact unbounded SF19 + best-move 0 loss",23,1.0,Fabiano Caruana,Caruana,2,2,0,7.906459,7.906459,0.0,12,449
+01_primary_baseline,"Primary: All 23 WCC contenders, ply>=29, cap<=200, +-1000 cp clip, exact unbounded SF19 + best-move 0 loss",23,1.0,Peter Leko,Leko,3,3,0,10.391176,10.391176,0.0,28,680
+01_primary_baseline,"Primary: All 23 WCC contenders, ply>=29, cap<=200, +-1000 cp clip, exact unbounded SF19 + best-move 0 loss",23,1.0,Boris Gelfand,Gelfand,4,4,0,11.125237,11.125237,0.0,26,527
+01_primary_baseline,"Primary: All 23 WCC contenders, ply>=29, cap<=200, +-1000 cp clip, exact unbounded SF19 + best-move 0 loss",23,1.0,Veselin Topalov,Topalov,5,5,0,11.507463,11.507463,0.0,23,871
+01_primary_baseline,"Primary: All 23 WCC contenders, ply>=29, cap<=200, +-1000 cp clip, exact unbounded SF19 + best-move 0 loss",23,1.0,Carl Schlechter,Schlechter,6,6,0,12.128272,12.128272,0.0,10,382
+01_primary_baseline,"Primary: All 23 WCC contenders, ply>=29, cap<=200, +-1000 cp clip, exact unbounded SF19 + best-move 0 loss",23,1.0,Ian Nepomniachtchi,Nepomniachtchi,7,7,0,12.475682,12.475682,0.0,25,843
+01_primary_baseline,"Primary: All 23 WCC contenders, ply>=29, cap<=200, +-1000 cp clip, exact unbounded SF19 + best-move 0 loss",23,1.0,Peter Svidler,Svidler,8,8,0,13.868217,13.868217,0.0,14,258
+01_primary_baseline,"Primary: All 23 WCC contenders, ply>=29, cap<=200, +-1000 cp clip, exact unbounded SF19 + best-move 0 loss",23,1.0,David Bronstein,Bronstein,9,9,0,14.139089,14.139089,0.0,24,834
+01_primary_baseline,"Primary: All 23 WCC contenders, ply>=29, cap<=200, +-1000 cp clip, exact unbounded SF19 + best-move 0 loss",23,1.0,Viktor Korchnoi,Kortschnoj,10,10,0,15.713651,15.713651,0.0,50,1575
+01_primary_baseline,"Primary: All 23 WCC contenders, ply>=29, cap<=200, +-1000 cp clip, exact unbounded SF19 + best-move 0 loss",23,1.0,Levon Aronian,Aronian,11,11,0,19.105572,19.105572,0.0,14,341
+01_primary_baseline,"Primary: All 23 WCC contenders, ply>=29, cap<=200, +-1000 cp clip, exact unbounded SF19 + best-move 0 loss",23,1.0,Nigel Short,Short,12,12,0,19.423695,19.423695,0.0,20,498
+01_primary_baseline,"Primary: All 23 WCC contenders, ply>=29, cap<=200, +-1000 cp clip, exact unbounded SF19 + best-move 0 loss",23,1.0,Alexander Morozevich,Morozevich,13,13,0,19.842105,19.842105,0.0,14,437
+01_primary_baseline,"Primary: All 23 WCC contenders, ply>=29, cap<=200, +-1000 cp clip, exact unbounded SF19 + best-move 0 loss",23,1.0,Alexander Grischuk,Grischuk,14,14,0,20.502463,20.502463,0.0,13,406
+01_primary_baseline,"Primary: All 23 WCC contenders, ply>=29, cap<=200, +-1000 cp clip, exact unbounded SF19 + best-move 0 loss",23,1.0,Efim Bogoljubow,Bogoljubow,15,15,0,22.1341,22.1341,0.0,51,1827
+01_primary_baseline,"Primary: All 23 WCC contenders, ply>=29, cap<=200, +-1000 cp clip, exact unbounded SF19 + best-move 0 loss",23,1.0,Samuel Reshevsky,Reshevsky,16,16,0,22.720721,22.720721,0.0,20,555
+01_primary_baseline,"Primary: All 23 WCC contenders, ply>=29, cap<=200, +-1000 cp clip, exact unbounded SF19 + best-move 0 loss",23,1.0,Paul Keres,Keres,17,17,0,23.599644,23.599644,0.0,20,562
+01_primary_baseline,"Primary: All 23 WCC contenders, ply>=29, cap<=200, +-1000 cp clip, exact unbounded SF19 + best-move 0 loss",23,1.0,David Janowski,Janowsky,18,18,0,23.913706,23.913706,0.0,11,394
+01_primary_baseline,"Primary: All 23 WCC contenders, ply>=29, cap<=200, +-1000 cp clip, exact unbounded SF19 + best-move 0 loss",23,1.0,Siegbert Tarrasch,Tarrasch,19,19,0,25.243151,25.243151,0.0,16,584
+01_primary_baseline,"Primary: All 23 WCC contenders, ply>=29, cap<=200, +-1000 cp clip, exact unbounded SF19 + best-move 0 loss",23,1.0,Frank Marshall,Marshall,20,20,0,26.989011,26.989011,0.0,15,455
+01_primary_baseline,"Primary: All 23 WCC contenders, ply>=29, cap<=200, +-1000 cp clip, exact unbounded SF19 + best-move 0 loss",23,1.0,Isidor Gunsberg,Gunsberg,21,21,0,29.490405,29.490405,0.0,19,469
+01_primary_baseline,"Primary: All 23 WCC contenders, ply>=29, cap<=200, +-1000 cp clip, exact unbounded SF19 + best-move 0 loss",23,1.0,Johannes Zukertort,Zukertort,22,22,0,29.55814,29.55814,0.0,20,559
+01_primary_baseline,"Primary: All 23 WCC contenders, ply>=29, cap<=200, +-1000 cp clip, exact unbounded SF19 + best-move 0 loss",23,1.0,Mikhail Chigorin,Chigorin,23,23,0,36.4125,36.4125,0.0,40,1040
+02_game_weighted_acpl,"Equal game-weighted ACPL across qualifying games (ply>=29, cap<=200)",23,0.967391,Sergey Karjakin,Karjakin,1,1,0,7.53159,5.960881,-1.570709,12,459
+02_game_weighted_acpl,"Equal game-weighted ACPL across qualifying games (ply>=29, cap<=200)",23,0.967391,Fabiano Caruana,Caruana,2,2,0,7.906459,7.679455,-0.227004,12,449
+02_game_weighted_acpl,"Equal game-weighted ACPL across qualifying games (ply>=29, cap<=200)",23,0.967391,Peter Leko,Leko,3,3,0,10.391176,8.069908,-2.321268,28,680
+02_game_weighted_acpl,"Equal game-weighted ACPL across qualifying games (ply>=29, cap<=200)",23,0.967391,Boris Gelfand,Gelfand,4,4,0,11.125237,9.313413,-1.811824,26,527
+02_game_weighted_acpl,"Equal game-weighted ACPL across qualifying games (ply>=29, cap<=200)",23,0.967391,Carl Schlechter,Schlechter,6,5,1,12.128272,11.504238,-0.624034,10,382
+02_game_weighted_acpl,"Equal game-weighted ACPL across qualifying games (ply>=29, cap<=200)",23,0.967391,Peter Svidler,Svidler,8,6,2,13.868217,12.078187,-1.79003,14,258
+02_game_weighted_acpl,"Equal game-weighted ACPL across qualifying games (ply>=29, cap<=200)",23,0.967391,Veselin Topalov,Topalov,5,7,-2,11.507463,12.839753,1.33229,23,871
+02_game_weighted_acpl,"Equal game-weighted ACPL across qualifying games (ply>=29, cap<=200)",23,0.967391,Ian Nepomniachtchi,Nepomniachtchi,7,8,-1,12.475682,13.436725,0.961043,25,843
+02_game_weighted_acpl,"Equal game-weighted ACPL across qualifying games (ply>=29, cap<=200)",23,0.967391,David Bronstein,Bronstein,9,9,0,14.139089,13.914259,-0.22483,24,834
+02_game_weighted_acpl,"Equal game-weighted ACPL across qualifying games (ply>=29, cap<=200)",23,0.967391,Viktor Korchnoi,Kortschnoj,10,10,0,15.713651,15.020485,-0.693166,50,1575
+02_game_weighted_acpl,"Equal game-weighted ACPL across qualifying games (ply>=29, cap<=200)",23,0.967391,Levon Aronian,Aronian,11,11,0,19.105572,17.376057,-1.729515,14,341
+02_game_weighted_acpl,"Equal game-weighted ACPL across qualifying games (ply>=29, cap<=200)",23,0.967391,Nigel Short,Short,12,12,0,19.423695,17.557674,-1.866021,20,498
+02_game_weighted_acpl,"Equal game-weighted ACPL across qualifying games (ply>=29, cap<=200)",23,0.967391,Alexander Grischuk,Grischuk,14,13,1,20.502463,19.939745,-0.562718,13,406
+02_game_weighted_acpl,"Equal game-weighted ACPL across qualifying games (ply>=29, cap<=200)",23,0.967391,Samuel Reshevsky,Reshevsky,16,14,2,22.720721,23.157431,0.436711,20,555
+02_game_weighted_acpl,"Equal game-weighted ACPL across qualifying games (ply>=29, cap<=200)",23,0.967391,Efim Bogoljubow,Bogoljubow,15,15,0,22.1341,23.254915,1.120815,51,1827
+02_game_weighted_acpl,"Equal game-weighted ACPL across qualifying games (ply>=29, cap<=200)",23,0.967391,Alexander Morozevich,Morozevich,13,16,-3,19.842105,24.369579,4.527473,14,437
+02_game_weighted_acpl,"Equal game-weighted ACPL across qualifying games (ply>=29, cap<=200)",23,0.967391,Frank Marshall,Marshall,20,17,3,26.989011,26.852769,-0.136242,15,455
+02_game_weighted_acpl,"Equal game-weighted ACPL across qualifying games (ply>=29, cap<=200)",23,0.967391,Paul Keres,Keres,17,18,-1,23.599644,27.436123,3.836479,20,562
+02_game_weighted_acpl,"Equal game-weighted ACPL across qualifying games (ply>=29, cap<=200)",23,0.967391,Isidor Gunsberg,Gunsberg,21,19,2,29.490405,30.355145,0.86474,19,469
+02_game_weighted_acpl,"Equal game-weighted ACPL across qualifying games (ply>=29, cap<=200)",23,0.967391,Siegbert Tarrasch,Tarrasch,19,20,-1,25.243151,32.768085,7.524935,16,584
+02_game_weighted_acpl,"Equal game-weighted ACPL across qualifying games (ply>=29, cap<=200)",23,0.967391,Johannes Zukertort,Zukertort,22,21,1,29.55814,34.748332,5.190192,20,559
+02_game_weighted_acpl,"Equal game-weighted ACPL across qualifying games (ply>=29, cap<=200)",23,0.967391,Mikhail Chigorin,Chigorin,23,22,1,36.4125,37.92874,1.51624,40,1040
+02_game_weighted_acpl,"Equal game-weighted ACPL across qualifying games (ply>=29, cap<=200)",23,0.967391,David Janowski,Janowsky,18,23,-5,23.913706,39.30249,15.388785,11,394
+03_h2h_matches_only_17,"Head-to-head title matches only (17 match challengers, excluding 1948 and 2007 tournaments)",17,0.985294,Boris Gelfand,Gelfand,4,1,3,11.125237,6.698324,-4.426913,12,179
+03_h2h_matches_only_17,"Head-to-head title matches only (17 match challengers, excluding 1948 and 2007 tournaments)",17,0.985294,Sergey Karjakin,Karjakin,1,2,-1,7.53159,7.53159,0.0,12,459
+03_h2h_matches_only_17,"Head-to-head title matches only (17 match challengers, excluding 1948 and 2007 tournaments)",17,0.985294,Fabiano Caruana,Caruana,2,3,-1,7.906459,7.906459,0.0,12,449
+03_h2h_matches_only_17,"Head-to-head title matches only (17 match challengers, excluding 1948 and 2007 tournaments)",17,0.985294,Peter Leko,Leko,3,4,-1,10.391176,10.16,-0.231176,14,300
+03_h2h_matches_only_17,"Head-to-head title matches only (17 match challengers, excluding 1948 and 2007 tournaments)",17,0.985294,Veselin Topalov,Topalov,5,5,0,11.507463,11.507463,0.0,23,871
+03_h2h_matches_only_17,"Head-to-head title matches only (17 match challengers, excluding 1948 and 2007 tournaments)",17,0.985294,Carl Schlechter,Schlechter,6,6,0,12.128272,12.128272,0.0,10,382
+03_h2h_matches_only_17,"Head-to-head title matches only (17 match challengers, excluding 1948 and 2007 tournaments)",17,0.985294,Ian Nepomniachtchi,Nepomniachtchi,7,7,0,12.475682,12.475682,0.0,25,843
+03_h2h_matches_only_17,"Head-to-head title matches only (17 match challengers, excluding 1948 and 2007 tournaments)",17,0.985294,David Bronstein,Bronstein,8,8,0,14.139089,14.139089,0.0,24,834
+03_h2h_matches_only_17,"Head-to-head title matches only (17 match challengers, excluding 1948 and 2007 tournaments)",17,0.985294,Viktor Korchnoi,Kortschnoj,9,9,0,15.713651,15.713651,0.0,50,1575
+03_h2h_matches_only_17,"Head-to-head title matches only (17 match challengers, excluding 1948 and 2007 tournaments)",17,0.985294,Nigel Short,Short,10,10,0,19.423695,19.423695,0.0,20,498
+03_h2h_matches_only_17,"Head-to-head title matches only (17 match challengers, excluding 1948 and 2007 tournaments)",17,0.985294,Efim Bogoljubow,Bogoljubow,11,11,0,22.1341,22.1341,0.0,51,1827
+03_h2h_matches_only_17,"Head-to-head title matches only (17 match challengers, excluding 1948 and 2007 tournaments)",17,0.985294,David Janowski,Janowsky,12,12,0,23.913706,23.913706,0.0,11,394
+03_h2h_matches_only_17,"Head-to-head title matches only (17 match challengers, excluding 1948 and 2007 tournaments)",17,0.985294,Siegbert Tarrasch,Tarrasch,13,13,0,25.243151,25.243151,0.0,16,584
+03_h2h_matches_only_17,"Head-to-head title matches only (17 match challengers, excluding 1948 and 2007 tournaments)",17,0.985294,Frank Marshall,Marshall,14,14,0,26.989011,26.989011,0.0,15,455
+03_h2h_matches_only_17,"Head-to-head title matches only (17 match challengers, excluding 1948 and 2007 tournaments)",17,0.985294,Isidor Gunsberg,Gunsberg,15,15,0,29.490405,29.490405,0.0,19,469
+03_h2h_matches_only_17,"Head-to-head title matches only (17 match challengers, excluding 1948 and 2007 tournaments)",17,0.985294,Johannes Zukertort,Zukertort,16,16,0,29.55814,29.55814,0.0,20,559
+03_h2h_matches_only_17,"Head-to-head title matches only (17 match challengers, excluding 1948 and 2007 tournaments)",17,0.985294,Mikhail Chigorin,Chigorin,17,17,0,36.4125,36.4125,0.0,40,1040
+04_opening_cutoff_ply3,"Exclude first 1 full move only (ply>=3, White move 2+, cap<=200)",23,0.988142,Sergey Karjakin,Karjakin,1,1,0,7.53159,6.413008,-1.118582,12,615
+04_opening_cutoff_ply3,"Exclude first 1 full move only (ply>=3, White move 2+, cap<=200)",23,0.988142,Fabiano Caruana,Caruana,2,2,0,7.906459,6.621488,-1.284971,12,605
+04_opening_cutoff_ply3,"Exclude first 1 full move only (ply>=3, White move 2+, cap<=200)",23,0.988142,Peter Leko,Leko,3,3,0,10.391176,8.14751,-2.243667,28,1044
+04_opening_cutoff_ply3,"Exclude first 1 full move only (ply>=3, White move 2+, cap<=200)",23,0.988142,Boris Gelfand,Gelfand,4,4,0,11.125237,8.67052,-2.454717,26,865
+04_opening_cutoff_ply3,"Exclude first 1 full move only (ply>=3, White move 2+, cap<=200)",23,0.988142,Veselin Topalov,Topalov,5,5,0,11.507463,9.381197,-2.126266,23,1170
+04_opening_cutoff_ply3,"Exclude first 1 full move only (ply>=3, White move 2+, cap<=200)",23,0.988142,Ian Nepomniachtchi,Nepomniachtchi,7,6,1,12.475682,10.277397,-2.198285,25,1168
+04_opening_cutoff_ply3,"Exclude first 1 full move only (ply>=3, White move 2+, cap<=200)",23,0.988142,Peter Svidler,Svidler,8,7,1,13.868217,10.438636,-3.429581,14,440
+04_opening_cutoff_ply3,"Exclude first 1 full move only (ply>=3, White move 2+, cap<=200)",23,0.988142,Carl Schlechter,Schlechter,6,8,-2,12.128272,11.726562,-0.40171,10,512
+04_opening_cutoff_ply3,"Exclude first 1 full move only (ply>=3, White move 2+, cap<=200)",23,0.988142,Viktor Korchnoi,Kortschnoj,10,9,1,15.713651,12.96,-2.753651,50,2225
+04_opening_cutoff_ply3,"Exclude first 1 full move only (ply>=3, White move 2+, cap<=200)",23,0.988142,David Bronstein,Bronstein,9,10,-1,14.139089,13.231239,-0.90785,24,1146
+04_opening_cutoff_ply3,"Exclude first 1 full move only (ply>=3, White move 2+, cap<=200)",23,0.988142,Levon Aronian,Aronian,11,11,0,19.105572,14.051625,-5.053947,14,523
+04_opening_cutoff_ply3,"Exclude first 1 full move only (ply>=3, White move 2+, cap<=200)",23,0.988142,Alexander Grischuk,Grischuk,14,12,2,20.502463,14.942078,-5.560385,14,587
+04_opening_cutoff_ply3,"Exclude first 1 full move only (ply>=3, White move 2+, cap<=200)",23,0.988142,Nigel Short,Short,12,13,-1,19.423695,15.096306,-4.327389,20,758
+04_opening_cutoff_ply3,"Exclude first 1 full move only (ply>=3, White move 2+, cap<=200)",23,0.988142,Alexander Morozevich,Morozevich,13,14,-1,19.842105,15.975767,-3.866338,14,619
+04_opening_cutoff_ply3,"Exclude first 1 full move only (ply>=3, White move 2+, cap<=200)",23,0.988142,Samuel Reshevsky,Reshevsky,16,15,1,22.720721,18.344785,-4.375935,20,815
+04_opening_cutoff_ply3,"Exclude first 1 full move only (ply>=3, White move 2+, cap<=200)",23,0.988142,Paul Keres,Keres,17,16,1,23.599644,18.836983,-4.762661,20,822
+04_opening_cutoff_ply3,"Exclude first 1 full move only (ply>=3, White move 2+, cap<=200)",23,0.988142,Efim Bogoljubow,Bogoljubow,15,17,-2,22.1341,19.373494,-2.760606,51,2490
+04_opening_cutoff_ply3,"Exclude first 1 full move only (ply>=3, White move 2+, cap<=200)",23,0.988142,Siegbert Tarrasch,Tarrasch,19,18,1,25.243151,21.700758,-3.542393,16,792
+04_opening_cutoff_ply3,"Exclude first 1 full move only (ply>=3, White move 2+, cap<=200)",23,0.988142,David Janowski,Janowsky,18,19,-1,23.913706,21.92365,-1.990056,11,537
+04_opening_cutoff_ply3,"Exclude first 1 full move only (ply>=3, White move 2+, cap<=200)",23,0.988142,Frank Marshall,Marshall,20,20,0,26.989011,22.886154,-4.102857,15,650
+04_opening_cutoff_ply3,"Exclude first 1 full move only (ply>=3, White move 2+, cap<=200)",23,0.988142,Johannes Zukertort,Zukertort,22,21,1,29.55814,24.521368,-5.036772,20,819
+04_opening_cutoff_ply3,"Exclude first 1 full move only (ply>=3, White move 2+, cap<=200)",23,0.988142,Isidor Gunsberg,Gunsberg,21,22,-1,29.490405,24.811453,-4.678953,19,716
+04_opening_cutoff_ply3,"Exclude first 1 full move only (ply>=3, White move 2+, cap<=200)",23,0.988142,Mikhail Chigorin,Chigorin,23,23,0,36.4125,31.719231,-4.693269,40,1560
+05_opening_cutoff_ply21,"Exclude first 10 full moves (ply>=21, White move 11+, cap<=200)",23,0.997036,Sergey Karjakin,Karjakin,1,1,0,7.53159,7.394477,-0.137113,12,507
+05_opening_cutoff_ply21,"Exclude first 10 full moves (ply>=21, White move 11+, cap<=200)",23,0.997036,Fabiano Caruana,Caruana,2,2,0,7.906459,7.484909,-0.421549,12,497
+05_opening_cutoff_ply21,"Exclude first 10 full moves (ply>=21, White move 11+, cap<=200)",23,0.997036,Peter Leko,Leko,3,3,0,10.391176,9.794192,-0.596985,28,792
+05_opening_cutoff_ply21,"Exclude first 10 full moves (ply>=21, White move 11+, cap<=200)",23,0.997036,Boris Gelfand,Gelfand,4,4,0,11.125237,10.275753,-0.849484,26,631
+05_opening_cutoff_ply21,"Exclude first 10 full moves (ply>=21, White move 11+, cap<=200)",23,0.997036,Veselin Topalov,Topalov,5,5,0,11.507463,10.824507,-0.682956,23,963
+05_opening_cutoff_ply21,"Exclude first 10 full moves (ply>=21, White move 11+, cap<=200)",23,0.997036,Ian Nepomniachtchi,Nepomniachtchi,7,6,1,12.475682,11.745493,-0.730189,25,943
+05_opening_cutoff_ply21,"Exclude first 10 full moves (ply>=21, White move 11+, cap<=200)",23,0.997036,Carl Schlechter,Schlechter,6,7,-1,12.128272,12.580569,0.452296,10,422
+05_opening_cutoff_ply21,"Exclude first 10 full moves (ply>=21, White move 11+, cap<=200)",23,0.997036,Peter Svidler,Svidler,8,8,0,13.868217,12.94586,-0.922357,14,314
+05_opening_cutoff_ply21,"Exclude first 10 full moves (ply>=21, White move 11+, cap<=200)",23,0.997036,David Bronstein,Bronstein,9,9,0,14.139089,14.587097,0.448008,24,930
+05_opening_cutoff_ply21,"Exclude first 10 full moves (ply>=21, White move 11+, cap<=200)",23,0.997036,Viktor Korchnoi,Kortschnoj,10,10,0,15.713651,14.963944,-0.749707,50,1775
+05_opening_cutoff_ply21,"Exclude first 10 full moves (ply>=21, White move 11+, cap<=200)",23,0.997036,Levon Aronian,Aronian,11,11,0,19.105572,17.478589,-1.626982,14,397
+05_opening_cutoff_ply21,"Exclude first 10 full moves (ply>=21, White move 11+, cap<=200)",23,0.997036,Nigel Short,Short,12,12,0,19.423695,17.911765,-1.51193,20,578
+05_opening_cutoff_ply21,"Exclude first 10 full moves (ply>=21, White move 11+, cap<=200)",23,0.997036,Alexander Grischuk,Grischuk,14,13,1,20.502463,18.438178,-2.064285,14,461
+05_opening_cutoff_ply21,"Exclude first 10 full moves (ply>=21, White move 11+, cap<=200)",23,0.997036,Alexander Morozevich,Morozevich,13,14,-1,19.842105,18.888438,-0.953667,14,493
+05_opening_cutoff_ply21,"Exclude first 10 full moves (ply>=21, White move 11+, cap<=200)",23,0.997036,Samuel Reshevsky,Reshevsky,16,15,1,22.720721,21.341732,-1.378988,20,635
+05_opening_cutoff_ply21,"Exclude first 10 full moves (ply>=21, White move 11+, cap<=200)",23,0.997036,Efim Bogoljubow,Bogoljubow,15,16,-1,22.1341,21.861152,-0.272947,51,2031
+05_opening_cutoff_ply21,"Exclude first 10 full moves (ply>=21, White move 11+, cap<=200)",23,0.997036,Paul Keres,Keres,17,17,0,23.599644,22.05919,-1.540454,20,642
+05_opening_cutoff_ply21,"Exclude first 10 full moves (ply>=21, White move 11+, cap<=200)",23,0.997036,David Janowski,Janowsky,18,18,0,23.913706,24.10274,0.189034,11,438
+05_opening_cutoff_ply21,"Exclude first 10 full moves (ply>=21, White move 11+, cap<=200)",23,0.997036,Siegbert Tarrasch,Tarrasch,19,19,0,25.243151,24.560185,-0.682965,16,648
+05_opening_cutoff_ply21,"Exclude first 10 full moves (ply>=21, White move 11+, cap<=200)",23,0.997036,Frank Marshall,Marshall,20,20,0,26.989011,26.458252,-0.530759,15,515
+05_opening_cutoff_ply21,"Exclude first 10 full moves (ply>=21, White move 11+, cap<=200)",23,0.997036,Isidor Gunsberg,Gunsberg,21,21,0,29.490405,28.442202,-1.048203,19,545
+05_opening_cutoff_ply21,"Exclude first 10 full moves (ply>=21, White move 11+, cap<=200)",23,0.997036,Johannes Zukertort,Zukertort,22,22,0,29.55814,28.726135,-0.832005,20,639
+05_opening_cutoff_ply21,"Exclude first 10 full moves (ply>=21, White move 11+, cap<=200)",23,0.997036,Mikhail Chigorin,Chigorin,23,23,0,36.4125,35.675,-0.7375,40,1200
+06_untruncated_full_games,No 200-ply truncation (includes all 93 challenger moves beyond ply 200 in marathon games),23,1.0,Sergey Karjakin,Karjakin,1,1,0,7.53159,7.53159,0.0,12,459
+06_untruncated_full_games,No 200-ply truncation (includes all 93 challenger moves beyond ply 200 in marathon games),23,1.0,Fabiano Caruana,Caruana,2,2,0,7.906459,7.661638,-0.244821,12,464
+06_untruncated_full_games,No 200-ply truncation (includes all 93 challenger moves beyond ply 200 in marathon games),23,1.0,Peter Leko,Leko,3,3,0,10.391176,10.391176,0.0,28,680
+06_untruncated_full_games,No 200-ply truncation (includes all 93 challenger moves beyond ply 200 in marathon games),23,1.0,Boris Gelfand,Gelfand,4,4,0,11.125237,11.125237,0.0,26,527
+06_untruncated_full_games,No 200-ply truncation (includes all 93 challenger moves beyond ply 200 in marathon games),23,1.0,Veselin Topalov,Topalov,5,5,0,11.507463,11.507463,0.0,23,871
+06_untruncated_full_games,No 200-ply truncation (includes all 93 challenger moves beyond ply 200 in marathon games),23,1.0,Carl Schlechter,Schlechter,6,6,0,12.128272,12.128272,0.0,10,382
+06_untruncated_full_games,No 200-ply truncation (includes all 93 challenger moves beyond ply 200 in marathon games),23,1.0,Ian Nepomniachtchi,Nepomniachtchi,7,7,0,12.475682,13.124146,0.648464,25,878
+06_untruncated_full_games,No 200-ply truncation (includes all 93 challenger moves beyond ply 200 in marathon games),23,1.0,Peter Svidler,Svidler,8,8,0,13.868217,13.868217,0.0,14,258
+06_untruncated_full_games,No 200-ply truncation (includes all 93 challenger moves beyond ply 200 in marathon games),23,1.0,David Bronstein,Bronstein,9,9,0,14.139089,14.139089,0.0,24,834
+06_untruncated_full_games,No 200-ply truncation (includes all 93 challenger moves beyond ply 200 in marathon games),23,1.0,Viktor Korchnoi,Kortschnoj,10,10,0,15.713651,15.656035,-0.057616,50,1599
+06_untruncated_full_games,No 200-ply truncation (includes all 93 challenger moves beyond ply 200 in marathon games),23,1.0,Levon Aronian,Aronian,11,11,0,19.105572,19.105572,0.0,14,341
+06_untruncated_full_games,No 200-ply truncation (includes all 93 challenger moves beyond ply 200 in marathon games),23,1.0,Nigel Short,Short,12,12,0,19.423695,19.423695,0.0,20,498
+06_untruncated_full_games,No 200-ply truncation (includes all 93 challenger moves beyond ply 200 in marathon games),23,1.0,Alexander Morozevich,Morozevich,13,13,0,19.842105,19.842105,0.0,14,437
+06_untruncated_full_games,No 200-ply truncation (includes all 93 challenger moves beyond ply 200 in marathon games),23,1.0,Alexander Grischuk,Grischuk,14,14,0,20.502463,20.502463,0.0,13,406
+06_untruncated_full_games,No 200-ply truncation (includes all 93 challenger moves beyond ply 200 in marathon games),23,1.0,Efim Bogoljubow,Bogoljubow,15,15,0,22.1341,22.1341,0.0,51,1827
+06_untruncated_full_games,No 200-ply truncation (includes all 93 challenger moves beyond ply 200 in marathon games),23,1.0,Samuel Reshevsky,Reshevsky,16,16,0,22.720721,22.720721,0.0,20,555
+06_untruncated_full_games,No 200-ply truncation (includes all 93 challenger moves beyond ply 200 in marathon games),23,1.0,Paul Keres,Keres,17,17,0,23.599644,23.599644,0.0,20,562
+06_untruncated_full_games,No 200-ply truncation (includes all 93 challenger moves beyond ply 200 in marathon games),23,1.0,David Janowski,Janowsky,18,18,0,23.913706,23.913706,0.0,11,394
+06_untruncated_full_games,No 200-ply truncation (includes all 93 challenger moves beyond ply 200 in marathon games),23,1.0,Siegbert Tarrasch,Tarrasch,19,19,0,25.243151,24.621891,-0.62126,16,603
+06_untruncated_full_games,No 200-ply truncation (includes all 93 challenger moves beyond ply 200 in marathon games),23,1.0,Frank Marshall,Marshall,20,20,0,26.989011,26.989011,0.0,15,455
+06_untruncated_full_games,No 200-ply truncation (includes all 93 challenger moves beyond ply 200 in marathon games),23,1.0,Isidor Gunsberg,Gunsberg,21,21,0,29.490405,29.490405,0.0,19,469
+06_untruncated_full_games,No 200-ply truncation (includes all 93 challenger moves beyond ply 200 in marathon games),23,1.0,Johannes Zukertort,Zukertort,22,22,0,29.55814,29.55814,0.0,20,559
+06_untruncated_full_games,No 200-ply truncation (includes all 93 challenger moves beyond ply 200 in marathon games),23,1.0,Mikhail Chigorin,Chigorin,23,23,0,36.4125,36.4125,0.0,40,1040
+07_clip_500cp,Alternative +-500 cp evaluation and mate clipping threshold,23,0.963439,Sergey Karjakin,Karjakin,1,1,0,7.53159,7.53159,0.0,12,459
+07_clip_500cp,Alternative +-500 cp evaluation and mate clipping threshold,23,0.963439,Fabiano Caruana,Caruana,2,2,0,7.906459,7.906459,0.0,12,449
+07_clip_500cp,Alternative +-500 cp evaluation and mate clipping threshold,23,0.963439,Peter Leko,Leko,3,3,0,10.391176,8.792647,-1.598529,28,680
+07_clip_500cp,Alternative +-500 cp evaluation and mate clipping threshold,23,0.963439,Veselin Topalov,Topalov,5,4,1,11.507463,10.283582,-1.223881,23,871
+07_clip_500cp,Alternative +-500 cp evaluation and mate clipping threshold,23,0.963439,Boris Gelfand,Gelfand,4,5,-1,11.125237,10.504744,-0.620493,26,527
+07_clip_500cp,Alternative +-500 cp evaluation and mate clipping threshold,23,0.963439,Ian Nepomniachtchi,Nepomniachtchi,7,6,1,12.475682,11.094899,-1.380783,25,843
+07_clip_500cp,Alternative +-500 cp evaluation and mate clipping threshold,23,0.963439,Carl Schlechter,Schlechter,6,7,-1,12.128272,12.128272,0.0,10,382
+07_clip_500cp,Alternative +-500 cp evaluation and mate clipping threshold,23,0.963439,Peter Svidler,Svidler,8,8,0,13.868217,13.050388,-0.817829,14,258
+07_clip_500cp,Alternative +-500 cp evaluation and mate clipping threshold,23,0.963439,Viktor Korchnoi,Kortschnoj,10,9,1,15.713651,13.333333,-2.380317,50,1575
+07_clip_500cp,Alternative +-500 cp evaluation and mate clipping threshold,23,0.963439,David Bronstein,Bronstein,9,10,-1,14.139089,13.754197,-0.384892,24,834
+07_clip_500cp,Alternative +-500 cp evaluation and mate clipping threshold,23,0.963439,Alexander Grischuk,Grischuk,14,11,3,20.502463,15.807882,-4.694581,13,406
+07_clip_500cp,Alternative +-500 cp evaluation and mate clipping threshold,23,0.963439,Levon Aronian,Aronian,11,12,-1,19.105572,16.243402,-2.86217,14,341
+07_clip_500cp,Alternative +-500 cp evaluation and mate clipping threshold,23,0.963439,Nigel Short,Short,12,13,-1,19.423695,17.763052,-1.660643,20,498
+07_clip_500cp,Alternative +-500 cp evaluation and mate clipping threshold,23,0.963439,Alexander Morozevich,Morozevich,13,14,-1,19.842105,17.97254,-1.869565,14,437
+07_clip_500cp,Alternative +-500 cp evaluation and mate clipping threshold,23,0.963439,Frank Marshall,Marshall,20,15,5,26.989011,17.997802,-8.991209,15,455
+07_clip_500cp,Alternative +-500 cp evaluation and mate clipping threshold,23,0.963439,Siegbert Tarrasch,Tarrasch,19,16,3,25.243151,18.508562,-6.734589,16,584
+07_clip_500cp,Alternative +-500 cp evaluation and mate clipping threshold,23,0.963439,Efim Bogoljubow,Bogoljubow,15,17,-2,22.1341,18.579091,-3.555008,51,1827
+07_clip_500cp,Alternative +-500 cp evaluation and mate clipping threshold,23,0.963439,David Janowski,Janowsky,18,18,0,23.913706,18.606599,-5.307107,11,394
+07_clip_500cp,Alternative +-500 cp evaluation and mate clipping threshold,23,0.963439,Samuel Reshevsky,Reshevsky,16,19,-3,22.720721,20.441441,-2.279279,20,555
+07_clip_500cp,Alternative +-500 cp evaluation and mate clipping threshold,23,0.963439,Paul Keres,Keres,17,20,-3,23.599644,20.604982,-2.994662,20,562
+07_clip_500cp,Alternative +-500 cp evaluation and mate clipping threshold,23,0.963439,Isidor Gunsberg,Gunsberg,21,21,0,29.490405,23.358209,-6.132196,19,469
+07_clip_500cp,Alternative +-500 cp evaluation and mate clipping threshold,23,0.963439,Johannes Zukertort,Zukertort,22,22,0,29.55814,23.738819,-5.81932,20,559
+07_clip_500cp,Alternative +-500 cp evaluation and mate clipping threshold,23,0.963439,Mikhail Chigorin,Chigorin,23,23,0,36.4125,27.639423,-8.773077,40,1040
+08_clip_1500cp,Alternative +-1500 cp evaluation and mate clipping threshold,23,0.996047,Sergey Karjakin,Karjakin,1,1,0,7.53159,7.53159,0.0,12,459
+08_clip_1500cp,Alternative +-1500 cp evaluation and mate clipping threshold,23,0.996047,Fabiano Caruana,Caruana,2,2,0,7.906459,7.906459,0.0,12,449
+08_clip_1500cp,Alternative +-1500 cp evaluation and mate clipping threshold,23,0.996047,Peter Leko,Leko,3,3,0,10.391176,11.086765,0.695588,28,680
+08_clip_1500cp,Alternative +-1500 cp evaluation and mate clipping threshold,23,0.996047,Boris Gelfand,Gelfand,4,4,0,11.125237,11.125237,0.0,26,527
+08_clip_1500cp,Alternative +-1500 cp evaluation and mate clipping threshold,23,0.996047,Veselin Topalov,Topalov,5,5,0,11.507463,11.990815,0.483352,23,871
+08_clip_1500cp,Alternative +-1500 cp evaluation and mate clipping threshold,23,0.996047,Carl Schlechter,Schlechter,6,6,0,12.128272,12.128272,0.0,10,382
+08_clip_1500cp,Alternative +-1500 cp evaluation and mate clipping threshold,23,0.996047,Ian Nepomniachtchi,Nepomniachtchi,7,7,0,12.475682,12.475682,0.0,25,843
+08_clip_1500cp,Alternative +-1500 cp evaluation and mate clipping threshold,23,0.996047,Peter Svidler,Svidler,8,8,0,13.868217,13.868217,0.0,14,258
+08_clip_1500cp,Alternative +-1500 cp evaluation and mate clipping threshold,23,0.996047,David Bronstein,Bronstein,9,9,0,14.139089,14.139089,0.0,24,834
+08_clip_1500cp,Alternative +-1500 cp evaluation and mate clipping threshold,23,0.996047,Viktor Korchnoi,Kortschnoj,10,10,0,15.713651,16.951746,1.238095,50,1575
+08_clip_1500cp,Alternative +-1500 cp evaluation and mate clipping threshold,23,0.996047,Levon Aronian,Aronian,11,11,0,19.105572,19.105572,0.0,14,341
+08_clip_1500cp,Alternative +-1500 cp evaluation and mate clipping threshold,23,0.996047,Nigel Short,Short,12,12,0,19.423695,19.423695,0.0,20,498
+08_clip_1500cp,Alternative +-1500 cp evaluation and mate clipping threshold,23,0.996047,Alexander Morozevich,Morozevich,13,13,0,19.842105,19.842105,0.0,14,437
+08_clip_1500cp,Alternative +-1500 cp evaluation and mate clipping threshold,23,0.996047,Alexander Grischuk,Grischuk,14,14,0,20.502463,21.73399,1.231527,13,406
+08_clip_1500cp,Alternative +-1500 cp evaluation and mate clipping threshold,23,0.996047,Samuel Reshevsky,Reshevsky,16,15,1,22.720721,22.790991,0.07027,20,555
+08_clip_1500cp,Alternative +-1500 cp evaluation and mate clipping threshold,23,0.996047,Efim Bogoljubow,Bogoljubow,15,16,-1,22.1341,23.886152,1.752053,51,1827
+08_clip_1500cp,Alternative +-1500 cp evaluation and mate clipping threshold,23,0.996047,Paul Keres,Keres,17,17,0,23.599644,24.6121,1.012456,20,562
+08_clip_1500cp,Alternative +-1500 cp evaluation and mate clipping threshold,23,0.996047,David Janowski,Janowsky,18,18,0,23.913706,24.784264,0.870558,11,394
+08_clip_1500cp,Alternative +-1500 cp evaluation and mate clipping threshold,23,0.996047,Siegbert Tarrasch,Tarrasch,19,19,0,25.243151,28.116438,2.873288,16,584
+08_clip_1500cp,Alternative +-1500 cp evaluation and mate clipping threshold,23,0.996047,Isidor Gunsberg,Gunsberg,21,20,1,29.490405,31.061834,1.571429,19,469
+08_clip_1500cp,Alternative +-1500 cp evaluation and mate clipping threshold,23,0.996047,Johannes Zukertort,Zukertort,22,21,1,29.55814,33.0,3.44186,20,559
+08_clip_1500cp,Alternative +-1500 cp evaluation and mate clipping threshold,23,0.996047,Frank Marshall,Marshall,20,22,-2,26.989011,34.595604,7.606593,15,455
+08_clip_1500cp,Alternative +-1500 cp evaluation and mate clipping threshold,23,0.996047,Mikhail Chigorin,Chigorin,23,23,0,36.4125,40.108654,3.696154,40,1040
+09_clip_2000cp,Alternative +-2000 cp evaluation and mate clipping threshold,23,0.990119,Sergey Karjakin,Karjakin,1,1,0,7.53159,7.53159,0.0,12,459
+09_clip_2000cp,Alternative +-2000 cp evaluation and mate clipping threshold,23,0.990119,Fabiano Caruana,Caruana,2,2,0,7.906459,7.906459,0.0,12,449
+09_clip_2000cp,Alternative +-2000 cp evaluation and mate clipping threshold,23,0.990119,Peter Leko,Leko,3,3,0,10.391176,11.086765,0.695588,28,680
+09_clip_2000cp,Alternative +-2000 cp evaluation and mate clipping threshold,23,0.990119,Boris Gelfand,Gelfand,4,4,0,11.125237,11.125237,0.0,26,527
+09_clip_2000cp,Alternative +-2000 cp evaluation and mate clipping threshold,23,0.990119,Veselin Topalov,Topalov,5,5,0,11.507463,11.990815,0.483352,23,871
+09_clip_2000cp,Alternative +-2000 cp evaluation and mate clipping threshold,23,0.990119,Carl Schlechter,Schlechter,6,6,0,12.128272,12.128272,0.0,10,382
+09_clip_2000cp,Alternative +-2000 cp evaluation and mate clipping threshold,23,0.990119,Ian Nepomniachtchi,Nepomniachtchi,7,7,0,12.475682,12.475682,0.0,25,843
+09_clip_2000cp,Alternative +-2000 cp evaluation and mate clipping threshold,23,0.990119,Peter Svidler,Svidler,8,8,0,13.868217,13.868217,0.0,14,258
+09_clip_2000cp,Alternative +-2000 cp evaluation and mate clipping threshold,23,0.990119,David Bronstein,Bronstein,9,9,0,14.139089,14.139089,0.0,24,834
+09_clip_2000cp,Alternative +-2000 cp evaluation and mate clipping threshold,23,0.990119,Viktor Korchnoi,Kortschnoj,10,10,0,15.713651,17.610159,1.896508,50,1575
+09_clip_2000cp,Alternative +-2000 cp evaluation and mate clipping threshold,23,0.990119,Levon Aronian,Aronian,11,11,0,19.105572,19.105572,0.0,14,341
+09_clip_2000cp,Alternative +-2000 cp evaluation and mate clipping threshold,23,0.990119,Nigel Short,Short,12,12,0,19.423695,19.423695,0.0,20,498
+09_clip_2000cp,Alternative +-2000 cp evaluation and mate clipping threshold,23,0.990119,Alexander Morozevich,Morozevich,13,13,0,19.842105,19.842105,0.0,14,437
+09_clip_2000cp,Alternative +-2000 cp evaluation and mate clipping threshold,23,0.990119,Samuel Reshevsky,Reshevsky,16,14,2,22.720721,22.790991,0.07027,20,555
+09_clip_2000cp,Alternative +-2000 cp evaluation and mate clipping threshold,23,0.990119,Alexander Grischuk,Grischuk,14,15,-1,20.502463,22.965517,2.463054,13,406
+09_clip_2000cp,Alternative +-2000 cp evaluation and mate clipping threshold,23,0.990119,David Janowski,Janowsky,18,16,2,23.913706,24.784264,0.870558,11,394
+09_clip_2000cp,Alternative +-2000 cp evaluation and mate clipping threshold,23,0.990119,Efim Bogoljubow,Bogoljubow,15,17,-2,22.1341,25.254516,3.120416,51,1827
+09_clip_2000cp,Alternative +-2000 cp evaluation and mate clipping threshold,23,0.990119,Paul Keres,Keres,17,18,-1,23.599644,25.501779,1.902135,20,562
+09_clip_2000cp,Alternative +-2000 cp evaluation and mate clipping threshold,23,0.990119,Siegbert Tarrasch,Tarrasch,19,19,0,25.243151,30.684932,5.441781,16,584
+09_clip_2000cp,Alternative +-2000 cp evaluation and mate clipping threshold,23,0.990119,Isidor Gunsberg,Gunsberg,21,20,1,29.490405,32.127932,2.637527,19,469
+09_clip_2000cp,Alternative +-2000 cp evaluation and mate clipping threshold,23,0.990119,Johannes Zukertort,Zukertort,22,21,1,29.55814,36.055456,6.497317,20,559
+09_clip_2000cp,Alternative +-2000 cp evaluation and mate clipping threshold,23,0.990119,Frank Marshall,Marshall,20,22,-2,26.989011,40.09011,13.101099,15,455
+09_clip_2000cp,Alternative +-2000 cp evaluation and mate clipping threshold,23,0.990119,Mikhail Chigorin,Chigorin,23,23,0,36.4125,44.288462,7.875962,40,1040
+10_competitive_positions_le300cp,"Undecided / competitive positions only (|before_raw_cp| <= 300 cp, non-mate)",23,0.981225,Sergey Karjakin,Karjakin,1,1,0,7.53159,7.484513,-0.047077,12,452
+10_competitive_positions_le300cp,"Undecided / competitive positions only (|before_raw_cp| <= 300 cp, non-mate)",23,0.981225,Fabiano Caruana,Caruana,2,2,0,7.906459,7.906459,0.0,12,449
+10_competitive_positions_le300cp,"Undecided / competitive positions only (|before_raw_cp| <= 300 cp, non-mate)",23,0.981225,Peter Leko,Leko,3,3,0,10.391176,8.557025,-1.834152,28,605
+10_competitive_positions_le300cp,"Undecided / competitive positions only (|before_raw_cp| <= 300 cp, non-mate)",23,0.981225,Veselin Topalov,Topalov,5,4,1,11.507463,9.389175,-2.118287,23,776
+10_competitive_positions_le300cp,"Undecided / competitive positions only (|before_raw_cp| <= 300 cp, non-mate)",23,0.981225,Boris Gelfand,Gelfand,4,5,-1,11.125237,10.418455,-0.706782,25,466
+10_competitive_positions_le300cp,"Undecided / competitive positions only (|before_raw_cp| <= 300 cp, non-mate)",23,0.981225,Ian Nepomniachtchi,Nepomniachtchi,7,6,1,12.475682,11.328063,-1.147619,25,759
+10_competitive_positions_le300cp,"Undecided / competitive positions only (|before_raw_cp| <= 300 cp, non-mate)",23,0.981225,Carl Schlechter,Schlechter,6,7,-1,12.128272,11.980769,-0.147503,10,364
+10_competitive_positions_le300cp,"Undecided / competitive positions only (|before_raw_cp| <= 300 cp, non-mate)",23,0.981225,Viktor Korchnoi,Kortschnoj,10,8,2,15.713651,13.429793,-2.283857,50,1403
+10_competitive_positions_le300cp,"Undecided / competitive positions only (|before_raw_cp| <= 300 cp, non-mate)",23,0.981225,Peter Svidler,Svidler,8,9,-1,13.868217,13.495614,-0.372603,14,228
+10_competitive_positions_le300cp,"Undecided / competitive positions only (|before_raw_cp| <= 300 cp, non-mate)",23,0.981225,David Bronstein,Bronstein,9,10,-1,14.139089,14.094541,-0.044548,24,751
+10_competitive_positions_le300cp,"Undecided / competitive positions only (|before_raw_cp| <= 300 cp, non-mate)",23,0.981225,Alexander Grischuk,Grischuk,14,11,3,20.502463,16.427729,-4.074734,13,339
+10_competitive_positions_le300cp,"Undecided / competitive positions only (|before_raw_cp| <= 300 cp, non-mate)",23,0.981225,Levon Aronian,Aronian,11,12,-1,19.105572,17.839416,-1.266156,14,274
+10_competitive_positions_le300cp,"Undecided / competitive positions only (|before_raw_cp| <= 300 cp, non-mate)",23,0.981225,Nigel Short,Short,12,13,-1,19.423695,18.331034,-1.09266,20,435
+10_competitive_positions_le300cp,"Undecided / competitive positions only (|before_raw_cp| <= 300 cp, non-mate)",23,0.981225,Alexander Morozevich,Morozevich,13,14,-1,19.842105,19.506964,-0.335141,14,359
+10_competitive_positions_le300cp,"Undecided / competitive positions only (|before_raw_cp| <= 300 cp, non-mate)",23,0.981225,Efim Bogoljubow,Bogoljubow,15,15,0,22.1341,20.962884,-1.171216,50,1401
+10_competitive_positions_le300cp,"Undecided / competitive positions only (|before_raw_cp| <= 300 cp, non-mate)",23,0.981225,Siegbert Tarrasch,Tarrasch,19,16,3,25.243151,21.440639,-3.802511,16,438
+10_competitive_positions_le300cp,"Undecided / competitive positions only (|before_raw_cp| <= 300 cp, non-mate)",23,0.981225,Samuel Reshevsky,Reshevsky,16,17,-1,22.720721,21.471491,-1.249229,20,456
+10_competitive_positions_le300cp,"Undecided / competitive positions only (|before_raw_cp| <= 300 cp, non-mate)",23,0.981225,David Janowski,Janowsky,18,18,0,23.913706,21.634969,-2.278736,11,326
+10_competitive_positions_le300cp,"Undecided / competitive positions only (|before_raw_cp| <= 300 cp, non-mate)",23,0.981225,Paul Keres,Keres,17,19,-2,23.599644,21.990909,-1.608735,20,440
+10_competitive_positions_le300cp,"Undecided / competitive positions only (|before_raw_cp| <= 300 cp, non-mate)",23,0.981225,Frank Marshall,Marshall,20,20,0,26.989011,25.332288,-1.656723,14,319
+10_competitive_positions_le300cp,"Undecided / competitive positions only (|before_raw_cp| <= 300 cp, non-mate)",23,0.981225,Johannes Zukertort,Zukertort,22,21,1,29.55814,26.202934,-3.355206,19,409
+10_competitive_positions_le300cp,"Undecided / competitive positions only (|before_raw_cp| <= 300 cp, non-mate)",23,0.981225,Isidor Gunsberg,Gunsberg,21,22,-1,29.490405,27.706553,-1.783852,18,351
+10_competitive_positions_le300cp,"Undecided / competitive positions only (|before_raw_cp| <= 300 cp, non-mate)",23,0.981225,Mikhail Chigorin,Chigorin,23,23,0,36.4125,36.420432,0.007932,36,509
+11_exclude_forced_moves,Exclude forced single-legal-move replies (forced == 0),23,1.0,Sergey Karjakin,Karjakin,1,1,0,7.53159,7.564551,0.032961,12,457
+11_exclude_forced_moves,Exclude forced single-legal-move replies (forced == 0),23,1.0,Fabiano Caruana,Caruana,2,2,0,7.906459,7.924107,0.017648,12,448
+11_exclude_forced_moves,Exclude forced single-legal-move replies (forced == 0),23,1.0,Peter Leko,Leko,3,3,0,10.391176,10.452663,0.061486,28,676
+11_exclude_forced_moves,Exclude forced single-legal-move replies (forced == 0),23,1.0,Boris Gelfand,Gelfand,4,4,0,11.125237,11.146388,0.021151,26,526
+11_exclude_forced_moves,Exclude forced single-legal-move replies (forced == 0),23,1.0,Veselin Topalov,Topalov,5,5,0,11.507463,11.573903,0.06644,23,866
+11_exclude_forced_moves,Exclude forced single-legal-move replies (forced == 0),23,1.0,Carl Schlechter,Schlechter,6,6,0,12.128272,12.160105,0.031833,10,381
+11_exclude_forced_moves,Exclude forced single-legal-move replies (forced == 0),23,1.0,Ian Nepomniachtchi,Nepomniachtchi,7,7,0,12.475682,12.59521,0.119527,25,835
+11_exclude_forced_moves,Exclude forced single-legal-move replies (forced == 0),23,1.0,Peter Svidler,Svidler,8,8,0,13.868217,13.868217,0.0,14,258
+11_exclude_forced_moves,Exclude forced single-legal-move replies (forced == 0),23,1.0,David Bronstein,Bronstein,9,9,0,14.139089,14.156062,0.016974,24,833
+11_exclude_forced_moves,Exclude forced single-legal-move replies (forced == 0),23,1.0,Viktor Korchnoi,Kortschnoj,10,10,0,15.713651,15.763694,0.050043,50,1570
+11_exclude_forced_moves,Exclude forced single-legal-move replies (forced == 0),23,1.0,Levon Aronian,Aronian,11,11,0,19.105572,19.161765,0.056193,14,340
+11_exclude_forced_moves,Exclude forced single-legal-move replies (forced == 0),23,1.0,Nigel Short,Short,12,12,0,19.423695,19.502016,0.078321,20,496
+11_exclude_forced_moves,Exclude forced single-legal-move replies (forced == 0),23,1.0,Alexander Morozevich,Morozevich,13,13,0,19.842105,19.933333,0.091228,14,435
+11_exclude_forced_moves,Exclude forced single-legal-move replies (forced == 0),23,1.0,Alexander Grischuk,Grischuk,14,14,0,20.502463,20.655087,0.152624,13,403
+11_exclude_forced_moves,Exclude forced single-legal-move replies (forced == 0),23,1.0,Efim Bogoljubow,Bogoljubow,15,15,0,22.1341,22.268172,0.134072,51,1816
+11_exclude_forced_moves,Exclude forced single-legal-move replies (forced == 0),23,1.0,Samuel Reshevsky,Reshevsky,16,16,0,22.720721,22.844203,0.123482,20,552
+11_exclude_forced_moves,Exclude forced single-legal-move replies (forced == 0),23,1.0,Paul Keres,Keres,17,17,0,23.599644,23.726297,0.126653,20,559
+11_exclude_forced_moves,Exclude forced single-legal-move replies (forced == 0),23,1.0,David Janowski,Janowsky,18,18,0,23.913706,23.974555,0.060849,11,393
+11_exclude_forced_moves,Exclude forced single-legal-move replies (forced == 0),23,1.0,Siegbert Tarrasch,Tarrasch,19,19,0,25.243151,25.417241,0.174091,16,580
+11_exclude_forced_moves,Exclude forced single-legal-move replies (forced == 0),23,1.0,Frank Marshall,Marshall,20,20,0,26.989011,27.410714,0.421703,15,448
+11_exclude_forced_moves,Exclude forced single-legal-move replies (forced == 0),23,1.0,Isidor Gunsberg,Gunsberg,21,21,0,29.490405,29.680258,0.189852,19,466
+11_exclude_forced_moves,Exclude forced single-legal-move replies (forced == 0),23,1.0,Johannes Zukertort,Zukertort,22,22,0,29.55814,29.987296,0.429156,20,551
+11_exclude_forced_moves,Exclude forced single-legal-move replies (forced == 0),23,1.0,Mikhail Chigorin,Chigorin,23,23,0,36.4125,36.801749,0.389249,40,1029
+12_white_pieces_only,"White pieces only (ply>=29, odd plies)",23,0.908103,Sergey Karjakin,Karjakin,1,1,0,7.53159,5.87963,-1.651961,6,216
+12_white_pieces_only,"White pieces only (ply>=29, odd plies)",23,0.908103,Ian Nepomniachtchi,Nepomniachtchi,7,2,5,12.475682,8.649254,-3.826428,13,402
+12_white_pieces_only,"White pieces only (ply>=29, odd plies)",23,0.908103,Boris Gelfand,Gelfand,4,3,1,11.125237,9.834783,-1.290455,13,230
+12_white_pieces_only,"White pieces only (ply>=29, odd plies)",23,0.908103,Peter Leko,Leko,3,4,-1,10.391176,10.327543,-0.063633,14,403
+12_white_pieces_only,"White pieces only (ply>=29, odd plies)",23,0.908103,Veselin Topalov,Topalov,5,5,0,11.507463,10.606407,-0.901055,12,437
+12_white_pieces_only,"White pieces only (ply>=29, odd plies)",23,0.908103,Carl Schlechter,Schlechter,6,6,0,12.128272,10.636816,-1.491456,5,201
+12_white_pieces_only,"White pieces only (ply>=29, odd plies)",23,0.908103,Fabiano Caruana,Caruana,2,7,-5,7.906459,10.63964,2.733181,6,222
+12_white_pieces_only,"White pieces only (ply>=29, odd plies)",23,0.908103,Peter Svidler,Svidler,8,8,0,13.868217,12.52381,-1.344408,7,126
+12_white_pieces_only,"White pieces only (ply>=29, odd plies)",23,0.908103,Alexander Morozevich,Morozevich,13,9,4,19.842105,13.072727,-6.769378,7,220
+12_white_pieces_only,"White pieces only (ply>=29, odd plies)",23,0.908103,Alexander Grischuk,Grischuk,14,10,4,20.502463,13.602094,-6.900369,6,191
+12_white_pieces_only,"White pieces only (ply>=29, odd plies)",23,0.908103,David Bronstein,Bronstein,9,11,-2,14.139089,14.6,0.460911,12,425
+12_white_pieces_only,"White pieces only (ply>=29, odd plies)",23,0.908103,David Janowski,Janowsky,18,12,6,23.913706,17.370892,-6.542814,5,213
+12_white_pieces_only,"White pieces only (ply>=29, odd plies)",23,0.908103,Levon Aronian,Aronian,11,13,-2,19.105572,17.47343,-1.632142,7,207
+12_white_pieces_only,"White pieces only (ply>=29, odd plies)",23,0.908103,Nigel Short,Short,12,14,-2,19.423695,17.734127,-1.689568,10,252
+12_white_pieces_only,"White pieces only (ply>=29, odd plies)",23,0.908103,Viktor Korchnoi,Kortschnoj,10,15,-5,15.713651,17.879012,2.165362,25,810
+12_white_pieces_only,"White pieces only (ply>=29, odd plies)",23,0.908103,Paul Keres,Keres,17,16,1,23.599644,18.075,-5.524644,10,280
+12_white_pieces_only,"White pieces only (ply>=29, odd plies)",23,0.908103,Efim Bogoljubow,Bogoljubow,15,17,-2,22.1341,24.289183,2.155084,25,906
+12_white_pieces_only,"White pieces only (ply>=29, odd plies)",23,0.908103,Siegbert Tarrasch,Tarrasch,19,18,1,25.243151,26.340136,1.096985,8,294
+12_white_pieces_only,"White pieces only (ply>=29, odd plies)",23,0.908103,Frank Marshall,Marshall,20,19,1,26.989011,27.528736,0.539725,8,261
+12_white_pieces_only,"White pieces only (ply>=29, odd plies)",23,0.908103,Samuel Reshevsky,Reshevsky,16,20,-4,22.720721,28.362934,5.642214,10,259
+12_white_pieces_only,"White pieces only (ply>=29, odd plies)",23,0.908103,Johannes Zukertort,Zukertort,22,21,1,29.55814,32.278481,2.720341,10,316
+12_white_pieces_only,"White pieces only (ply>=29, odd plies)",23,0.908103,Mikhail Chigorin,Chigorin,23,22,1,36.4125,35.089744,-1.322756,21,624
+12_white_pieces_only,"White pieces only (ply>=29, odd plies)",23,0.908103,Isidor Gunsberg,Gunsberg,21,23,-2,29.490405,36.616071,7.125666,9,224
+13_black_pieces_only,"Black pieces only (ply>=30, even plies)",23,0.871542,Fabiano Caruana,Caruana,2,1,1,7.906459,5.23348,-2.672979,6,227
+13_black_pieces_only,"Black pieces only (ply>=30, even plies)",23,0.871542,Sergey Karjakin,Karjakin,1,2,-1,7.53159,9.0,1.46841,6,243
+13_black_pieces_only,"Black pieces only (ply>=30, even plies)",23,0.871542,Peter Leko,Leko,3,3,0,10.391176,10.483755,0.092578,14,277
+13_black_pieces_only,"Black pieces only (ply>=30, even plies)",23,0.871542,Boris Gelfand,Gelfand,4,4,0,11.125237,12.124579,0.999342,13,297
+13_black_pieces_only,"Black pieces only (ply>=30, even plies)",23,0.871542,Veselin Topalov,Topalov,5,5,0,11.507463,12.414747,0.907284,11,434
+13_black_pieces_only,"Black pieces only (ply>=30, even plies)",23,0.871542,Viktor Korchnoi,Kortschnoj,10,6,4,15.713651,13.420915,-2.292736,25,765
+13_black_pieces_only,"Black pieces only (ply>=30, even plies)",23,0.871542,David Bronstein,Bronstein,9,7,2,14.139089,13.660147,-0.478942,12,409
+13_black_pieces_only,"Black pieces only (ply>=30, even plies)",23,0.871542,Carl Schlechter,Schlechter,6,8,-2,12.128272,13.78453,1.656258,5,181
+13_black_pieces_only,"Black pieces only (ply>=30, even plies)",23,0.871542,Peter Svidler,Svidler,8,9,-1,13.868217,15.151515,1.283298,7,132
+13_black_pieces_only,"Black pieces only (ply>=30, even plies)",23,0.871542,Ian Nepomniachtchi,Nepomniachtchi,7,10,-3,12.475682,15.963719,3.488037,12,441
+13_black_pieces_only,"Black pieces only (ply>=30, even plies)",23,0.871542,Samuel Reshevsky,Reshevsky,16,11,5,22.720721,17.783784,-4.936937,10,296
+13_black_pieces_only,"Black pieces only (ply>=30, even plies)",23,0.871542,Efim Bogoljubow,Bogoljubow,15,12,3,22.1341,20.014115,-2.119985,26,921
+13_black_pieces_only,"Black pieces only (ply>=30, even plies)",23,0.871542,Nigel Short,Short,12,13,-1,19.423695,21.154472,1.730777,10,246
+13_black_pieces_only,"Black pieces only (ply>=30, even plies)",23,0.871542,Levon Aronian,Aronian,11,14,-3,19.105572,21.626866,2.521294,7,134
+13_black_pieces_only,"Black pieces only (ply>=30, even plies)",23,0.871542,Isidor Gunsberg,Gunsberg,21,15,6,29.490405,22.97551,-6.514895,10,245
+13_black_pieces_only,"Black pieces only (ply>=30, even plies)",23,0.871542,Siegbert Tarrasch,Tarrasch,19,16,3,25.243151,24.131034,-1.112116,8,290
+13_black_pieces_only,"Black pieces only (ply>=30, even plies)",23,0.871542,Johannes Zukertort,Zukertort,22,17,5,29.55814,26.020576,-3.537563,10,243
+13_black_pieces_only,"Black pieces only (ply>=30, even plies)",23,0.871542,Frank Marshall,Marshall,20,18,2,26.989011,26.262887,-0.726124,7,194
+13_black_pieces_only,"Black pieces only (ply>=30, even plies)",23,0.871542,Alexander Grischuk,Grischuk,14,19,-5,20.502463,26.632558,6.130095,7,215
+13_black_pieces_only,"Black pieces only (ply>=30, even plies)",23,0.871542,Alexander Morozevich,Morozevich,13,20,-7,19.842105,26.705069,6.862964,7,217
+13_black_pieces_only,"Black pieces only (ply>=30, even plies)",23,0.871542,Paul Keres,Keres,17,21,-4,23.599644,29.085106,5.485462,10,282
+13_black_pieces_only,"Black pieces only (ply>=30, even plies)",23,0.871542,David Janowski,Janowsky,18,22,-4,23.913706,31.61326,7.699554,6,181
+13_black_pieces_only,"Black pieces only (ply>=30, even plies)",23,0.871542,Mikhail Chigorin,Chigorin,23,23,0,36.4125,38.396635,1.984135,19,416
+14_issue5b_only_unadjusted_exact,Exact unbounded SF19 evaluations WITHOUT best-move zero-loss adjustment,23,0.985178,Fabiano Caruana,Caruana,2,1,1,7.906459,11.042316,3.135857,12,449
+14_issue5b_only_unadjusted_exact,Exact unbounded SF19 evaluations WITHOUT best-move zero-loss adjustment,23,0.985178,Sergey Karjakin,Karjakin,1,2,-1,7.53159,11.901961,4.37037,12,459
+14_issue5b_only_unadjusted_exact,Exact unbounded SF19 evaluations WITHOUT best-move zero-loss adjustment,23,0.985178,Carl Schlechter,Schlechter,6,3,3,12.128272,16.439791,4.311518,10,382
+14_issue5b_only_unadjusted_exact,Exact unbounded SF19 evaluations WITHOUT best-move zero-loss adjustment,23,0.985178,Boris Gelfand,Gelfand,4,4,0,11.125237,16.815939,5.690702,26,527
+14_issue5b_only_unadjusted_exact,Exact unbounded SF19 evaluations WITHOUT best-move zero-loss adjustment,23,0.985178,Peter Leko,Leko,3,5,-2,10.391176,17.417647,7.026471,28,680
+14_issue5b_only_unadjusted_exact,Exact unbounded SF19 evaluations WITHOUT best-move zero-loss adjustment,23,0.985178,Veselin Topalov,Topalov,5,6,-1,11.507463,18.070034,6.562572,23,871
+14_issue5b_only_unadjusted_exact,Exact unbounded SF19 evaluations WITHOUT best-move zero-loss adjustment,23,0.985178,Ian Nepomniachtchi,Nepomniachtchi,7,7,0,12.475682,18.117438,5.641756,25,843
+14_issue5b_only_unadjusted_exact,Exact unbounded SF19 evaluations WITHOUT best-move zero-loss adjustment,23,0.985178,David Bronstein,Bronstein,9,8,1,14.139089,18.593525,4.454436,24,834
+14_issue5b_only_unadjusted_exact,Exact unbounded SF19 evaluations WITHOUT best-move zero-loss adjustment,23,0.985178,Peter Svidler,Svidler,8,9,-1,13.868217,20.600775,6.732558,14,258
+14_issue5b_only_unadjusted_exact,Exact unbounded SF19 evaluations WITHOUT best-move zero-loss adjustment,23,0.985178,Viktor Korchnoi,Kortschnoj,10,10,0,15.713651,21.131429,5.417778,50,1575
+14_issue5b_only_unadjusted_exact,Exact unbounded SF19 evaluations WITHOUT best-move zero-loss adjustment,23,0.985178,Levon Aronian,Aronian,11,11,0,19.105572,26.68915,7.583578,14,341
+14_issue5b_only_unadjusted_exact,Exact unbounded SF19 evaluations WITHOUT best-move zero-loss adjustment,23,0.985178,Alexander Grischuk,Grischuk,14,12,2,20.502463,27.743842,7.241379,13,406
+14_issue5b_only_unadjusted_exact,Exact unbounded SF19 evaluations WITHOUT best-move zero-loss adjustment,23,0.985178,Nigel Short,Short,12,13,-1,19.423695,27.98996,8.566265,20,498
+14_issue5b_only_unadjusted_exact,Exact unbounded SF19 evaluations WITHOUT best-move zero-loss adjustment,23,0.985178,Alexander Morozevich,Morozevich,13,14,-1,19.842105,28.810069,8.967963,14,437
+14_issue5b_only_unadjusted_exact,Exact unbounded SF19 evaluations WITHOUT best-move zero-loss adjustment,23,0.985178,Samuel Reshevsky,Reshevsky,16,15,1,22.720721,30.187387,7.466667,20,555
+14_issue5b_only_unadjusted_exact,Exact unbounded SF19 evaluations WITHOUT best-move zero-loss adjustment,23,0.985178,Efim Bogoljubow,Bogoljubow,15,16,-1,22.1341,30.446086,8.311987,51,1827
+14_issue5b_only_unadjusted_exact,Exact unbounded SF19 evaluations WITHOUT best-move zero-loss adjustment,23,0.985178,David Janowski,Janowsky,18,17,1,23.913706,31.154822,7.241117,11,394
+14_issue5b_only_unadjusted_exact,Exact unbounded SF19 evaluations WITHOUT best-move zero-loss adjustment,23,0.985178,Paul Keres,Keres,17,18,-1,23.599644,31.405694,7.80605,20,562
+14_issue5b_only_unadjusted_exact,Exact unbounded SF19 evaluations WITHOUT best-move zero-loss adjustment,23,0.985178,Frank Marshall,Marshall,20,19,1,26.989011,31.791209,4.802198,15,455
+14_issue5b_only_unadjusted_exact,Exact unbounded SF19 evaluations WITHOUT best-move zero-loss adjustment,23,0.985178,Siegbert Tarrasch,Tarrasch,19,20,-1,25.243151,32.773973,7.530822,16,584
+14_issue5b_only_unadjusted_exact,Exact unbounded SF19 evaluations WITHOUT best-move zero-loss adjustment,23,0.985178,Isidor Gunsberg,Gunsberg,21,21,0,29.490405,35.793177,6.302772,19,469
+14_issue5b_only_unadjusted_exact,Exact unbounded SF19 evaluations WITHOUT best-move zero-loss adjustment,23,0.985178,Johannes Zukertort,Zukertort,22,22,0,29.55814,44.413238,14.855098,20,559
+14_issue5b_only_unadjusted_exact,Exact unbounded SF19 evaluations WITHOUT best-move zero-loss adjustment,23,0.985178,Mikhail Chigorin,Chigorin,23,23,0,36.4125,46.576923,10.164423,40,1040
+15_uncorrected_legacy_bounded,Original uncorrected bounded SF19 evaluations (exact 19-champion Experiment F method),23,0.991107,Fabiano Caruana,Caruana,2,1,1,7.906459,7.991091,0.084633,12,449
+15_uncorrected_legacy_bounded,Original uncorrected bounded SF19 evaluations (exact 19-champion Experiment F method),23,0.991107,Sergey Karjakin,Karjakin,1,2,-1,7.53159,8.124183,0.592593,12,459
+15_uncorrected_legacy_bounded,Original uncorrected bounded SF19 evaluations (exact 19-champion Experiment F method),23,0.991107,Peter Leko,Leko,3,3,0,10.391176,12.275,1.883824,28,680
+15_uncorrected_legacy_bounded,Original uncorrected bounded SF19 evaluations (exact 19-champion Experiment F method),23,0.991107,Boris Gelfand,Gelfand,4,4,0,11.125237,12.468691,1.343454,26,527
+15_uncorrected_legacy_bounded,Original uncorrected bounded SF19 evaluations (exact 19-champion Experiment F method),23,0.991107,Carl Schlechter,Schlechter,6,5,1,12.128272,13.065445,0.937173,10,382
+15_uncorrected_legacy_bounded,Original uncorrected bounded SF19 evaluations (exact 19-champion Experiment F method),23,0.991107,Ian Nepomniachtchi,Nepomniachtchi,7,6,1,12.475682,13.778173,1.302491,25,843
+15_uncorrected_legacy_bounded,Original uncorrected bounded SF19 evaluations (exact 19-champion Experiment F method),23,0.991107,Veselin Topalov,Topalov,5,7,-2,11.507463,14.485649,2.978186,23,871
+15_uncorrected_legacy_bounded,Original uncorrected bounded SF19 evaluations (exact 19-champion Experiment F method),23,0.991107,David Bronstein,Bronstein,9,8,1,14.139089,15.269784,1.130695,24,834
+15_uncorrected_legacy_bounded,Original uncorrected bounded SF19 evaluations (exact 19-champion Experiment F method),23,0.991107,Peter Svidler,Svidler,8,9,-1,13.868217,15.686047,1.817829,14,258
+15_uncorrected_legacy_bounded,Original uncorrected bounded SF19 evaluations (exact 19-champion Experiment F method),23,0.991107,Viktor Korchnoi,Kortschnoj,10,10,0,15.713651,17.470476,1.756825,50,1575
+15_uncorrected_legacy_bounded,Original uncorrected bounded SF19 evaluations (exact 19-champion Experiment F method),23,0.991107,Levon Aronian,Aronian,11,11,0,19.105572,20.381232,1.27566,14,341
+15_uncorrected_legacy_bounded,Original uncorrected bounded SF19 evaluations (exact 19-champion Experiment F method),23,0.991107,Nigel Short,Short,12,12,0,19.423695,20.407631,0.983936,20,498
+15_uncorrected_legacy_bounded,Original uncorrected bounded SF19 evaluations (exact 19-champion Experiment F method),23,0.991107,Alexander Morozevich,Morozevich,13,13,0,19.842105,22.032037,2.189931,14,437
+15_uncorrected_legacy_bounded,Original uncorrected bounded SF19 evaluations (exact 19-champion Experiment F method),23,0.991107,Alexander Grischuk,Grischuk,14,14,0,20.502463,22.199507,1.697044,13,406
+15_uncorrected_legacy_bounded,Original uncorrected bounded SF19 evaluations (exact 19-champion Experiment F method),23,0.991107,Paul Keres,Keres,17,15,2,23.599644,24.658363,1.058719,20,562
+15_uncorrected_legacy_bounded,Original uncorrected bounded SF19 evaluations (exact 19-champion Experiment F method),23,0.991107,Samuel Reshevsky,Reshevsky,16,16,0,22.720721,25.172973,2.452252,20,555
+15_uncorrected_legacy_bounded,Original uncorrected bounded SF19 evaluations (exact 19-champion Experiment F method),23,0.991107,Efim Bogoljubow,Bogoljubow,15,17,-2,22.1341,25.401204,3.267105,51,1827
+15_uncorrected_legacy_bounded,Original uncorrected bounded SF19 evaluations (exact 19-champion Experiment F method),23,0.991107,David Janowski,Janowsky,18,18,0,23.913706,27.664975,3.751269,11,394
+15_uncorrected_legacy_bounded,Original uncorrected bounded SF19 evaluations (exact 19-champion Experiment F method),23,0.991107,Siegbert Tarrasch,Tarrasch,19,19,0,25.243151,27.77911,2.535959,16,584
+15_uncorrected_legacy_bounded,Original uncorrected bounded SF19 evaluations (exact 19-champion Experiment F method),23,0.991107,Frank Marshall,Marshall,20,20,0,26.989011,29.186813,2.197802,15,455
+15_uncorrected_legacy_bounded,Original uncorrected bounded SF19 evaluations (exact 19-champion Experiment F method),23,0.991107,Isidor Gunsberg,Gunsberg,21,21,0,29.490405,30.445629,0.955224,19,469
+15_uncorrected_legacy_bounded,Original uncorrected bounded SF19 evaluations (exact 19-champion Experiment F method),23,0.991107,Johannes Zukertort,Zukertort,22,22,0,29.55814,38.883721,9.325581,20,559
+15_uncorrected_legacy_bounded,Original uncorrected bounded SF19 evaluations (exact 19-champion Experiment F method),23,0.991107,Mikhail Chigorin,Chigorin,23,23,0,36.4125,40.568269,4.155769,40,1040
+16_final_100k_bestmove_matching,Exact unbounded SF19 scores paired with final 100k-node UCI bestmove for zero-loss check,23,0.999012,Sergey Karjakin,Karjakin,1,1,0,7.53159,7.579521,0.04793,12,459
+16_final_100k_bestmove_matching,Exact unbounded SF19 scores paired with final 100k-node UCI bestmove for zero-loss check,23,0.999012,Fabiano Caruana,Caruana,2,2,0,7.906459,7.721604,-0.184855,12,449
+16_final_100k_bestmove_matching,Exact unbounded SF19 scores paired with final 100k-node UCI bestmove for zero-loss check,23,0.999012,Peter Leko,Leko,3,3,0,10.391176,10.326471,-0.064706,28,680
+16_final_100k_bestmove_matching,Exact unbounded SF19 scores paired with final 100k-node UCI bestmove for zero-loss check,23,0.999012,Boris Gelfand,Gelfand,4,4,0,11.125237,11.288425,0.163188,26,527
+16_final_100k_bestmove_matching,Exact unbounded SF19 scores paired with final 100k-node UCI bestmove for zero-loss check,23,0.999012,Veselin Topalov,Topalov,5,5,0,11.507463,11.52698,0.019518,23,871
+16_final_100k_bestmove_matching,Exact unbounded SF19 scores paired with final 100k-node UCI bestmove for zero-loss check,23,0.999012,Carl Schlechter,Schlechter,6,6,0,12.128272,12.143979,0.015707,10,382
+16_final_100k_bestmove_matching,Exact unbounded SF19 scores paired with final 100k-node UCI bestmove for zero-loss check,23,0.999012,Ian Nepomniachtchi,Nepomniachtchi,7,7,0,12.475682,12.558719,0.083037,25,843
+16_final_100k_bestmove_matching,Exact unbounded SF19 scores paired with final 100k-node UCI bestmove for zero-loss check,23,0.999012,Peter Svidler,Svidler,8,8,0,13.868217,14.294574,0.426357,14,258
+16_final_100k_bestmove_matching,Exact unbounded SF19 scores paired with final 100k-node UCI bestmove for zero-loss check,23,0.999012,David Bronstein,Bronstein,9,9,0,14.139089,14.3753,0.236211,24,834
+16_final_100k_bestmove_matching,Exact unbounded SF19 scores paired with final 100k-node UCI bestmove for zero-loss check,23,0.999012,Viktor Korchnoi,Kortschnoj,10,10,0,15.713651,15.820317,0.106667,50,1575
+16_final_100k_bestmove_matching,Exact unbounded SF19 scores paired with final 100k-node UCI bestmove for zero-loss check,23,0.999012,Levon Aronian,Aronian,11,11,0,19.105572,19.105572,0.0,14,341
+16_final_100k_bestmove_matching,Exact unbounded SF19 scores paired with final 100k-node UCI bestmove for zero-loss check,23,0.999012,Nigel Short,Short,12,12,0,19.423695,19.534137,0.110442,20,498
+16_final_100k_bestmove_matching,Exact unbounded SF19 scores paired with final 100k-node UCI bestmove for zero-loss check,23,0.999012,Alexander Morozevich,Morozevich,13,13,0,19.842105,20.025172,0.183066,14,437
+16_final_100k_bestmove_matching,Exact unbounded SF19 scores paired with final 100k-node UCI bestmove for zero-loss check,23,0.999012,Alexander Grischuk,Grischuk,14,14,0,20.502463,20.327586,-0.174877,13,406
+16_final_100k_bestmove_matching,Exact unbounded SF19 scores paired with final 100k-node UCI bestmove for zero-loss check,23,0.999012,Efim Bogoljubow,Bogoljubow,15,15,0,22.1341,22.256705,0.122605,51,1827
+16_final_100k_bestmove_matching,Exact unbounded SF19 scores paired with final 100k-node UCI bestmove for zero-loss check,23,0.999012,Samuel Reshevsky,Reshevsky,16,16,0,22.720721,23.223423,0.502703,20,555
+16_final_100k_bestmove_matching,Exact unbounded SF19 scores paired with final 100k-node UCI bestmove for zero-loss check,23,0.999012,Paul Keres,Keres,17,17,0,23.599644,23.551601,-0.048043,20,562
+16_final_100k_bestmove_matching,Exact unbounded SF19 scores paired with final 100k-node UCI bestmove for zero-loss check,23,0.999012,David Janowski,Janowsky,18,18,0,23.913706,23.992386,0.07868,11,394
+16_final_100k_bestmove_matching,Exact unbounded SF19 scores paired with final 100k-node UCI bestmove for zero-loss check,23,0.999012,Siegbert Tarrasch,Tarrasch,19,19,0,25.243151,25.277397,0.034247,16,584
+16_final_100k_bestmove_matching,Exact unbounded SF19 scores paired with final 100k-node UCI bestmove for zero-loss check,23,0.999012,Frank Marshall,Marshall,20,20,0,26.989011,26.916484,-0.072527,15,455
+16_final_100k_bestmove_matching,Exact unbounded SF19 scores paired with final 100k-node UCI bestmove for zero-loss check,23,0.999012,Johannes Zukertort,Zukertort,22,21,1,29.55814,29.216458,-0.341682,20,559
+16_final_100k_bestmove_matching,Exact unbounded SF19 scores paired with final 100k-node UCI bestmove for zero-loss check,23,0.999012,Isidor Gunsberg,Gunsberg,21,22,-1,29.490405,29.599147,0.108742,19,469
+16_final_100k_bestmove_matching,Exact unbounded SF19 scores paired with final 100k-node UCI bestmove for zero-loss check,23,0.999012,Mikhail Chigorin,Chigorin,23,23,0,36.4125,35.861538,-0.550962,40,1040

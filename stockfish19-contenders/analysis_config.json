@@ -1,0 +1,111 @@
+{
+  "project": "Stockfish Ranked Every World Chess Championship Challenger Who Never Won",
+  "created_utc": "2026-12-15",
+  "approved_scope": "Option C: Full 1,055-game classical WCC archive (Champions + Challengers, untruncated + 200-ply comparable mask)",
+  "primary_cohort": "All 23 eligible non-champion classical WCC contenders (with dedicated 17 head-to-head match challenger sub-ranking)",
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.13.0",
+    "cpu_reported": "Intel64 Family 6 Model 140 Stepping 2, GenuineIntel",
+    "logical_cpus": 8
+  },
+  "engine": {
+    "name": "Stockfish 19",
+    "official_release_tag": "sf_19",
+    "official_release_published_at": "2026-09-05T08:33:17Z",
+    "executable_path": "sf19/stockfish/stockfish-windows-x86-64-universal.exe",
+    "executable_sha256": "45bc8e4969147db9c2eb533810637994619bff0eacc81ccfd9854394901bcbd0",
+    "archive_sha256": "3c8bf1f9ea66a09350a40df4f632288285ac206d99f33ab5842c408fc30b48a7",
+    "nnue_network": "nn-1a298aa575a0.nnue",
+    "uci_identity": [
+      "Stockfish 19 by the Stockfish developers (see AUTHORS file)",
+      "id name Stockfish 19",
+      "id author the Stockfish developers (see AUTHORS file)"
+    ],
+    "compiler_info": [
+      "Compiled by                : g++ (GNUC) 15.2.0 on MinGW64",
+      "Compilation architecture   : x86-64-avx512icl",
+      "Compilation settings       : 64bit AVX512ICL VNNI AVX512 BMI2 AVX2 SSE41 SSSE3 SSE2 POPCNT",
+      "Compiler __VERSION__ macro : 15.2.0"
+    ],
+    "nnue_verification": [
+      "option name EvalFile type string default nn-1a298aa575a0.nnue",
+      "info string NNUE evaluation using nn-1a298aa575a0.nnue (109MiB, (86896, 1024, 32, 32, 1))"
+    ],
+    "search_parameters": {
+      "target_nodes": 100000,
+      "threads_per_worker": 1,
+      "hash_mib": 8,
+      "multipv": 1,
+      "ponder": false,
+      "tablebases": false,
+      "uci_limit_strength": false,
+      "skill_level": 20,
+      "reset_per_position": "ucinewgame + isready before every unique move prefix",
+      "position_command": "position startpos moves <full_uci_move_history>"
+    }
+  },
+  "methodology": {
+    "opening_exclusion_full_moves": 14,
+    "opening_exclusion_plies": 28,
+    "first_analyzed_white_ply": 29,
+    "first_analyzed_black_ply": 30,
+    "comparable_max_ply_cap": 200,
+    "untruncated_sensitivity_included": true,
+    "score_orientation": "White centipawns (side-to-move score negated when Black to move)",
+    "clipping_bounds_cp": [
+      -1000,
+      1000
+    ],
+    "mate_mapping_cp": {
+      "white_mate_positive": 1000,
+      "black_mate_negative": -1000
+    },
+    "terminal_handling": {
+      "stalemate": 0,
+      "checkmate_white_wins": 1000,
+      "checkmate_black_wins": -1000
+    },
+    "uci_bound_handling": "Filter out UCI aspiration-window lowerbound/upperbound lines; extract last completed exact iteration (score, depth, nodes, pv[0]) while retaining final 100k-node line and bound flag for audit.",
+    "best_move_zero_loss_rule": "When played UCI move is verified legal and matches exact_best_uci from the before-move search, centipawn loss is 0 cp; unadjusted adjacent-search CPL retained for sensitivity analysis.",
+    "error_thresholds_cp": {
+      "inaccuracy_ge_cp": 50,
+      "major_mistake_range_cp": [
+        100,
+        199
+      ],
+      "major_mistake_or_worse_ge_cp": 100,
+      "blunder_ge_cp": 200
+    },
+    "bootstrap": {
+      "replicates": 10000,
+      "seed": 190026,
+      "unit": "whole-game resampling across all 1,055 games + stratified/match-aware sensitivity checks",
+      "confidence_level": 0.95
+    }
+  },
+  "dataset_summary": {
+    "pgn_files": 51,
+    "total_pgn_records": 1079,
+    "excluded_records": 24,
+    "retained_classical_games": 1055,
+    "challenger_classical_games": 463,
+    "eligible_challengers_total": 23,
+    "head_to_head_match_challengers": 17,
+    "tournament_only_contenders": 6,
+    "excluded_champions": 19,
+    "total_unique_prefixes_full": 79420,
+    "total_unique_prefixes_in_200_mask": 79143,
+    "terminal_prefixes_no_search_needed": 3,
+    "nonterminal_prefixes_requiring_sf19": 79417,
+    "total_moves_ply3_full": 88933,
+    "total_moves_ply3_in_200_mask": 88656
+  },
+  "source_sha256": {
+    "historical_zip": "415af319541549f8c67cc7c148487f2e7249b4e95a14ae7578af9fe84b366fe0",
+    "games_csv": "e809cf885d59f66923d0fbee30583ff2cbf18274dc403012ac6518e0833c0c8d",
+    "champion_rankings_unified_csv": "f949beb88ac07ab521343a1c257ba4357522cc31ec8794dc9295627634a94614",
+    "sf19_zip": "3c8bf1f9ea66a09350a40df4f632288285ac206d99f33ab5842c408fc30b48a7",
+    "sf19_exe": "45bc8e4969147db9c2eb533810637994619bff0eacc81ccfd9854394901bcbd0"
+  }
+}
